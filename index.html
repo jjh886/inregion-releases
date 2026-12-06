@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>InRegion 安装中心</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #007aff;
+      --accent-hover: #0066d6;
+      --secondary-bg: rgba(0, 0, 0, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1012;
+        --card: #1c1d20;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --border: rgba(255, 255, 255, 0.1);
+        --secondary-bg: rgba(255, 255, 255, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    main { width: 100%; max-width: 520px; display: grid; gap: 16px; }
+    header { text-align: center; padding-bottom: 4px; }
+    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .sub { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      display: grid;
+      gap: 12px;
+    }
+    .row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    h2 { margin: 0; font-size: 18px; font-weight: 600; }
+    .badge {
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
+    .actions { display: grid; gap: 8px; padding-top: 4px; }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 40px;
+      padding: 0 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    a.btn-primary { background: var(--accent); color: #fff; }
+    a.btn-primary:hover { background: var(--accent-hover); }
+    a.btn-secondary { background: var(--secondary-bg); color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>InRegion</h1>
+      <p class="sub">内部分发安装中心 · 自动构建直出</p>
+    </header>
+    <section class="card">
+      <div class="row">
+        <h2>iOS / iPadOS 无线安装</h2>
+        <span class="badge">v1.4.161 (259) · 33.5 MB</span>
+      </div>
+      <p>请在 Safari 中点击下方按钮直接安装或覆盖升级（无需卸载旧版，保留本地订阅与配对数据，仅限已登记设备）。</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="itms-services://?action=download-manifest&amp;url=https://jjh886.github.io/inregion-releases/ios-manifest.plist">无线安装 / 更新 InRegion (iOS)</a>
+        <a class="btn btn-secondary" href="https://github.com/jjh886/inregion-releases/releases/download/ios-v1.4.161-b259/InRegion-iOS-1.4.161-b259.ipa">下载 .ipa 安装包</a>
+      </div>
+    </section>
+    <section class="card">
+      <div class="row">
+        <h2>macOS 客户端</h2>
+        <span class="badge">Apple 已公证 · 自动更新</span>
+      </div>
+      <p>固定直链自动获取最新正式签名安装包，双击即可安装或覆盖升级。</p>
+      <div class="actions">
+        <a class="btn btn-secondary" href="https://github.com/jjh886/inregion-releases/releases/latest/download/InRegion-macOS.pkg">下载最新 InRegion-macOS.pkg</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
