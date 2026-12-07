@@ -1,13 +1,13 @@
 {
-  "build" : 267,
+  "build" : 275,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "d916f394a8207c287bec08163dacf483196c61f2d5c2984636239c89b5014772",
-    "size" : 35265665,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.169-b267\/InRegion-iOS-1.4.169-b267.ipa"
+    "sha256" : "2ef17df295b180bbef8e6e8f13a61803062f3ab2c1ff0c943296a332630c7af4",
+    "size" : 35302406,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.177-b275\/InRegion-iOS-1.4.177-b275.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: 更新多个文件以使用新的 CDN 链接和版本号，改进更新管理逻辑\n- Refactor network protection logic and improve UI interactions\n- chore: update marketing version to 1.4.166 for iOS projects\n- feat: 添加首页 HTML 文件及应用图标\n- feat: Implement inband NAT punch upgrade mechanism\n- Update onboarding UI dimensions and version numbers\n- Update version numbers, enhance ScreenStreamer logic, and improve CodexPlugin handling\n- Refactor clipboard handling and enhance testing for large file transfers\n- Refactor InRegionProxyEngine framework and enhance error handling\n- feat: Enhance RemoteVoiceInputBar with embedded state and visual adjustments\n- ci: 为 macOS 自动发布启用 Developer ID 签名与 Apple 官方公证\n- feat: Implement QUIC Port and STUN Punching Mechanism",
-  "pub_date" : "2026-12-07T05:59:03Z",
-  "version" : "1.4.169"
+  "notes" : "- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识\n- feat: 重构 LocationView 组件，优化代码结构和可读性\n- feat: Enhance WireNetInfo and region selection logic\n- feat: Enhance NAT traversal logic by refining birthday punch parameters and improving local address resolution\n- feat: 优化 RemoteVoiceInputBar 组件的颜色和样式，提升用户界面一致性\n- feat: 优化远程打洞逻辑，增强 NAT 穿透能力和键盘快捷键映射\n- Refactor RemoteSessionView and related components for improved UI consistency and functionality\n- feat: 添加对 LocationScreen 和 LocationSearch 的布局优化，增强用户交互体验\n- feat: 添加对 InRegion 远程打洞和 Tailscale Disco 报文的精确放行逻辑，增强流量过滤功能\n- feat: 添加设置回调到 LocationView，优化页面交互\n- feat: 更新键盘布局管理逻辑，确保 ASCII 布局在输入时生效",
+  "pub_date" : "2026-12-07T08:15:47Z",
+  "version" : "1.4.177"
 }
