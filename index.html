@@ -557,7 +557,7 @@
                 <span class="dl-kicker">推荐 · iPhone / iPadOS 26+</span>
                 <h2 class="dl-title">iOS / iPadOS 无线安装</h2>
               </div>
-              <span class="dl-badge" id="ios-meta">v1.4.161 (259) · 33.5 MB</span>
+              <span class="dl-badge" id="ios-meta">v1.4.166 (264) · 33.5 MB</span>
             </div>
             <p class="dl-copy" style="margin-top: 10px;">
               在 iPhone 或 iPad 的 Safari 中点击下方按钮即可直接无线安装或原位覆盖升级，无需卸载旧版，完整保留本地订阅与设备配对数据。
@@ -597,7 +597,7 @@
           </div>
 
           <div class="dl-foot" id="ios-foot">
-            已登记设备（iPhone / iPad）Ad Hoc 自动签名分发 · App 内同样支持直接点「更新」原位升级
+            已登记设备开发签名分发（支持按应用分流与来源过滤）· 请开启「设置 → 隐私与安全性 → 开发者模式」
           </div>
         </article>
 
@@ -726,9 +726,9 @@
         <article class="card">
           <h3>iPhone / iPad 安装与升级</h3>
           <ol>
-            <li>在设备 <strong>Safari</strong> 中打开本页面，点击上方蓝色大按钮「一键无线安装 / 更新」。</li>
-            <li>在系统弹窗中确认安装，返回主屏幕等待 InRegion 图标下载完成。</li>
-            <li>首次使用请按引导授予网络扩展（VPN）与定位权限；后续更新也可直接在 App 内点击「更新」原位升级。</li>
+            <li>安装前请确认设备已在「设置 → 隐私与安全性 → 开发者模式」中开启开发者模式；然后在 <strong>Safari</strong> 中打开本页面，点击「一键无线安装 / 更新」。</li>
+            <li>在系统弹窗中确认安装，返回主屏幕等待 InRegion 图标下载完成（若首次提示受限，可在「设置 → 通用 → VPN 与设备管理」中信任证书）。</li>
+            <li>首次使用请按引导授予网络扩展（VPN）、应用来源过滤与定位权限；后续更新也可直接在 App 内点击「更新」原位升级。</li>
           </ol>
         </article>
 
@@ -787,7 +787,7 @@
           var foot = document.getElementById("ios-foot");
           var dateStr = formatDate(data.pub_date);
           if (foot && dateStr) {
-            foot.textContent = "最近发布于 " + dateStr + " · 已登记设备 Ad Hoc 分发，App 内支持原位升级";
+            foot.textContent = "最近发布于 " + dateStr + " · 支持按应用分流，首次请在系统设置开启「开发者模式」";
           }
         })
         .catch(function () {});
