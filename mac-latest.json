@@ -1,12 +1,12 @@
 {
-  "build" : 272,
-  "notes" : "- feat: 更新多个文件以使用新的 CDN 链接和版本号，改进更新管理逻辑\n- Refactor network protection logic and improve UI interactions\n- chore: update marketing version to 1.4.166 for iOS projects\n- feat: 添加首页 HTML 文件及应用图标\n- feat: Implement inband NAT punch upgrade mechanism\n- Update onboarding UI dimensions and version numbers\n- Update version numbers, enhance ScreenStreamer logic, and improve CodexPlugin handling\n- Refactor clipboard handling and enhance testing for large file transfers\n- Refactor InRegionProxyEngine framework and enhance error handling\n- feat: Enhance RemoteVoiceInputBar with embedded state and visual adjustments\n- ci: 为 macOS 自动发布启用 Developer ID 签名与 Apple 官方公证\n- feat: Implement QUIC Port and STUN Punching Mechanism",
+  "build" : 280,
+  "notes" : "- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识\n- feat: 重构 LocationView 组件，优化代码结构和可读性\n- feat: Enhance WireNetInfo and region selection logic\n- feat: Enhance NAT traversal logic by refining birthday punch parameters and improving local address resolution\n- feat: 优化 RemoteVoiceInputBar 组件的颜色和样式，提升用户界面一致性\n- feat: 优化远程打洞逻辑，增强 NAT 穿透能力和键盘快捷键映射\n- Refactor RemoteSessionView and related components for improved UI consistency and functionality\n- feat: 添加对 LocationScreen 和 LocationSearch 的布局优化，增强用户交互体验\n- feat: 添加对 InRegion 远程打洞和 Tailscale Disco 报文的精确放行逻辑，增强流量过滤功能\n- feat: 添加设置回调到 LocationView，优化页面交互\n- feat: 更新键盘布局管理逻辑，确保 ASCII 布局在输入时生效",
   "pkg" : {
-    "ed25519_sig" : "xvxNz6y2qIK1j2pX9VCGx8Hj3eRbEWQ8zjq+z5fdg54EnQQmdXaWHG+FjyvBB3VNbEDXE7GrHhaiIX867RioDg==",
-    "sha256" : "d49dc63c2af9b87f8ef75b9a7397bc6d83fbf71f2cc0764c3d7660f35d748eea",
-    "size" : 42470979,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.174-b272\/InRegion-1.4.174-b272.pkg"
+    "ed25519_sig" : "kiTRoDtrdl9tTuYWm40ufrmsO3Y4CBkTrlM7b8MvpRgHhYOAx6jPrPr04i4yqPg75RasEDo4OwYaTq0o1VKXAQ==",
+    "sha256" : "1d3a525840abfa1bc1c13c2471e6b9ea99fdfd43ed4b1ddbb4d06da755863ad1",
+    "size" : 42537426,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.182-b280\/InRegion-1.4.182-b280.pkg"
   },
-  "pub_date" : "2026-12-07T05:49:49Z",
-  "version" : "1.4.174"
+  "pub_date" : "2026-12-07T08:30:01Z",
+  "version" : "1.4.182"
 }
