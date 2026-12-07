@@ -1,13 +1,13 @@
 {
-  "build" : 291,
+  "build" : 293,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "b7f9de75dfb0692fb22a0ff376452a0729724035bd3f6dc29afe09cffb08a6c1",
-    "size" : 35447199,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.193-b291\/InRegion-iOS-1.4.193-b291.ipa"
+    "sha256" : "d497427bf1e6554aaa5e91f8afae0401c9d1e26da8862a55fadb66a023bdfca1",
+    "size" : 35454304,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.195-b293\/InRegion-iOS-1.4.195-b293.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Update iOS and macOS project versions and marketing versions; enhance manifest generation and block fetching logic\n- feat: Enhance keyboard input handling and accessibility features\n- feat: Implement Tailscale path watching and update MobileUpdateManager for improved OTA handling\n- Update iOS and macOS configurations and implement Tailscale handling improvements\n- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识\n- feat: 重构 LocationView 组件，优化代码结构和可读性\n- feat: Enhance WireNetInfo and region selection logic\n- feat: Enhance NAT traversal logic by refining birthday punch parameters and improving local address resolution\n- feat: 优化 RemoteVoiceInputBar 组件的颜色和样式，提升用户界面一致性\n- feat: 优化远程打洞逻辑，增强 NAT 穿透能力和键盘快捷键映射\n- Refactor RemoteSessionView and related components for improved UI consistency and functionality",
-  "pub_date" : "2026-12-07T11:51:45Z",
-  "version" : "1.4.193"
+  "notes" : "- feat: 增强 Tailscale 支持，添加 IP 和域名检查，更新过滤逻辑以排除 Tailscale 流量\n- feat: 更新 macOS 发布工作流，添加 Apple 公证 API 密钥支持并更新版本号\n- feat: 更新多个配置文件的版本号并增强 Antigravity 监视器的处理逻辑\n- Update iOS and macOS project versions and marketing versions; enhance manifest generation and block fetching logic\n- feat: Enhance keyboard input handling and accessibility features\n- feat: Implement Tailscale path watching and update MobileUpdateManager for improved OTA handling\n- Update iOS and macOS configurations and implement Tailscale handling improvements\n- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识\n- feat: 重构 LocationView 组件，优化代码结构和可读性\n- feat: Enhance WireNetInfo and region selection logic\n- feat: Enhance NAT traversal logic by refining birthday punch parameters and improving local address resolution",
+  "pub_date" : "2026-12-07T12:34:27Z",
+  "version" : "1.4.195"
 }
