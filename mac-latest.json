@@ -1,12 +1,12 @@
 {
-  "build" : 265,
-  "notes" : "- feat: Implement inband NAT punch upgrade mechanism\n- Update onboarding UI dimensions and version numbers\n- Update version numbers, enhance ScreenStreamer logic, and improve CodexPlugin handling\n- Refactor clipboard handling and enhance testing for large file transfers\n- Refactor InRegionProxyEngine framework and enhance error handling\n- feat: Enhance RemoteVoiceInputBar with embedded state and visual adjustments\n- ci: 为 macOS 自动发布启用 Developer ID 签名与 Apple 官方公证\n- feat: Implement QUIC Port and STUN Punching Mechanism\n- Refactor MacRemoteSettingsTab and related views\n- fix: 修复 publish_release.swift 局部变量遮蔽 stderr 的编译错误\n- feat: 添加麦克风使用描述，支持离线语音输入功能\n- feat: Enhance HTTPS decryption certificate guidance and update UI tests",
+  "build" : 270,
+  "notes" : "- Refactor network protection logic and improve UI interactions\n- chore: update marketing version to 1.4.166 for iOS projects\n- feat: 添加首页 HTML 文件及应用图标\n- feat: Implement inband NAT punch upgrade mechanism\n- Update onboarding UI dimensions and version numbers\n- Update version numbers, enhance ScreenStreamer logic, and improve CodexPlugin handling\n- Refactor clipboard handling and enhance testing for large file transfers\n- Refactor InRegionProxyEngine framework and enhance error handling\n- feat: Enhance RemoteVoiceInputBar with embedded state and visual adjustments\n- ci: 为 macOS 自动发布启用 Developer ID 签名与 Apple 官方公证\n- feat: Implement QUIC Port and STUN Punching Mechanism\n- Refactor MacRemoteSettingsTab and related views",
   "pkg" : {
-    "ed25519_sig" : "UgflhJdxw6Z2Qa93xDDJfFQTMDuUhzrRbyIjozXBa17wizAgtJoAbPIFjlemdEvPJFoM9tQitnM+mAe4pmhWCw==",
-    "sha256" : "9a619ffe710c4d7d00830eecbd0606a13b0dcfcb1c398d828f797d5c5b845f32",
-    "size" : 42440944,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.167-b265\/InRegion-1.4.167-b265.pkg"
+    "ed25519_sig" : "Qg4T+Zt+XBBId1\/lQ6elJ4Hy8IWKUUNUSF60TWATcOi2W0YJMZUKPvVLQiJdEgibSWwUqUPoa5UhFLDGK+AbCg==",
+    "sha256" : "49b683fff1b383a79cb0f4eeb06cea8415c23af79fc563e5e23d1daf9fc79572",
+    "size" : 42468094,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.172-b270\/InRegion-1.4.172-b270.pkg"
   },
-  "pub_date" : "2026-12-07T03:15:31Z",
-  "version" : "1.4.167"
+  "pub_date" : "2026-12-07T04:36:49Z",
+  "version" : "1.4.172"
 }
