@@ -1,13 +1,13 @@
 {
-  "build" : 275,
+  "build" : 278,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "2ef17df295b180bbef8e6e8f13a61803062f3ab2c1ff0c943296a332630c7af4",
-    "size" : 35302406,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.177-b275\/InRegion-iOS-1.4.177-b275.ipa"
+    "sha256" : "50e69f6269095b63c74c785c697136b13610a2467903710f5c53a2c7d569a832",
+    "size" : 35315776,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.180-b278\/InRegion-iOS-1.4.180-b278.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识\n- feat: 重构 LocationView 组件，优化代码结构和可读性\n- feat: Enhance WireNetInfo and region selection logic\n- feat: Enhance NAT traversal logic by refining birthday punch parameters and improving local address resolution\n- feat: 优化 RemoteVoiceInputBar 组件的颜色和样式，提升用户界面一致性\n- feat: 优化远程打洞逻辑，增强 NAT 穿透能力和键盘快捷键映射\n- Refactor RemoteSessionView and related components for improved UI consistency and functionality\n- feat: 添加对 LocationScreen 和 LocationSearch 的布局优化，增强用户交互体验\n- feat: 添加对 InRegion 远程打洞和 Tailscale Disco 报文的精确放行逻辑，增强流量过滤功能\n- feat: 添加设置回调到 LocationView，优化页面交互\n- feat: 更新键盘布局管理逻辑，确保 ASCII 布局在输入时生效",
-  "pub_date" : "2026-12-07T08:15:47Z",
-  "version" : "1.4.177"
+  "notes" : "- Update iOS and macOS configurations and implement Tailscale handling improvements\n- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识\n- feat: 重构 LocationView 组件，优化代码结构和可读性\n- feat: Enhance WireNetInfo and region selection logic\n- feat: Enhance NAT traversal logic by refining birthday punch parameters and improving local address resolution\n- feat: 优化 RemoteVoiceInputBar 组件的颜色和样式，提升用户界面一致性\n- feat: 优化远程打洞逻辑，增强 NAT 穿透能力和键盘快捷键映射\n- Refactor RemoteSessionView and related components for improved UI consistency and functionality\n- feat: 添加对 LocationScreen 和 LocationSearch 的布局优化，增强用户交互体验\n- feat: 添加对 InRegion 远程打洞和 Tailscale Disco 报文的精确放行逻辑，增强流量过滤功能\n- feat: 添加设置回调到 LocationView，优化页面交互",
+  "pub_date" : "2026-12-07T08:45:32Z",
+  "version" : "1.4.180"
 }
