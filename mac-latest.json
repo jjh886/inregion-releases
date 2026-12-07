@@ -1,12 +1,12 @@
 {
-  "build" : 300,
-  "notes" : "- feat: 删除 InRegionProxyEngine 框架及相关文件以简化项目结构\n- Enhance Remote Host Functionality and Session Management\n- feat: 更新 InRegionProxyEngine 框架，调整库标识符和支持平台，更新构建文件\n- feat: 增强 Tailscale 支持，添加 IP 和域名检查，更新过滤逻辑以排除 Tailscale 流量\n- feat: 更新 macOS 发布工作流，添加 Apple 公证 API 密钥支持并更新版本号\n- feat: 更新多个配置文件的版本号并增强 Antigravity 监视器的处理逻辑\n- Update iOS and macOS project versions and marketing versions; enhance manifest generation and block fetching logic\n- feat: Enhance keyboard input handling and accessibility features\n- feat: Implement Tailscale path watching and update MobileUpdateManager for improved OTA handling\n- Update iOS and macOS configurations and implement Tailscale handling improvements\n- feat: 更新多个配置文件的版本号以反映最新发布\n- feat: 更新 InRegionProxyEngine 框架以支持 iOS 模拟器和调整平台标识",
+  "build" : 301,
+  "notes" : "- feat: 更新版本号至 1.4.203 和 301，修正 NWPath 引用为 Network.NWPath\n- feat: Add multipath dialing for literal IPs and enhance network route handling\n- feat: 删除 InRegionProxyEngine 框架及相关文件以简化项目结构\n- Enhance Remote Host Functionality and Session Management\n- feat: 更新 InRegionProxyEngine 框架，调整库标识符和支持平台，更新构建文件\n- feat: 增强 Tailscale 支持，添加 IP 和域名检查，更新过滤逻辑以排除 Tailscale 流量\n- feat: 更新 macOS 发布工作流，添加 Apple 公证 API 密钥支持并更新版本号\n- feat: 更新多个配置文件的版本号并增强 Antigravity 监视器的处理逻辑\n- Update iOS and macOS project versions and marketing versions; enhance manifest generation and block fetching logic\n- feat: Enhance keyboard input handling and accessibility features\n- feat: Implement Tailscale path watching and update MobileUpdateManager for improved OTA handling\n- Update iOS and macOS configurations and implement Tailscale handling improvements",
   "pkg" : {
-    "ed25519_sig" : "Emp2XwvtcKaocW3+TqpaGGXsBwyVvmPKrmraOUb4nKnf1UOyABQc2u1IjkT2tqk++\/gSeWumZ8D0R7afUga7DQ==",
-    "sha256" : "68f15a9ce184b92f8896c45e244010dfee705075dcbb7b0d67f73c570e2ccac2",
-    "size" : 43053028,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.202-b300\/InRegion-1.4.202-b300.pkg"
+    "ed25519_sig" : "MDoi2WYHT\/WWdW6SUZzM5LXbklCSVJgtoOGyKaFi3wAwJk2Sxwi2hIIx5UKSVgm\/cUC32F+cZpQJ0OhIo\/vyBg==",
+    "sha256" : "e11c24fbc32cba776e361b6f255c5907fa8d56fe95dbec4b7a7cb7f6e22e98f2",
+    "size" : 43066599,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.203-b301\/InRegion-1.4.203-b301.pkg"
   },
-  "pub_date" : "2026-12-07T14:27:49Z",
-  "version" : "1.4.202"
+  "pub_date" : "2026-12-07T15:23:02Z",
+  "version" : "1.4.203"
 }
