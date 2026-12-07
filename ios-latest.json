@@ -1,13 +1,13 @@
 {
-  "build" : 259,
+  "build" : 264,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "d1f035d9161ce3fb519893675417a36177d197aa900abe3a9fb4a987594c4436",
-    "size" : 35078862,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.161-b259\/InRegion-iOS-1.4.161-b259.ipa"
+    "sha256" : "08e8c143dd22b6c937e2c5ce0d3d61f743f5dc44da1b293db6221884bd3b30ad",
+    "size" : 35249787,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.166-b264\/InRegion-iOS-1.4.166-b264.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Refactor clipboard handling and enhance testing for large file transfers\n- Refactor InRegionProxyEngine framework and enhance error handling\n- feat: Enhance RemoteVoiceInputBar with embedded state and visual adjustments\n- ci: 为 macOS 自动发布启用 Developer ID 签名与 Apple 官方公证\n- feat: Implement QUIC Port and STUN Punching Mechanism\n- Refactor MacRemoteSettingsTab and related views\n- fix: 修复 publish_release.swift 局部变量遮蔽 stderr 的编译错误\n- feat: 添加麦克风使用描述，支持离线语音输入功能\n- feat: Enhance HTTPS decryption certificate guidance and update UI tests\n- ci: 使用 github.event.inputs 读取手动发布参数\n- feat: 新增 macOS 自动 CI 发布、后台静默下载与免密重启恢复更新机制\n- feat: 更新 TunnelSessionReport，增强停止记录和确认机制，添加相关测试",
-  "pub_date" : "2026-12-06T21:33:06Z",
-  "version" : "1.4.161"
+  "notes" : "- chore: update marketing version to 1.4.166 for iOS projects\n- feat: 添加首页 HTML 文件及应用图标\n- feat: Implement inband NAT punch upgrade mechanism\n- Update onboarding UI dimensions and version numbers\n- Update version numbers, enhance ScreenStreamer logic, and improve CodexPlugin handling\n- Refactor clipboard handling and enhance testing for large file transfers\n- Refactor InRegionProxyEngine framework and enhance error handling\n- feat: Enhance RemoteVoiceInputBar with embedded state and visual adjustments\n- ci: 为 macOS 自动发布启用 Developer ID 签名与 Apple 官方公证\n- feat: Implement QUIC Port and STUN Punching Mechanism\n- Refactor MacRemoteSettingsTab and related views\n- fix: 修复 publish_release.swift 局部变量遮蔽 stderr 的编译错误",
+  "pub_date" : "2026-12-07T03:49:08Z",
+  "version" : "1.4.166"
 }
