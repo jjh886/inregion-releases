@@ -3,106 +3,811 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>InRegion 安装中心</title>
+  <title>InRegion — AI 时代的全能工具箱</title>
+  <meta name="description" content="InRegion 是一款面向 macOS、iPhone 与 iPad 的原生全能工具箱：自研 Rust 网络代理与分流、Claude 防风控体检与痕迹清理、系统级模拟定位与跨设备远程控制。" />
+  <link rel="icon" type="image/png" href="./app-icon.png" />
+  <link rel="apple-touch-icon" href="./app-icon.png" />
   <style>
     :root {
       color-scheme: light dark;
       --bg: #f5f5f7;
+      --bg-elevated: rgba(255, 255, 255, 0.86);
+      --nav-bg: rgba(245, 245, 247, 0.78);
       --card: #ffffff;
+      --card-muted: #f9f9fb;
       --text: #1d1d1f;
       --muted: #6e6e73;
+      --subtle: #86868b;
       --border: rgba(0, 0, 0, 0.08);
-      --accent: #007aff;
-      --accent-hover: #0066d6;
-      --secondary-bg: rgba(0, 0, 0, 0.05);
+      --border-strong: rgba(0, 0, 0, 0.14);
+      --accent: #0071e3;
+      --accent-2: #2997ff;
+      --accent-hover: #0062c4;
+      --accent-soft: rgba(0, 113, 227, 0.1);
+      --secondary-bg: rgba(0, 0, 0, 0.055);
+      --secondary-hover: rgba(0, 0, 0, 0.09);
+      --warn-bg: rgba(255, 149, 0, 0.12);
+      --warn-text: #9a5700;
+      --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.07);
+      --shadow-cta: 0 12px 28px rgba(0, 113, 227, 0.34);
+      --shadow-cta-hover: 0 16px 34px rgba(0, 113, 227, 0.44);
     }
+
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0f1012;
-        --card: #1c1d20;
+        --bg: #0b0c0f;
+        --bg-elevated: rgba(28, 29, 34, 0.86);
+        --nav-bg: rgba(11, 12, 15, 0.78);
+        --card: #16181d;
+        --card-muted: #1d2027;
         --text: #f5f5f7;
-        --muted: #98989d;
+        --muted: #a1a1a6;
+        --subtle: #7e7e84;
         --border: rgba(255, 255, 255, 0.1);
+        --border-strong: rgba(255, 255, 255, 0.18);
+        --accent: #0a84ff;
+        --accent-2: #409cff;
+        --accent-hover: #2191ff;
+        --accent-soft: rgba(10, 132, 255, 0.16);
         --secondary-bg: rgba(255, 255, 255, 0.08);
+        --secondary-hover: rgba(255, 255, 255, 0.14);
+        --warn-bg: rgba(255, 159, 10, 0.16);
+        --warn-text: #ffb340;
+        --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.25);
+        --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.38);
+        --shadow-cta: 0 12px 30px rgba(10, 132, 255, 0.36);
+        --shadow-cta-hover: 0 16px 38px rgba(10, 132, 255, 0.48);
       }
     }
+
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
-      background: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background:
+        radial-gradient(900px 440px at 50% -120px, var(--accent-soft), transparent 70%),
+        var(--bg);
       color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* 顶部导航 */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      background: var(--nav-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-link img {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    /* Hero 与下载主区 */
+    .hero {
+      padding: 40px 0 24px;
+      text-align: center;
+    }
+
+    .hero-icon {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      box-shadow: var(--shadow-md);
+      margin: 0 auto 16px;
+      display: block;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .hero-tagline {
+      margin: 10px auto 0;
+      font-size: clamp(16px, 2.3vw, 20px);
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .hero-motto {
+      margin: 6px auto 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .hero-desc {
+      margin: 14px auto 0;
+      max-width: 660px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    /* 双端下载中心 */
+    .download-section {
+      padding: 16px 0 36px;
+    }
+
+    .download-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .dl-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .dl-card.ios-card {
+      border-color: rgba(0, 113, 227, 0.28);
+      box-shadow: var(--shadow-md);
+    }
+
+    .dl-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .dl-title-wrap {
+      display: grid;
+      gap: 4px;
+    }
+
+    .dl-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+
+    .dl-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .dl-badge {
+      font-size: 12px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      background: var(--secondary-bg);
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .dl-copy {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* 超大号 iOS 一键安装按钮 */
+    .ios-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .btn-ota-hero {
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 24px 16px;
-    }
-    main { width: 100%; max-width: 520px; display: grid; gap: 16px; }
-    header { text-align: center; padding-bottom: 4px; }
-    h1 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
-    .sub { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
+      gap: 14px;
+      width: 100%;
+      min-height: 70px;
+      padding: 14px 22px;
       border-radius: 16px;
-      padding: 20px;
-      display: grid;
-      gap: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+      text-decoration: none;
+      box-shadow: var(--shadow-cta);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
     }
-    .row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-    h2 { margin: 0; font-size: 18px; font-weight: 600; }
-    .badge {
-      font-size: 12px;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
+
+    .btn-ota-hero:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-cta-hover);
+      filter: brightness(1.04);
     }
-    p { margin: 0; font-size: 13px; line-height: 1.55; color: var(--muted); }
-    .actions { display: grid; gap: 8px; padding-top: 4px; }
-    a.btn {
+
+    .btn-ota-hero:active {
+      transform: translateY(0);
+    }
+
+    .btn-ota-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.18);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      height: 40px;
-      padding: 0 16px;
+      flex-shrink: 0;
+    }
+
+    .btn-ota-text {
+      display: grid;
+      gap: 2px;
+      text-align: left;
+    }
+
+    .btn-ota-main {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+    }
+
+    .btn-ota-sub {
+      font-size: 12px;
+      opacity: 0.9;
+      line-height: 1.3;
+    }
+
+    /* 缩小弱化的 .ipa 手动下载入口 */
+    .ipa-quiet-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 2px;
+    }
+
+    .ipa-quiet-link {
+      font-size: 12px;
+      color: var(--subtle);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.15s ease;
+    }
+
+    .ipa-quiet-link:hover {
+      color: var(--text);
+    }
+
+    .safari-hint {
+      display: none;
+      margin: 0;
+      padding: 8px 12px;
       border-radius: 10px;
-      font-size: 14px;
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      font-size: 12.5px;
+      text-align: center;
+    }
+
+    .safari-hint.visible {
+      display: block;
+    }
+
+    /* macOS 主按钮 */
+    .btn-mac {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      height: 46px;
+      padding: 0 16px;
+      border-radius: 12px;
+      background: var(--secondary-bg);
+      border: 1px solid var(--border);
+      font-size: 14.5px;
       font-weight: 600;
       text-decoration: none;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, border-color 0.15s ease;
     }
-    a.btn-primary { background: var(--accent); color: #fff; }
-    a.btn-primary:hover { background: var(--accent-hover); }
-    a.btn-secondary { background: var(--secondary-bg); color: var(--text); }
+
+    .btn-mac:hover {
+      background: var(--secondary-hover);
+      border-color: var(--border-strong);
+    }
+
+    .dl-foot {
+      font-size: 12px;
+      color: var(--subtle);
+    }
+
+    /* 通用区块 */
+    .section {
+      padding: 28px 0;
+    }
+
+    .section-head {
+      margin-bottom: 16px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head p {
+      margin: 4px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .card p,
+    .card li {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .card ul,
+    .card ol {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .arch-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .specs {
+      margin: 10px 0 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .spec-row dt {
+      color: var(--muted);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .spec-row dd {
+      margin: 0;
+      text-align: right;
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      background: var(--secondary-bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      border-top: 1px solid var(--border);
+      margin-top: 16px;
+      font-size: 12.5px;
+      color: var(--subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 780px) {
+      .nav-links { gap: 12px; font-size: 12.5px; }
+      .hero { padding: 26px 0 14px; }
+      .hero-icon { width: 64px; height: 64px; border-radius: 15px; }
+      .download-grid,
+      .feature-grid,
+      .arch-grid {
+        grid-template-columns: 1fr;
+      }
+      .dl-card { padding: 20px; }
+      .btn-ota-hero { min-height: 68px; }
+      .spec-row { flex-direction: column; gap: 2px; }
+      .spec-row dd { text-align: left; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <header>
+  <nav class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-link" href="#top">
+        <img src="./app-icon.png" alt="InRegion 图标" />
+        <span>InRegion</span>
+      </a>
+      <div class="nav-links">
+        <a href="#download">下载安装</a>
+        <a href="#features">核心功能</a>
+        <a href="#architecture">技术架构</a>
+        <a href="#guide">使用指南</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top" class="container">
+    <header class="hero">
+      <img class="hero-icon" src="./app-icon.png" alt="InRegion App Icon" />
       <h1>InRegion</h1>
-      <p class="sub">内部分发安装中心 · 自动构建直出</p>
+      <p class="hero-tagline">AI 时代的全能工具箱</p>
+      <p class="hero-motto"><em>Always where the policy says you should be.</em> · 永远身处政策允许之地</p>
+      <p class="hero-desc">
+        面向 macOS、iPhone 与 iPad 的原生三端一体化工具，集成自研 Rust 网络代理与分流引擎、Claude 防风控体检与痕迹清理、系统级模拟定位及跨设备原生远程控制。
+      </p>
     </header>
-    <section class="card">
-      <div class="row">
-        <h2>iOS / iPadOS 无线安装</h2>
-        <span class="badge">v1.4.161 (259) · 33.5 MB</span>
-      </div>
-      <p>请在 Safari 中点击下方按钮直接安装或覆盖升级（无需卸载旧版，保留本地订阅与配对数据，仅限已登记设备）。</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="itms-services://?action=download-manifest&amp;url=https://jjh886.github.io/inregion-releases/ios-manifest.plist">无线安装 / 更新 InRegion (iOS)</a>
-        <a class="btn btn-secondary" href="https://github.com/jjh886/inregion-releases/releases/download/ios-v1.4.161-b259/InRegion-iOS-1.4.161-b259.ipa">下载 .ipa 安装包</a>
+
+    <section id="download" class="download-section" aria-label="客户端下载与安装">
+      <div class="download-grid">
+        <article class="dl-card ios-card">
+          <div>
+            <div class="dl-head">
+              <div class="dl-title-wrap">
+                <span class="dl-kicker">推荐 · iPhone / iPadOS 26+</span>
+                <h2 class="dl-title">iOS / iPadOS 无线安装</h2>
+              </div>
+              <span class="dl-badge" id="ios-meta">v1.4.161 (259) · 33.5 MB</span>
+            </div>
+            <p class="dl-copy" style="margin-top: 10px;">
+              在 iPhone 或 iPad 的 Safari 中点击下方按钮即可直接无线安装或原位覆盖升级，无需卸载旧版，完整保留本地订阅与设备配对数据。
+            </p>
+          </div>
+
+          <div class="ios-actions">
+            <a
+              class="btn-ota-hero"
+              id="ios-ota-link"
+              href="itms-services://?action=download-manifest&url=https%3A%2F%2Fjjh886.github.io%2Finregion-releases%2Fios-manifest.plist"
+            >
+              <span class="btn-ota-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v12" />
+                  <path d="m7 10 5 5 5-5" />
+                  <path d="M5 20h14" />
+                </svg>
+              </span>
+              <span class="btn-ota-text">
+                <span class="btn-ota-main">一键无线安装 / 更新</span>
+                <span class="btn-ota-sub">Safari 直接触发系统安装 · 覆盖升级保留数据</span>
+              </span>
+            </a>
+
+            <p class="safari-hint" id="safari-hint">
+              检测到当前可能处于应用内置浏览器，请点击右上角选择「在 Safari 中打开」后再安装。
+            </p>
+
+            <div class="ipa-quiet-row">
+              <a
+                class="ipa-quiet-link"
+                id="ios-ipa-link"
+                href="https://github.com/jjh886/inregion-releases/releases/download/ios-latest/InRegion-iOS.ipa"
+              >或手动下载 .ipa 安装包</a>
+            </div>
+          </div>
+
+          <div class="dl-foot" id="ios-foot">
+            已登记设备（iPhone / iPad）Ad Hoc 自动签名分发 · App 内同样支持直接点「更新」原位升级
+          </div>
+        </article>
+
+        <article class="dl-card">
+          <div>
+            <div class="dl-head">
+              <div class="dl-title-wrap">
+                <span class="dl-kicker">Apple Silicon · macOS 26+</span>
+                <h2 class="dl-title">macOS 客户端</h2>
+              </div>
+              <span class="dl-badge" id="mac-meta">v1.4.167 (265) · 40.5 MB</span>
+            </div>
+            <p class="dl-copy" style="margin-top: 10px;">
+              已通过 Apple Developer ID 正式签名与官方公证，双击 <code>.pkg</code> 即可安装或覆盖升级；安装后可在客户端内自动检测并免密重启更新。
+            </p>
+          </div>
+
+          <div style="display: grid; gap: 10px;">
+            <a
+              class="btn-mac"
+              id="mac-pkg-link"
+              href="https://github.com/jjh886/inregion-releases/releases/latest/download/InRegion-macOS.pkg"
+            >下载最新 InRegion-macOS.pkg</a>
+            <div class="dl-foot" id="mac-foot">
+              永久固定下载直链 · 含网络代理与虚拟摄像头系统扩展
+            </div>
+          </div>
+        </article>
       </div>
     </section>
-    <section class="card">
-      <div class="row">
-        <h2>macOS 客户端</h2>
-        <span class="badge">Apple 已公证 · 自动更新</span>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <h2>四大核心模块</h2>
+        <p>首页快控总览聚合全部运行状态，三端共享配置与 iCloud 同步。</p>
       </div>
-      <p>固定直链自动获取最新正式签名安装包，双击即可安装或覆盖升级。</p>
-      <div class="actions">
-        <a class="btn btn-secondary" href="https://github.com/jjh886/inregion-releases/releases/latest/download/InRegion-macOS.pkg">下载最新 InRegion-macOS.pkg</a>
+      <div class="feature-grid">
+        <article class="card">
+          <h3>智能网络代理与分流</h3>
+          <ul>
+            <li>自研 Rust 异步内核 <code>InRegionProxyEngine</code>，支持 Shadowsocks（含 SS2022）、VMess、VLESS（Reality / Vision）、Trojan、Hysteria2、TUIC、SOCKS5 / HTTP 与内置 Tailscale。</li>
+            <li>三端统一管理订阅、节点测速、代理链、网站/规则分流、脚本模块与可视化面板。</li>
+            <li>macOS 支持按应用精细选路；iOS / iPadOS 支持应用规则编辑与家庭网络自动识别。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Claude 防风控体检与痕迹清理</h3>
+          <ul>
+            <li>自动排查出口 IP 地区与稳定性、系统定位与时区一致性及 CLI 环境，提供一键修复方案。</li>
+            <li>内置广告与追踪规则过滤、HTTPS 解密（MITM）及脚本扩展能力，守护日常隐私。</li>
+            <li>Mac 端支持扫描并分类清理 Claude Desktop 与 Claude Code 缓存、日志、Cookie 与设备标识，保留本地项目与 MCP 配置。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>跨设备远程控制与 AI 控制台</h3>
+          <ul>
+            <li>自研 Rust 低延迟引擎 <code>InRegionRemoteEngine</code>（QUIC BBR + TLS 1.3 mTLS + TCP 回退），结合 Bonjour、内置 Tailscale 与 iCloud 自动建连。</li>
+            <li>支持 Mac 虚拟 HiDPI 显示器串流、隐私遮罩、跨设备键鼠触控板与输入法，以及 iOS 画中画。</li>
+            <li>支持 iPhone 虚拟摄像头推流至 Mac CMIO 系统扩展，以及跨设备实时查看与审批 Codex 会话。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>系统级模拟定位</h3>
+          <ul>
+            <li>地图中央固定选点图标，支持十进制经纬度双向同步、围绕中心点缩放、地点搜索与历史记录。</li>
+            <li>Mac 端支持关闭窗口后菜单栏后台保持、登录自动启动与启动后恢复上次模拟位置。</li>
+            <li>iOS / iPadOS 支持后台保持、灵动岛 / 实时活动状态展示，以及本机或 Mac 协助配对授权。</li>
+          </ul>
+        </article>
       </div>
     </section>
+
+    <section id="architecture" class="section">
+      <div class="section-head">
+        <h2>关于项目与技术架构</h2>
+        <p>为什么叫 InRegion，以及背后的跨平台原生工程实现。</p>
+      </div>
+      <div class="arch-grid">
+        <article class="card">
+          <h3>为什么叫 InRegion？</h3>
+          <p>
+            这个名字源自一个现实痛点：为了随时随地稳定使用 Claude。面对严苛的区域校验，单纯切换节点往往不够——出口 IP 抖动、时区与系统定位不一致、历史设备标识残留都可能触发高危风控。
+          </p>
+          <p style="margin-top: 10px;">
+            因此我们将它命名为 <strong>InRegion</strong>——通过网络分流、环境体检、定位对齐、痕迹清理与跨设备协同，让使用环境始终保持自洽且合规：既然规则要求身处允许之地，那就干脆永远 <em>InRegion</em>。
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>技术栈与运行要求</h3>
+          <dl class="specs">
+            <div class="spec-row">
+              <dt>运行系统</dt>
+              <dd>macOS 26+ (Apple Silicon) · iOS / iPadOS 26+</dd>
+            </div>
+            <div class="spec-row">
+              <dt>原生界面</dt>
+              <dd>Swift / SwiftUI / AppKit / UIKit</dd>
+            </div>
+            <div class="spec-row">
+              <dt>自研 Rust 内核</dt>
+              <dd>InRegionProxyEngine · InRegionRemoteEngine</dd>
+            </div>
+            <div class="spec-row">
+              <dt>传输与系统能力</dt>
+              <dd>QUIC (quinn) · TLS 1.3 mTLS · NetworkExtension · CGVirtualDisplay</dd>
+            </div>
+            <div class="spec-row">
+              <dt>数据同步</dt>
+              <dd>CloudKit (iCloud) · Keychain · YAML</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="guide" class="section">
+      <div class="section-head">
+        <h2>快速上手指南</h2>
+        <p>首次安装与日常使用建议。</p>
+      </div>
+      <div class="arch-grid">
+        <article class="card">
+          <h3>iPhone / iPad 安装与升级</h3>
+          <ol>
+            <li>在设备 <strong>Safari</strong> 中打开本页面，点击上方蓝色大按钮「一键无线安装 / 更新」。</li>
+            <li>在系统弹窗中确认安装，返回主屏幕等待 InRegion 图标下载完成。</li>
+            <li>首次使用请按引导授予网络扩展（VPN）与定位权限；后续更新也可直接在 App 内点击「更新」原位升级。</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h3>macOS 安装与定位/风控校验</h3>
+          <ol>
+            <li>下载并双击 <code>InRegion-macOS.pkg</code> 按向导安装；首次开启代理或虚拟摄像头时在「系统设置 → 登录项与扩展」放行扩展。</li>
+            <li>在「网络 → 订阅」导入配置，确保 AI / Claude 分流走支持地区的稳定固定出口节点。</li>
+            <li>开启「过滤与隐私 → Claude 环境体检」，按提示对齐系统定位、时区或清理历史缓存。</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>InRegion · AI 时代的全能工具箱</span>
+      <div class="footer-links">
+        <a href="./ios-manifest.plist">OTA 清单 (plist)</a>
+        <a href="./ios-latest.json">iOS 元数据 (JSON)</a>
+        <a href="./mac-latest.json">macOS 元数据 (JSON)</a>
+      </div>
+    </footer>
   </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isInAppBrowser = /MicroMessenger|QQ\/|MQQBrowser|Weibo|DingTalk/i.test(ua);
+      var isIOS = /iPad|iPhone|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isNonSafariIOS = isIOS && /CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
+      if (isInAppBrowser || isNonSafariIOS) {
+        var hint = document.getElementById("safari-hint");
+        if (hint) hint.classList.add("visible");
+      }
+
+      function formatMB(bytes) {
+        if (!bytes || bytes <= 0) return "";
+        return " · " + (bytes / (1024 * 1024)).toFixed(1) + " MB";
+      }
+
+      function formatDate(iso) {
+        if (!iso) return "";
+        var d = new Date(iso);
+        if (isNaN(d.getTime())) return "";
+        return d.toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" });
+      }
+
+      fetch("./ios-latest.json", { cache: "no-store" })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data || !data.version) return;
+          var meta = document.getElementById("ios-meta");
+          if (meta) {
+            meta.textContent = "v" + data.version + " (" + data.build + ")" + formatMB(data.ipa && data.ipa.size);
+          }
+          var foot = document.getElementById("ios-foot");
+          var dateStr = formatDate(data.pub_date);
+          if (foot && dateStr) {
+            foot.textContent = "最近发布于 " + dateStr + " · 已登记设备 Ad Hoc 分发，App 内支持原位升级";
+          }
+        })
+        .catch(function () {});
+
+      fetch("./mac-latest.json", { cache: "no-store" })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data || !data.version) return;
+          var meta = document.getElementById("mac-meta");
+          if (meta) {
+            meta.textContent = "v" + data.version + " (" + data.build + ")" + formatMB(data.pkg && data.pkg.size);
+          }
+          var foot = document.getElementById("mac-foot");
+          var dateStr = formatDate(data.pub_date);
+          if (foot && dateStr) {
+            foot.textContent = "最近发布于 " + dateStr + " · 含网络代理与虚拟摄像头系统扩展";
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
 </body>
 </html>
