@@ -1,13 +1,13 @@
 {
-  "build" : 357,
+  "build" : 365,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "d37a2c500fb0058ac441e3a0fde130f0627d91b1fead4477b48262aa95101c1c",
-    "size" : 37340953,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.259-b357\/InRegion-iOS-1.4.259-b357.ipa"
+    "sha256" : "6a7f5e99e8c31ec299853958827e006ef7ea200a8285128403e93c4860d93081",
+    "size" : 37486295,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.267-b365\/InRegion-iOS-1.4.267-b365.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore(version): 更新版本号至 1.4.259 (357)\n- feat(mac-windows): 优化菜单栏窗口切换列表与远控多窗口聚焦\/最小化恢复行为\n- feat(remote-files): 优化宿主机 fstatat 扫盘与 256KB 分块，新增 Finder 矢量图标并升级文件传输窗口\n- feat(remote-surfaces-ui): 重塑 AI 新建会话卡片、工具切换弹窗、iOS 输入胶囊与模型深度选择器\n- feat(host-surfaces): 增强 AI 模型目录聚合、思考深度映射及会话重命名\/删除支持\n- perf(remote-transport): 优化 QUIC 流优先级与独立 bulk 错峰泵，扩展远控能力位与停流兼容\n- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线",
-  "pub_date" : "2026-12-08T11:56:48Z",
-  "version" : "1.4.259"
+  "notes" : "- Update version numbers, enhance KeepAlive functionality, and improve network error handling\n- chore(version): 更新版本号至 1.4.259 (357)\n- feat(mac-windows): 优化菜单栏窗口切换列表与远控多窗口聚焦\/最小化恢复行为\n- feat(remote-files): 优化宿主机 fstatat 扫盘与 256KB 分块，新增 Finder 矢量图标并升级文件传输窗口\n- feat(remote-surfaces-ui): 重塑 AI 新建会话卡片、工具切换弹窗、iOS 输入胶囊与模型深度选择器\n- feat(host-surfaces): 增强 AI 模型目录聚合、思考深度映射及会话重命名\/删除支持\n- perf(remote-transport): 优化 QUIC 流优先级与独立 bulk 错峰泵，扩展远控能力位与停流兼容\n- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口",
+  "pub_date" : "2026-12-08T15:56:30Z",
+  "version" : "1.4.267"
 }
