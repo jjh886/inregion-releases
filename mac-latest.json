@@ -1,12 +1,12 @@
 {
-  "build" : 350,
-  "notes" : "- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线\n- feat(host-surfaces): 宿主机新增 SQLite FTS5 会话全文检索、模型目录查询与流式稳定性优化\n- feat(voice): 新增端侧语音口头禅过滤与消失动画，优化音频会话协调与 Fn 语音快捷键引擎\n- feat(remote-core): 扩展远程控制协议支持结束画面会话、AI 全文搜索与模型目录，优化客户端扫描与解码\n- refactor(onboarding): 精简引导向导为 4 步并移除多余完成汇总页\n- fix(mac-updates): 修复 macOS 自动更新退出重启与特权安装器生命周期，降低 Helper 与配对轮询功耗\n- perf(workspace-net): 优化诊断日志锁粒度、iCloud 同步分片与网络防护\/Tailscale 监控\n- perf(mac-network): 优化 macOS 网络代理扩展状态快照、UDP\/DNS 转发与家族进程过滤",
+  "build" : 354,
+  "notes" : "- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线\n- feat(host-surfaces): 宿主机新增 SQLite FTS5 会话全文检索、模型目录查询与流式稳定性优化\n- feat(voice): 新增端侧语音口头禅过滤与消失动画，优化音频会话协调与 Fn 语音快捷键引擎\n- feat(remote-core): 扩展远程控制协议支持结束画面会话、AI 全文搜索与模型目录，优化客户端扫描与解码\n- refactor(onboarding): 精简引导向导为 4 步并移除多余完成汇总页\n- fix(mac-updates): 修复 macOS 自动更新退出重启与特权安装器生命周期，降低 Helper 与配对轮询功耗\n- perf(workspace-net): 优化诊断日志锁粒度、iCloud 同步分片与网络防护\/Tailscale 监控",
   "pkg" : {
-    "ed25519_sig" : "s+hgOfM3iJ2\/ZYSx+uAglewYBMdv\/9H5FuOYUJobFOziHwkEEM0By498R3dFtd9FRuQQ1KASCGbfxPlZjJ+SDg==",
-    "sha256" : "1f5e80b9909f3b9c524fda50468bd6d354ef4ca866c40707a1f8ddff2eec9287",
-    "size" : 45865371,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.252-b350\/InRegion-1.4.252-b350.pkg"
+    "ed25519_sig" : "0sBR\/B3R2RWz9lsbEoUm9YJ29gaptQkafL61iIUsiGo78kHQKYjr6aBqm8y049xDyu6xJGaR0JvQQkto7yGjCQ==",
+    "sha256" : "5c9f2d4ba3155f1e58058a1df0e10ebbf5c69ed07468887bf3e6f88529cab58a",
+    "size" : 45886663,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.256-b354\/InRegion-1.4.256-b354.pkg"
   },
-  "pub_date" : "2026-12-08T09:06:50Z",
-  "version" : "1.4.252"
+  "pub_date" : "2026-12-08T10:26:37Z",
+  "version" : "1.4.256"
 }
