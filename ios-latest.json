@@ -1,13 +1,13 @@
 {
-  "build" : 313,
+  "build" : 335,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "bcd4d4dfd265f1c62876f75ef414bbd0143b38bdca3430653671c06cde9952ca",
-    "size" : 35977902,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.215-b313\/InRegion-iOS-1.4.215-b313.ipa"
+    "sha256" : "5325da2d4fe4afd58f8ae4c1246e43ab39dbf2a1f09efdbf9d3b124a5da684b0",
+    "size" : 36966551,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.237-b335\/InRegion-iOS-1.4.237-b335.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Refactor NetworkPolicy to enhance IPv4 fingerprinting and introduce fallback mechanism\n- Add unit tests for RemoteHostDirectoryBrowser and enhance remote host management\n- feat: 更新版本号至 1.4.203 和 301，修正 NWPath 引用为 Network.NWPath\n- feat: Add multipath dialing for literal IPs and enhance network route handling\n- feat: 删除 InRegionProxyEngine 框架及相关文件以简化项目结构\n- Enhance Remote Host Functionality and Session Management\n- feat: 更新 InRegionProxyEngine 框架，调整库标识符和支持平台，更新构建文件\n- feat: 增强 Tailscale 支持，添加 IP 和域名检查，更新过滤逻辑以排除 Tailscale 流量\n- feat: 更新 macOS 发布工作流，添加 Apple 公证 API 密钥支持并更新版本号\n- feat: 更新多个配置文件的版本号并增强 Antigravity 监视器的处理逻辑\n- Update iOS and macOS project versions and marketing versions; enhance manifest generation and block fetching logic\n- feat: Enhance keyboard input handling and accessibility features",
-  "pub_date" : "2026-12-07T17:51:59Z",
-  "version" : "1.4.215"
+  "notes" : "- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器\n- refactor(surfaces): 重构 AI 会话宿主机文件尾随与流式监控，清理废弃 HostPanelView\n- refactor(cloud-sync): 精简 iCloud 同步冲突合并与传输状态管理\n- refactor(network): 合并跨端网络保护与诊断日志逻辑，精简本地代理与 Tailscale 设置视图\n- refactor(updates): 抽离跨端更新支持逻辑 SharedUpdateSupport\n- refactor(ios): 精简 idevice.h 为最小 FFI ABI 头文件\n- refactor(remote-engine): 接入 NetCommon 与 ml-kem，优化连接超时并支持客户端音频上行",
+  "pub_date" : "2026-12-08T03:10:38Z",
+  "version" : "1.4.237"
 }
