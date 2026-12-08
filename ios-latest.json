@@ -1,13 +1,13 @@
 {
-  "build" : 350,
+  "build" : 354,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "703941130ef4ee17f6d11e359d5968257a3f1a53d1901922637156a87309e3d6",
-    "size" : 37223599,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.252-b350\/InRegion-iOS-1.4.252-b350.ipa"
+    "sha256" : "46166b187f5a02baab8e4ae06d78e391fb31a0bbc4d0308149100690df24d66b",
+    "size" : 37233359,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.256-b354\/InRegion-iOS-1.4.256-b354.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线\n- feat(host-surfaces): 宿主机新增 SQLite FTS5 会话全文检索、模型目录查询与流式稳定性优化\n- feat(voice): 新增端侧语音口头禅过滤与消失动画，优化音频会话协调与 Fn 语音快捷键引擎\n- feat(remote-core): 扩展远程控制协议支持结束画面会话、AI 全文搜索与模型目录，优化客户端扫描与解码\n- refactor(onboarding): 精简引导向导为 4 步并移除多余完成汇总页\n- fix(mac-updates): 修复 macOS 自动更新退出重启与特权安装器生命周期，降低 Helper 与配对轮询功耗\n- perf(workspace-net): 优化诊断日志锁粒度、iCloud 同步分片与网络防护\/Tailscale 监控\n- perf(mac-network): 优化 macOS 网络代理扩展状态快照、UDP\/DNS 转发与家族进程过滤",
-  "pub_date" : "2026-12-08T08:43:45Z",
-  "version" : "1.4.252"
+  "notes" : "- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线\n- feat(host-surfaces): 宿主机新增 SQLite FTS5 会话全文检索、模型目录查询与流式稳定性优化\n- feat(voice): 新增端侧语音口头禅过滤与消失动画，优化音频会话协调与 Fn 语音快捷键引擎\n- feat(remote-core): 扩展远程控制协议支持结束画面会话、AI 全文搜索与模型目录，优化客户端扫描与解码\n- refactor(onboarding): 精简引导向导为 4 步并移除多余完成汇总页\n- fix(mac-updates): 修复 macOS 自动更新退出重启与特权安装器生命周期，降低 Helper 与配对轮询功耗\n- perf(workspace-net): 优化诊断日志锁粒度、iCloud 同步分片与网络防护\/Tailscale 监控",
+  "pub_date" : "2026-12-08T10:30:55Z",
+  "version" : "1.4.256"
 }
