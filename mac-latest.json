@@ -1,12 +1,12 @@
 {
-  "build" : 357,
-  "notes" : "- chore(version): 更新版本号至 1.4.259 (357)\n- feat(mac-windows): 优化菜单栏窗口切换列表与远控多窗口聚焦\/最小化恢复行为\n- feat(remote-files): 优化宿主机 fstatat 扫盘与 256KB 分块，新增 Finder 矢量图标并升级文件传输窗口\n- feat(remote-surfaces-ui): 重塑 AI 新建会话卡片、工具切换弹窗、iOS 输入胶囊与模型深度选择器\n- feat(host-surfaces): 增强 AI 模型目录聚合、思考深度映射及会话重命名\/删除支持\n- perf(remote-transport): 优化 QUIC 流优先级与独立 bulk 错峰泵，扩展远控能力位与停流兼容\n- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线",
+  "build" : 371,
+  "notes" : "- chore(version): 更新版本号至 1.4.273 (371)\n- refactor(mac-remote-window): 拆分巨石 MacRemoteSessionWindow 为多文件模块并同步 Mac 远控界面\n- refactor(remote-session): 拆分 RemoteHostsModel 与远程会话视图，统一双端远控页面与配对流程\n- refactor(remote-surfaces): 拆分巨石 RemoteSurfacesView 为独立 Surfaces 子模块\n- refactor(workspace-shell): 统一双端工作区壳层、概览仪表盘与更新管理视图\n- refactor(network-onboarding): 共享扩展状态与权限引导动作，统一网络防护、云同步与引导向导\n- refactor(local-proxy): 接入 Rust FFI HTTP\/出口探测并统一本地代理与订阅管理视图\n- refactor(ui-system): 统一跨端 Apple 原生设计系统组件与定位地图界面\n- refactor(host-service): 优化宿主机 AI Surfaces 索引与流式监控、麦克风及文件传输引擎\n- perf(network-core): 优化规则编译、iOS Tunnel 与 macOS NetworkCore\/NetworkProxy 网络转发性能\n- refactor(rust-core): 合并 Rust Cargo Workspace 与统一 InRegionCore FFI，新增 HTTP 探测与 LAN 扫描桥接\n- Update version numbers, enhance KeepAlive functionality, and improve network error handling",
   "pkg" : {
-    "ed25519_sig" : "KTOwKkgiUrQNPuWLCxnFeG\/SvkbJEVbjlGCOGrQRoIKBXo1UgLnCQ69NNoYGz0Bs2ZvPffEhFc+sSayq7yovAA==",
-    "sha256" : "8f86aeb243d26b1966b314d0f3f56106cb7dad22d951e8a218d46a0bebeb0cfd",
-    "size" : 46054666,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.259-b357\/InRegion-1.4.259-b357.pkg"
+    "ed25519_sig" : "BBSozkONTWEyWNF1uaXyd4HI6pZaeNGZstyozGR0GBfLEZ25kLKmHGYbREA3iBON+VEoi7GDomTLW0L1TTtkCA==",
+    "sha256" : "fef9995dc0fe3a6fa0fdb513c4ada0c3ffb3aa7385ce3344f0c7fbe85aca1053",
+    "size" : 43003118,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.273-b371\/InRegion-1.4.273-b371.pkg"
   },
-  "pub_date" : "2026-12-08T11:52:26Z",
-  "version" : "1.4.259"
+  "pub_date" : "2026-12-08T17:57:47Z",
+  "version" : "1.4.273"
 }
