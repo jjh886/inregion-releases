@@ -1,12 +1,12 @@
 {
-  "build" : 335,
-  "notes" : "- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器\n- refactor(surfaces): 重构 AI 会话宿主机文件尾随与流式监控，清理废弃 HostPanelView\n- refactor(cloud-sync): 精简 iCloud 同步冲突合并与传输状态管理\n- refactor(network): 合并跨端网络保护与诊断日志逻辑，精简本地代理与 Tailscale 设置视图\n- refactor(updates): 抽离跨端更新支持逻辑 SharedUpdateSupport\n- refactor(ios): 精简 idevice.h 为最小 FFI ABI 头文件\n- refactor(remote-engine): 接入 NetCommon 与 ml-kem，优化连接超时并支持客户端音频上行",
+  "build" : 338,
+  "notes" : "- chore(version): 更新版本号至 1.4.240 (338)\n- feat(remote-ui): 支持状态栏截图点击、独立文件传输窗口并精简快捷控制菜单\n- feat(status-bar): 扩展状态栏真实截图与坐标协议，宿主机抓图并上报磁盘权限状态\n- feat(permissions): 新增完全磁盘访问权限检测、引导步骤与设置项状态展示\n- fix(microphone): 修复虚拟麦克风 HAL 驱动属性过滤与 coreaudiod 重载状态\n- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器\n- refactor(surfaces): 重构 AI 会话宿主机文件尾随与流式监控，清理废弃 HostPanelView",
   "pkg" : {
-    "ed25519_sig" : "1Ko+imUbPqTcONfAaQ79fcA9mkmZCr\/KEHBrotgg9GfgDJKrKJuKy0kHPkNk\/ypk98hYKtGgknCo8pVhKBeEAw==",
-    "sha256" : "32b9bb01f0ce5902b8a9061c590d033c575a109381283c73650de13ffd31d208",
-    "size" : 45308960,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.237-b335\/InRegion-1.4.237-b335.pkg"
+    "ed25519_sig" : "0wp3RR2CPn6cYJpV+JdDejvntSNAUGVy4OB1w4OgibIfQv0iD8I8KI6PaZEJQ3CvYf7XFzqadyJIWjdRhCXaBQ==",
+    "sha256" : "40a9ef82121f77a6770676d3f10714f13b7fa9c7a2d4ca753b0aea9bb29e5e44",
+    "size" : 45341777,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.240-b338\/InRegion-1.4.240-b338.pkg"
   },
-  "pub_date" : "2026-12-08T02:55:08Z",
-  "version" : "1.4.237"
+  "pub_date" : "2026-12-08T04:40:40Z",
+  "version" : "1.4.240"
 }
