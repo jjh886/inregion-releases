@@ -1,12 +1,12 @@
 {
-  "build" : 354,
-  "notes" : "- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线\n- feat(host-surfaces): 宿主机新增 SQLite FTS5 会话全文检索、模型目录查询与流式稳定性优化\n- feat(voice): 新增端侧语音口头禅过滤与消失动画，优化音频会话协调与 Fn 语音快捷键引擎\n- feat(remote-core): 扩展远程控制协议支持结束画面会话、AI 全文搜索与模型目录，优化客户端扫描与解码\n- refactor(onboarding): 精简引导向导为 4 步并移除多余完成汇总页\n- fix(mac-updates): 修复 macOS 自动更新退出重启与特权安装器生命周期，降低 Helper 与配对轮询功耗\n- perf(workspace-net): 优化诊断日志锁粒度、iCloud 同步分片与网络防护\/Tailscale 监控",
+  "build" : 357,
+  "notes" : "- chore(version): 更新版本号至 1.4.259 (357)\n- feat(mac-windows): 优化菜单栏窗口切换列表与远控多窗口聚焦\/最小化恢复行为\n- feat(remote-files): 优化宿主机 fstatat 扫盘与 256KB 分块，新增 Finder 矢量图标并升级文件传输窗口\n- feat(remote-surfaces-ui): 重塑 AI 新建会话卡片、工具切换弹窗、iOS 输入胶囊与模型深度选择器\n- feat(host-surfaces): 增强 AI 模型目录聚合、思考深度映射及会话重命名\/删除支持\n- perf(remote-transport): 优化 QUIC 流优先级与独立 bulk 错峰泵，扩展远控能力位与停流兼容\n- Enhance video decoding and keyframe handling in RemoteVideoCanvas and related components\n- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线",
   "pkg" : {
-    "ed25519_sig" : "0sBR\/B3R2RWz9lsbEoUm9YJ29gaptQkafL61iIUsiGo78kHQKYjr6aBqm8y049xDyu6xJGaR0JvQQkto7yGjCQ==",
-    "sha256" : "5c9f2d4ba3155f1e58058a1df0e10ebbf5c69ed07468887bf3e6f88529cab58a",
-    "size" : 45886663,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.256-b354\/InRegion-1.4.256-b354.pkg"
+    "ed25519_sig" : "KTOwKkgiUrQNPuWLCxnFeG\/SvkbJEVbjlGCOGrQRoIKBXo1UgLnCQ69NNoYGz0Bs2ZvPffEhFc+sSayq7yovAA==",
+    "sha256" : "8f86aeb243d26b1966b314d0f3f56106cb7dad22d951e8a218d46a0bebeb0cfd",
+    "size" : 46054666,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.259-b357\/InRegion-1.4.259-b357.pkg"
   },
-  "pub_date" : "2026-12-08T10:26:37Z",
-  "version" : "1.4.256"
+  "pub_date" : "2026-12-08T11:52:26Z",
+  "version" : "1.4.259"
 }
