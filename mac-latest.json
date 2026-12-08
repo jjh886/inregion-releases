@@ -1,12 +1,12 @@
 {
-  "build" : 338,
-  "notes" : "- chore(version): 更新版本号至 1.4.240 (338)\n- feat(remote-ui): 支持状态栏截图点击、独立文件传输窗口并精简快捷控制菜单\n- feat(status-bar): 扩展状态栏真实截图与坐标协议，宿主机抓图并上报磁盘权限状态\n- feat(permissions): 新增完全磁盘访问权限检测、引导步骤与设置项状态展示\n- fix(microphone): 修复虚拟麦克风 HAL 驱动属性过滤与 coreaudiod 重载状态\n- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器\n- refactor(surfaces): 重构 AI 会话宿主机文件尾随与流式监控，清理废弃 HostPanelView",
+  "build" : 339,
+  "notes" : "- feat(release): 更新 iOS 和 macOS 发布工作流以刷新阿里云 CDN，优化附件气泡显示 fix(version): 更新版本号至 1.4.241\n- chore(version): 更新版本号至 1.4.240 (338)\n- feat(remote-ui): 支持状态栏截图点击、独立文件传输窗口并精简快捷控制菜单\n- feat(status-bar): 扩展状态栏真实截图与坐标协议，宿主机抓图并上报磁盘权限状态\n- feat(permissions): 新增完全磁盘访问权限检测、引导步骤与设置项状态展示\n- fix(microphone): 修复虚拟麦克风 HAL 驱动属性过滤与 coreaudiod 重载状态\n- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器",
   "pkg" : {
-    "ed25519_sig" : "0wp3RR2CPn6cYJpV+JdDejvntSNAUGVy4OB1w4OgibIfQv0iD8I8KI6PaZEJQ3CvYf7XFzqadyJIWjdRhCXaBQ==",
-    "sha256" : "40a9ef82121f77a6770676d3f10714f13b7fa9c7a2d4ca753b0aea9bb29e5e44",
-    "size" : 45341777,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.240-b338\/InRegion-1.4.240-b338.pkg"
+    "ed25519_sig" : "JLKzd9bU14bCnhlStz8Vb7XD4v7CZLZ8Sl7hiwDXp7Oy4NbP\/QEV9PQFPxKo5k3vckWjE+xplJ79nGxP3gSjBg==",
+    "sha256" : "8dc5a5b40efce7f7d4a0b425156ff8cdf406cda83929a2d9f1e91a22e639140b",
+    "size" : 45331081,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.241-b339\/InRegion-1.4.241-b339.pkg"
   },
-  "pub_date" : "2026-12-08T04:40:40Z",
-  "version" : "1.4.240"
+  "pub_date" : "2026-12-08T06:17:37Z",
+  "version" : "1.4.241"
 }
