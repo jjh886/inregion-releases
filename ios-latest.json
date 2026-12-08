@@ -1,13 +1,13 @@
 {
-  "build" : 338,
+  "build" : 339,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "44c7c6f63d9b26c416947f7da6a62a19e2e27dfccea86e392ab009f47d9bf5d3",
-    "size" : 36968351,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.240-b338\/InRegion-iOS-1.4.240-b338.ipa"
+    "sha256" : "d43e199e8a957e8fd7dff361cdb02bb81392a1dcd3b79439c38d4c56a7a52062",
+    "size" : 36968156,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.241-b339\/InRegion-iOS-1.4.241-b339.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore(version): 更新版本号至 1.4.240 (338)\n- feat(remote-ui): 支持状态栏截图点击、独立文件传输窗口并精简快捷控制菜单\n- feat(status-bar): 扩展状态栏真实截图与坐标协议，宿主机抓图并上报磁盘权限状态\n- feat(permissions): 新增完全磁盘访问权限检测、引导步骤与设置项状态展示\n- fix(microphone): 修复虚拟麦克风 HAL 驱动属性过滤与 coreaudiod 重载状态\n- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器\n- refactor(surfaces): 重构 AI 会话宿主机文件尾随与流式监控，清理废弃 HostPanelView",
-  "pub_date" : "2026-12-08T04:21:11Z",
-  "version" : "1.4.240"
+  "notes" : "- feat(release): 更新 iOS 和 macOS 发布工作流以刷新阿里云 CDN，优化附件气泡显示 fix(version): 更新版本号至 1.4.241\n- chore(version): 更新版本号至 1.4.240 (338)\n- feat(remote-ui): 支持状态栏截图点击、独立文件传输窗口并精简快捷控制菜单\n- feat(status-bar): 扩展状态栏真实截图与坐标协议，宿主机抓图并上报磁盘权限状态\n- feat(permissions): 新增完全磁盘访问权限检测、引导步骤与设置项状态展示\n- fix(microphone): 修复虚拟麦克风 HAL 驱动属性过滤与 coreaudiod 重载状态\n- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器",
+  "pub_date" : "2026-12-08T06:08:35Z",
+  "version" : "1.4.241"
 }
