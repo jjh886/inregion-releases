@@ -1,12 +1,12 @@
 {
-  "build" : 339,
-  "notes" : "- feat(release): 更新 iOS 和 macOS 发布工作流以刷新阿里云 CDN，优化附件气泡显示 fix(version): 更新版本号至 1.4.241\n- chore(version): 更新版本号至 1.4.240 (338)\n- feat(remote-ui): 支持状态栏截图点击、独立文件传输窗口并精简快捷控制菜单\n- feat(status-bar): 扩展状态栏真实截图与坐标协议，宿主机抓图并上报磁盘权限状态\n- feat(permissions): 新增完全磁盘访问权限检测、引导步骤与设置项状态展示\n- fix(microphone): 修复虚拟麦克风 HAL 驱动属性过滤与 coreaudiod 重载状态\n- chore(version): 更新版本号至 1.4.237 (335)\n- feat(remote-session): 重构跨端会话重连与遮罩组件，优化启动模式、触摸手势与状态栏启动台\n- refactor(onboarding): 精简引导视觉与配对演示视图，新增虚拟麦克风权限引导项\n- feat(virtual-mic-cam): 新增 macOS 虚拟麦克风 HAL 驱动安装与跨端摄像头\/麦克风采集\n- feat(remote-protocol): 扩展远程控制协议与宿主机支持虚拟麦克风和状态栏菜单\n- feat(remote-files): 实现仿 Finder 双栏文件浏览器与远程文件选择器",
+  "build" : 350,
+  "notes" : "- chore(version): 更新版本号至 1.4.252 (350)\n- refactor(remote-client-ui): 拆分摄像头推流管线与远控设置\/手势演示子视图，优化双端会话交互\n- feat(remote-surfaces-ui): 新增 AI 全文搜索、模型与思考深度选择器、附件预览与 macOS 富文本输入框\n- refactor(remote-files): 拆分 Finder 浏览器与文件传输 Store 模块并优化双栏传输窗口\n- feat(host-service): 支持无画面 admitted AI\/文件会话与按需结束推流，优化宿主机空闲功耗与捕获管线\n- feat(host-surfaces): 宿主机新增 SQLite FTS5 会话全文检索、模型目录查询与流式稳定性优化\n- feat(voice): 新增端侧语音口头禅过滤与消失动画，优化音频会话协调与 Fn 语音快捷键引擎\n- feat(remote-core): 扩展远程控制协议支持结束画面会话、AI 全文搜索与模型目录，优化客户端扫描与解码\n- refactor(onboarding): 精简引导向导为 4 步并移除多余完成汇总页\n- fix(mac-updates): 修复 macOS 自动更新退出重启与特权安装器生命周期，降低 Helper 与配对轮询功耗\n- perf(workspace-net): 优化诊断日志锁粒度、iCloud 同步分片与网络防护\/Tailscale 监控\n- perf(mac-network): 优化 macOS 网络代理扩展状态快照、UDP\/DNS 转发与家族进程过滤",
   "pkg" : {
-    "ed25519_sig" : "JLKzd9bU14bCnhlStz8Vb7XD4v7CZLZ8Sl7hiwDXp7Oy4NbP\/QEV9PQFPxKo5k3vckWjE+xplJ79nGxP3gSjBg==",
-    "sha256" : "8dc5a5b40efce7f7d4a0b425156ff8cdf406cda83929a2d9f1e91a22e639140b",
-    "size" : 45331081,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.241-b339\/InRegion-1.4.241-b339.pkg"
+    "ed25519_sig" : "s+hgOfM3iJ2\/ZYSx+uAglewYBMdv\/9H5FuOYUJobFOziHwkEEM0By498R3dFtd9FRuQQ1KASCGbfxPlZjJ+SDg==",
+    "sha256" : "1f5e80b9909f3b9c524fda50468bd6d354ef4ca866c40707a1f8ddff2eec9287",
+    "size" : 45865371,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.252-b350\/InRegion-1.4.252-b350.pkg"
   },
-  "pub_date" : "2026-12-08T06:17:37Z",
-  "version" : "1.4.241"
+  "pub_date" : "2026-12-08T09:06:50Z",
+  "version" : "1.4.252"
 }
