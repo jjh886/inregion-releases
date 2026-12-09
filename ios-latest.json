@@ -1,13 +1,13 @@
 {
-  "build" : 404,
+  "build" : 409,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "975d97b2677b54efb36c3b010f30ad49b358c2f66181646df879cd1f7c43f55d",
-    "size" : 37588282,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.306-b404\/InRegion-iOS-1.4.306-b404.ipa"
+    "sha256" : "180c982d8266f4e3689546700fc98d861fe2240e004c58ebca41d424fc994936",
+    "size" : 37595597,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.311-b409\/InRegion-iOS-1.4.311-b409.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff\n- feat(file-browser): 支持远程 .app 应用本体图标展示并统一 iOS 与 Mac 文件夹样式\n- fix(remote-input): 修复 CGEventTap 键码安全转换、Fn 监听线程释放与宿主机隐私屏稳定性\n- feat(remote-resolution): 支持主机分辨率策略配置（默认\/指定\/自适应）并统一会话分辨率与设置交互\n- chore(version): 更新版本号至 1.4.299 (397)\n- feat(mac-remote-window): 新增 Mac 键盘独占拦截协调器，优化标签栏、全屏切换条与多窗口管理\n- feat(remote-ui): 新增快捷附件预览拆分子视图、卡片选择器与分辨率切换弹窗\n- feat(remote-surfaces-ui): 优化 AI 工具切换、分支弹窗、草稿提示与语音\/媒体输入栏\n- feat(mac-app-lock): 新增 macOS 应用锁（Touch ID\/密码保护）与主窗口\/菜单栏行为优化",
-  "pub_date" : "2026-12-09T11:51:22Z",
-  "version" : "1.4.306"
+  "notes" : "- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff\n- feat(file-browser): 支持远程 .app 应用本体图标展示并统一 iOS 与 Mac 文件夹样式\n- fix(remote-input): 修复 CGEventTap 键码安全转换、Fn 监听线程释放与宿主机隐私屏稳定性\n- feat(remote-resolution): 支持主机分辨率策略配置（默认\/指定\/自适应）并统一会话分辨率与设置交互",
+  "pub_date" : "2026-12-09T13:07:31Z",
+  "version" : "1.4.311"
 }
