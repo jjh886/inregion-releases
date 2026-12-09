@@ -1,13 +1,13 @@
 {
-  "build" : 402,
+  "build" : 404,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "f805ecfa5e0e61d8147a5de20f31d9a60f9a6ea2996aecab6b0a71c5b60d82e7",
-    "size" : 37585099,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.304-b402\/InRegion-iOS-1.4.304-b402.ipa"
+    "sha256" : "975d97b2677b54efb36c3b010f30ad49b358c2f66181646df879cd1f7c43f55d",
+    "size" : 37588282,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.306-b404\/InRegion-iOS-1.4.306-b404.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff\n- feat(file-browser): 支持远程 .app 应用本体图标展示并统一 iOS 与 Mac 文件夹样式\n- fix(remote-input): 修复 CGEventTap 键码安全转换、Fn 监听线程释放与宿主机隐私屏稳定性\n- feat(remote-resolution): 支持主机分辨率策略配置（默认\/指定\/自适应）并统一会话分辨率与设置交互\n- chore(version): 更新版本号至 1.4.299 (397)\n- feat(mac-remote-window): 新增 Mac 键盘独占拦截协调器，优化标签栏、全屏切换条与多窗口管理\n- feat(remote-ui): 新增快捷附件预览拆分子视图、卡片选择器与分辨率切换弹窗\n- feat(remote-surfaces-ui): 优化 AI 工具切换、分支弹窗、草稿提示与语音\/媒体输入栏\n- feat(mac-app-lock): 新增 macOS 应用锁（Touch ID\/密码保护）与主窗口\/菜单栏行为优化\n- refactor(workspace-ui): 抽离 MacWindowChrome 公共窗口修饰与优化本地代理、控件样式\n- feat(host-service): 宿主机支持物理显示器分辨率切换、系统快捷键\/HID 注入及 AI Surfaces 优化",
-  "pub_date" : "2026-12-09T10:55:08Z",
-  "version" : "1.4.304"
+  "notes" : "- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff\n- feat(file-browser): 支持远程 .app 应用本体图标展示并统一 iOS 与 Mac 文件夹样式\n- fix(remote-input): 修复 CGEventTap 键码安全转换、Fn 监听线程释放与宿主机隐私屏稳定性\n- feat(remote-resolution): 支持主机分辨率策略配置（默认\/指定\/自适应）并统一会话分辨率与设置交互\n- chore(version): 更新版本号至 1.4.299 (397)\n- feat(mac-remote-window): 新增 Mac 键盘独占拦截协调器，优化标签栏、全屏切换条与多窗口管理\n- feat(remote-ui): 新增快捷附件预览拆分子视图、卡片选择器与分辨率切换弹窗\n- feat(remote-surfaces-ui): 优化 AI 工具切换、分支弹窗、草稿提示与语音\/媒体输入栏\n- feat(mac-app-lock): 新增 macOS 应用锁（Touch ID\/密码保护）与主窗口\/菜单栏行为优化",
+  "pub_date" : "2026-12-09T11:51:22Z",
+  "version" : "1.4.306"
 }
