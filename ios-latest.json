@@ -1,13 +1,13 @@
 {
-  "build" : 376,
+  "build" : 379,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "79f107825df9edac7244d2eeaf4807a106e752aea6d3e9cf69f6edccc6120593",
-    "size" : 37460808,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.278-b376\/InRegion-iOS-1.4.278-b376.ipa"
+    "sha256" : "625ab623bc08ca4dbe0de15ac402050ae95c4c2b1db39bb4766f4a7a9519fd40",
+    "size" : 37466322,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.281-b379\/InRegion-iOS-1.4.281-b379.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore(version): 更新版本号至 1.4.278 (376)\n- feat(surfaces-draft): 重塑 AI 新建、分支与切工具为内联草稿对话体验，打通图标缓存与自动聚焦\n- feat(surfaces-components): 新增 AI 工具图标组件，升级双列滚轮模型深度选择器与输入自动聚焦\n- Refactor MacRemoteSessionWindowManager and MacRemoteTabSession for improved tab management and lifecycle handling\n- chore(version): 更新版本号至 1.4.273 (371)\n- refactor(mac-remote-window): 拆分巨石 MacRemoteSessionWindow 为多文件模块并同步 Mac 远控界面\n- refactor(remote-session): 拆分 RemoteHostsModel 与远程会话视图，统一双端远控页面与配对流程\n- refactor(remote-surfaces): 拆分巨石 RemoteSurfacesView 为独立 Surfaces 子模块\n- refactor(workspace-shell): 统一双端工作区壳层、概览仪表盘与更新管理视图\n- refactor(network-onboarding): 共享扩展状态与权限引导动作，统一网络防护、云同步与引导向导\n- refactor(local-proxy): 接入 Rust FFI HTTP\/出口探测并统一本地代理与订阅管理视图\n- refactor(ui-system): 统一跨端 Apple 原生设计系统组件与定位地图界面",
-  "pub_date" : "2026-12-08T20:19:10Z",
-  "version" : "1.4.278"
+  "notes" : "- chore(version): 更新版本号至 1.4.281 (379)\n- fix(remote-pip): 按需创建画中画控制器，避免退后台自动触发小窗\n- fix(surfaces): 修复 iOS 详情右上角原生按钮与 Antigravity 桌面会话路由及自动发送\n- chore(version): 更新版本号至 1.4.278 (376)\n- feat(surfaces-draft): 重塑 AI 新建、分支与切工具为内联草稿对话体验，打通图标缓存与自动聚焦\n- feat(surfaces-components): 新增 AI 工具图标组件，升级双列滚轮模型深度选择器与输入自动聚焦\n- Refactor MacRemoteSessionWindowManager and MacRemoteTabSession for improved tab management and lifecycle handling\n- chore(version): 更新版本号至 1.4.273 (371)\n- refactor(mac-remote-window): 拆分巨石 MacRemoteSessionWindow 为多文件模块并同步 Mac 远控界面\n- refactor(remote-session): 拆分 RemoteHostsModel 与远程会话视图，统一双端远控页面与配对流程\n- refactor(remote-surfaces): 拆分巨石 RemoteSurfacesView 为独立 Surfaces 子模块\n- refactor(workspace-shell): 统一双端工作区壳层、概览仪表盘与更新管理视图",
+  "pub_date" : "2026-12-09T01:42:31Z",
+  "version" : "1.4.281"
 }
