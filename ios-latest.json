@@ -1,13 +1,13 @@
 {
-  "build" : 411,
+  "build" : 413,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "84dbe23c7df6ebcfb043bfd3aa84588ce046aeb899bf026d21c789537f7acc14",
-    "size" : 37609891,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.313-b411\/InRegion-iOS-1.4.313-b411.ipa"
+    "sha256" : "21790420bcc1c04b36a8c05dbb83094760d9dac97ed3ef866623ce96318856ab",
+    "size" : 37647636,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.315-b413\/InRegion-iOS-1.4.315-b413.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff\n- feat(file-browser): 支持远程 .app 应用本体图标展示并统一 iOS 与 Mac 文件夹样式\n- fix(remote-input): 修复 CGEventTap 键码安全转换、Fn 监听线程释放与宿主机隐私屏稳定性",
-  "pub_date" : "2026-12-09T15:29:47Z",
-  "version" : "1.4.313"
+  "notes" : "- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff",
+  "pub_date" : "2026-12-09T16:20:46Z",
+  "version" : "1.4.315"
 }
