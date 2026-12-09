@@ -1,12 +1,12 @@
 {
-  "build" : 397,
-  "notes" : "- chore(version): 更新版本号至 1.4.299 (397)\n- feat(mac-remote-window): 新增 Mac 键盘独占拦截协调器，优化标签栏、全屏切换条与多窗口管理\n- feat(remote-ui): 新增快捷附件预览拆分子视图、卡片选择器与分辨率切换弹窗\n- feat(remote-surfaces-ui): 优化 AI 工具切换、分支弹窗、草稿提示与语音\/媒体输入栏\n- feat(mac-app-lock): 新增 macOS 应用锁（Touch ID\/密码保护）与主窗口\/菜单栏行为优化\n- refactor(workspace-ui): 抽离 MacWindowChrome 公共窗口修饰与优化本地代理、控件样式\n- feat(host-service): 宿主机支持物理显示器分辨率切换、系统快捷键\/HID 注入及 AI Surfaces 优化\n- feat(remote-protocol): 新增 USB HID 按键映射与物理显示器分辨率切换协议\n- refactor(rust-core): 精简 ProxyEngine\/RemoteEngine、优化 DNS\/HTTP\/MITM\/TLS 与探测\n- Refactor MobilePairingService and related components for improved AFC directory handling\n- chore(version): 更新版本号至 1.4.281 (379)\n- fix(remote-pip): 按需创建画中画控制器，避免退后台自动触发小窗",
+  "build" : 402,
+  "notes" : "- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff\n- feat(file-browser): 支持远程 .app 应用本体图标展示并统一 iOS 与 Mac 文件夹样式\n- fix(remote-input): 修复 CGEventTap 键码安全转换、Fn 监听线程释放与宿主机隐私屏稳定性\n- feat(remote-resolution): 支持主机分辨率策略配置（默认\/指定\/自适应）并统一会话分辨率与设置交互\n- chore(version): 更新版本号至 1.4.299 (397)\n- feat(mac-remote-window): 新增 Mac 键盘独占拦截协调器，优化标签栏、全屏切换条与多窗口管理\n- feat(remote-ui): 新增快捷附件预览拆分子视图、卡片选择器与分辨率切换弹窗\n- feat(remote-surfaces-ui): 优化 AI 工具切换、分支弹窗、草稿提示与语音\/媒体输入栏\n- feat(mac-app-lock): 新增 macOS 应用锁（Touch ID\/密码保护）与主窗口\/菜单栏行为优化\n- refactor(workspace-ui): 抽离 MacWindowChrome 公共窗口修饰与优化本地代理、控件样式\n- feat(host-service): 宿主机支持物理显示器分辨率切换、系统快捷键\/HID 注入及 AI Surfaces 优化",
   "pkg" : {
-    "ed25519_sig" : "qkfYkxnzdf+x5wTIRkOR8IaLeZ1ILZL\/lIModRhn1f1uBeTWIqHXvBxQBkMA1XabY3xzFNiXrzH6NNuuB8PzAw==",
-    "sha256" : "46adc76dadc3c35a9abf70ead29d21c206c59075e4e85a2a2e91bf375a6c198b",
-    "size" : 43441608,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.299-b397\/InRegion-1.4.299-b397.pkg"
+    "ed25519_sig" : "BMu2DpXd5d7emWO3Qx7g4E1qFvDeIyM7G4MmQy9FCY0Azsvffv14IQnpPFnrRNJa3bDVY6v6keK9A82icZGRAA==",
+    "sha256" : "bda440ac6e099b679f65312a39340341b975ff1d77110eaac5aa944825849660",
+    "size" : 43577242,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.304-b402\/InRegion-1.4.304-b402.pkg"
   },
-  "pub_date" : "2026-12-09T08:17:38Z",
-  "version" : "1.4.299"
+  "pub_date" : "2026-12-09T11:02:01Z",
+  "version" : "1.4.304"
 }
