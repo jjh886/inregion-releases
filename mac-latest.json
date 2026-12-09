@@ -1,12 +1,12 @@
 {
-  "build" : 379,
-  "notes" : "- chore(version): 更新版本号至 1.4.281 (379)\n- fix(remote-pip): 按需创建画中画控制器，避免退后台自动触发小窗\n- fix(surfaces): 修复 iOS 详情右上角原生按钮与 Antigravity 桌面会话路由及自动发送\n- chore(version): 更新版本号至 1.4.278 (376)\n- feat(surfaces-draft): 重塑 AI 新建、分支与切工具为内联草稿对话体验，打通图标缓存与自动聚焦\n- feat(surfaces-components): 新增 AI 工具图标组件，升级双列滚轮模型深度选择器与输入自动聚焦\n- Refactor MacRemoteSessionWindowManager and MacRemoteTabSession for improved tab management and lifecycle handling\n- chore(version): 更新版本号至 1.4.273 (371)\n- refactor(mac-remote-window): 拆分巨石 MacRemoteSessionWindow 为多文件模块并同步 Mac 远控界面\n- refactor(remote-session): 拆分 RemoteHostsModel 与远程会话视图，统一双端远控页面与配对流程\n- refactor(remote-surfaces): 拆分巨石 RemoteSurfacesView 为独立 Surfaces 子模块\n- refactor(workspace-shell): 统一双端工作区壳层、概览仪表盘与更新管理视图",
+  "build" : 383,
+  "notes" : "- Refactor MobilePairingService and related components for improved AFC directory handling\n- chore(version): 更新版本号至 1.4.281 (379)\n- fix(remote-pip): 按需创建画中画控制器，避免退后台自动触发小窗\n- fix(surfaces): 修复 iOS 详情右上角原生按钮与 Antigravity 桌面会话路由及自动发送\n- chore(version): 更新版本号至 1.4.278 (376)\n- feat(surfaces-draft): 重塑 AI 新建、分支与切工具为内联草稿对话体验，打通图标缓存与自动聚焦\n- feat(surfaces-components): 新增 AI 工具图标组件，升级双列滚轮模型深度选择器与输入自动聚焦\n- Refactor MacRemoteSessionWindowManager and MacRemoteTabSession for improved tab management and lifecycle handling\n- chore(version): 更新版本号至 1.4.273 (371)\n- refactor(mac-remote-window): 拆分巨石 MacRemoteSessionWindow 为多文件模块并同步 Mac 远控界面\n- refactor(remote-session): 拆分 RemoteHostsModel 与远程会话视图，统一双端远控页面与配对流程\n- refactor(remote-surfaces): 拆分巨石 RemoteSurfacesView 为独立 Surfaces 子模块",
   "pkg" : {
-    "ed25519_sig" : "7WPl9kutcGJh\/Mj+H+o5Ruzcg4cfm+8AwXszL2Te2PnTLIw79Suc1US0wCN6gtF9mQs\/aBL\/sVOULdjFrGV8Dw==",
-    "sha256" : "d91d477c10111ee45fc989aae25293f57cfd2159a4d54a30bc97a3059f7d5030",
-    "size" : 43130325,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.281-b379\/InRegion-1.4.281-b379.pkg"
+    "ed25519_sig" : "MlUqJ5m4sNnkr7njivcBfyddGmtJI4CoNWmlIwPHhNeyKWhmytf8ariTZQcDgUtvZ5pjPcxh6f5MEJTJ3aR6CQ==",
+    "sha256" : "e18f882955f340344e0f95136adec3273173069a022f80ec2345aface3beff1a",
+    "size" : 43217417,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.285-b383\/InRegion-1.4.285-b383.pkg"
   },
-  "pub_date" : "2026-12-09T01:49:43Z",
-  "version" : "1.4.281"
+  "pub_date" : "2026-12-09T04:24:41Z",
+  "version" : "1.4.285"
 }
