@@ -1,12 +1,12 @@
 {
-  "build" : 413,
-  "notes" : "- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制\n- feat(host-surfaces): Antigravity 新建默认走桌面 App，并为 Claude 与 Antigravity 生成标准 Unified Diff",
+  "build" : 415,
+  "notes" : "- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)\n- fix(remote-voice-ui): 优化远控语音输入栏与键盘\/语音底栏避让偏移计算\n- feat(surfaces-ui): 新增 AI 模式红绿 Diff 视图、发送排队托盘、会话草稿持久化与图片右键复制",
   "pkg" : {
-    "ed25519_sig" : "y+4Jxyv1KOX3oY3NiIamSpTB\/SVxaYkV5NKjg2YDddog74LCERG3GN560qvwG6HNAbjR8NuI0kfR4Q+JH3FqDw==",
-    "sha256" : "1e4affcb58d64d262fb71c7d9c47bea38cfc1656120a8c54d4e9c0ff4b396d46",
-    "size" : 43668707,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.315-b413\/InRegion-1.4.315-b413.pkg"
+    "ed25519_sig" : "2\/1JwBZCMifUmQF0okD0vauYeClWkqx7NNmNVVHq15ce15q4ztQG74\/LwpDnUAaHBJQi2zflAOM+Ek6vmT34DQ==",
+    "sha256" : "95b2368dc07c596a808cdbaed8c0425cbbfe2b681655c4114afa04efa0122e1d",
+    "size" : 43679093,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.317-b415\/InRegion-1.4.317-b415.pkg"
   },
-  "pub_date" : "2026-12-09T16:14:42Z",
-  "version" : "1.4.315"
+  "pub_date" : "2026-12-10T03:52:20Z",
+  "version" : "1.4.317"
 }
