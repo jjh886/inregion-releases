@@ -1,12 +1,12 @@
 {
-  "build" : 418,
-  "notes" : "- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)",
+  "build" : 420,
+  "notes" : "- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测",
   "pkg" : {
-    "ed25519_sig" : "FXjXaDO2zYJEr3SXzXPKSumjEFLwmkrCOxgcAkCkHqQt8JudarbcQ1gENNUUEZ2nDQ7N5OHtRXfCiLnW5nI3Dg==",
-    "sha256" : "f3974af0c7573e585df6063244d39aa60c4db47ada6faa9614899aba7cfe9ad8",
-    "size" : 43749221,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.320-b418\/InRegion-1.4.320-b418.pkg"
+    "ed25519_sig" : "jQGKBm\/HWOrPkxDYVdcxliPT0u3tUBzf4ye7fEHPXQQNY7LFj9jeIJbIVwfRWua6EDKhTH+YMxFSQ6la4dtEBw==",
+    "sha256" : "a70489728c36040f6ba694df223d559fe410c16b45fc1d39573c4f9086690fe3",
+    "size" : 43810429,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.322-b420\/InRegion-1.4.322-b420.pkg"
   },
-  "pub_date" : "2026-12-10T08:21:56Z",
-  "version" : "1.4.320"
+  "pub_date" : "2026-12-10T10:20:50Z",
+  "version" : "1.4.322"
 }
