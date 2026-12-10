@@ -1,12 +1,12 @@
 {
-  "build" : 423,
-  "notes" : "- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构",
+  "build" : 424,
+  "notes" : "- Refactor detach functionality in MacRemoteFullScreenSwitcherBar and related components\n- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题",
   "pkg" : {
-    "ed25519_sig" : "RoHsh1Y6T7TZjs9h9iI+dMPY0XzAS0eWiiDushQ1scMei8cEPm0qn0YXfJggXzJM9A0PBWNEv8A8LN0GKDOODg==",
-    "sha256" : "76a933458683b66ec90e5d49ca758294daac44a508f82a685e410b6078b10e84",
-    "size" : 43866895,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.325-b423\/InRegion-1.4.325-b423.pkg"
+    "ed25519_sig" : "1OsXWlu1VG8VtExZXBrCCSi6mhmyArHF0G\/Rx5SH6evOg0wNtXAUGTGwFFOylbYck3Fe9P5EIvImz7w0Tr0PAQ==",
+    "sha256" : "495e06308dd9614013ee36410e514411b6bee36ce16eb1cdfeead11e4271a6a2",
+    "size" : 43854501,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.326-b424\/InRegion-1.4.326-b424.pkg"
   },
-  "pub_date" : "2026-12-10T13:42:06Z",
-  "version" : "1.4.325"
+  "pub_date" : "2026-12-10T14:38:54Z",
+  "version" : "1.4.326"
 }
