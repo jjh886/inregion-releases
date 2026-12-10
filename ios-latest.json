@@ -1,13 +1,13 @@
 {
-  "build" : 418,
+  "build" : 420,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "6e276ee807d6362ae8356f5cea8595f19d47832b6896272f612799ec9f0575df",
-    "size" : 37687661,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.320-b418\/InRegion-iOS-1.4.320-b418.ipa"
+    "sha256" : "197fe982dbce61380a8af57c5a45a02922ed30f903679c31ec8f1fa554650bf2",
+    "size" : 37687647,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.322-b420\/InRegion-iOS-1.4.322-b420.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测\n- chore(version): 更新版本号至 1.4.306 (404)",
-  "pub_date" : "2026-12-10T08:25:46Z",
-  "version" : "1.4.320"
+  "notes" : "- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs\n- chore(version): 更新版本号至 1.4.311 (409)\n- feat(remote-surfaces-ui): 优化 AI 输入栏、语音\/媒体控制、模型深度选择器与远程会话交互\n- fix(ui): 修复定位最近记录、自适应组件及应用规则选择器交互细节\n- fix(host-service): 优化宿主机 AI 在线状态与会话列表\/控制逻辑，补充 Surfaces 与 Relay 回归测试\n- feat(surfaces-core): 新增 SurfaceInputMatching 匹配辅助与单测",
+  "pub_date" : "2026-12-10T10:14:27Z",
+  "version" : "1.4.322"
 }
