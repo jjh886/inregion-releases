@@ -1,13 +1,13 @@
 {
-  "build" : 422,
+  "build" : 423,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "66ed5ccf3f33a5acd13f3ca5b99caf524faf4d2732e1ce765924c4def182a10e",
-    "size" : 37693695,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.324-b422\/InRegion-iOS-1.4.324-b422.ipa"
+    "sha256" : "bd122782f12900e6b40cefc22d8c4d6c90b32f3c3b89c10e03ca9236e217dd33",
+    "size" : 37694351,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.325-b423\/InRegion-iOS-1.4.325-b423.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构\n- Refactor network bypass logic and improve handling of private IPs",
-  "pub_date" : "2026-12-10T12:00:53Z",
-  "version" : "1.4.324"
+  "notes" : "- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs\n- fix(surfaces): 修复 Antigravity\/Codex\/Claude 桌面输入框定位与任务中断失效问题\n- refactor(tailscale-ui): 拆分 Tailscale 设备与设置视图组件并优化界面结构",
+  "pub_date" : "2026-12-10T13:34:07Z",
+  "version" : "1.4.325"
 }
