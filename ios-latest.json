@@ -1,13 +1,13 @@
 {
-  "build" : 427,
+  "build" : 434,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "e868d515b44bb124ed0ce4cfb3281f0743c33a6114d6f6904f1f1ea073b39f79",
-    "size" : 37902889,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.329-b427\/InRegion-iOS-1.4.329-b427.ipa"
+    "sha256" : "d70569575e8d3f8e288fda9c64d732a6a0090f31e69fe8a5aa449035f512b93b",
+    "size" : 38000820,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.336-b434\/InRegion-iOS-1.4.336-b434.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix: 修复内核崩溃、代理与DNS稳定性、无变更冷重启、自定义分辨率镜像及系统权限等问题 (v1.4.329\/427)\n- Refactor detach functionality in MacRemoteFullScreenSwitcherBar and related components\n- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑\n- Enhance Remote Control Features and Fix Bugs",
-  "pub_date" : "2026-12-10T16:52:16Z",
-  "version" : "1.4.329"
+  "notes" : "- Refactor AppLock storage to use file-based implementation and migrate legacy keychain data\n- Enhance display management and input handling\n- fix: 修复内核崩溃、代理与DNS稳定性、无变更冷重启、自定义分辨率镜像及系统权限等问题 (v1.4.329\/427)\n- Refactor detach functionality in MacRemoteFullScreenSwitcherBar and related components\n- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作",
+  "pub_date" : "2026-12-11T05:02:58Z",
+  "version" : "1.4.336"
 }
