@@ -1,12 +1,12 @@
 {
-  "build" : 428,
-  "notes" : "- Enhance display management and input handling\n- fix: 修复内核崩溃、代理与DNS稳定性、无变更冷重启、自定义分辨率镜像及系统权限等问题 (v1.4.329\/427)\n- Refactor detach functionality in MacRemoteFullScreenSwitcherBar and related components\n- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling\n- feat: 更新版本号至 1.4.320，调整当前项目版本为 418；优化多个视图的自适应滑动操作\n- feat(tailscale): 添加 Tailscale 配置核心运行时比较功能，优化网络出口地址比较逻辑",
+  "build" : 436,
+  "notes" : "- feat: Enhance ClaudeCleanup and NetworkCore functionality\n- Refactor AppLock storage to use file-based implementation and migrate legacy keychain data\n- Enhance display management and input handling\n- fix: 修复内核崩溃、代理与DNS稳定性、无变更冷重启、自定义分辨率镜像及系统权限等问题 (v1.4.329\/427)\n- Refactor detach functionality in MacRemoteFullScreenSwitcherBar and related components\n- feat: 优化光标处理逻辑，更新版本号，增强 Antigravity 插件功能及测试用例\n- feat: 添加光标外观支持，优化光标数据传输和测试用例\n- feat: 添加光标外观支持，优化间接指针悬停逻辑\n- feat: 添加更新管理功能，优化应用锁定界面和菜单栏提示\n- feat: 添加光标监视器，优化文本选择和焦点检测逻辑\n- feat: 添加光标样式监听器，支持实时检测和更新光标状态\n- Enhance AntigravityPlugin with ACP integration and improve input handling",
   "pkg" : {
-    "ed25519_sig" : "xPu7aeJgDF17Mt71BXYska0phnr8VD6qCDcrnl+5QC3F8r1S1iE3zfLDZKBO\/CZEoVNNmSDGNuv4oNbO45lFDA==",
-    "sha256" : "764e895e767cc34f9027609bba650bec63ec60ce197cc0679476aacb391ce4bb",
-    "size" : 44113509,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.330-b428\/InRegion-1.4.330-b428.pkg"
+    "ed25519_sig" : "WEK\/gYptA5reUCxDvz22NWyGdj8rCN0dwZsQDRIstKv0PCVVE5pl3h5roKEgPcrtQ+ONSuV7vFZderzVHdXBBA==",
+    "sha256" : "32d4f180f4311ab2f56717e4ebb030c401f074d6812683dc7d54e9c2f487e10d",
+    "size" : 44638938,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.338-b436\/InRegion-1.4.338-b436.pkg"
   },
-  "pub_date" : "2026-12-11T01:58:29Z",
-  "version" : "1.4.330"
+  "pub_date" : "2026-12-11T07:34:49Z",
+  "version" : "1.4.338"
 }
