@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://github.com/jjh886/inregion-releases/releases/download/ios-v1.4.336-b434/InRegion-iOS-1.4.336-b434.ipa</string>
+					<string>https://github.com/jjh886/inregion-releases/releases/download/ios-v1.4.338-b436/InRegion-iOS-1.4.338-b436.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>ailuo.inregion.ios</string>
 				<key>bundle-version</key>
-				<string>1.4.336</string>
+				<string>1.4.338</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
