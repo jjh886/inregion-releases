@@ -1,12 +1,12 @@
 {
-  "build" : 449,
-  "notes" : "- feat: 更新 ClaudeCleanupView 以支持浏览器重新扫描时的全选功能，优化清理项显示逻辑\n- feat: 更新 RemoteConnection 和 RemoteEngineBridge 以支持 IO 错误处理，增加相关测试用例；优化 ScreenStreamer 和 NetworkProxy 相关逻辑\n- Refactor CleanupResultView to support detailed cleanup results and retry functionality\n- feat: Enhance CleanupResultView to display detailed cleanup results and support retry functionality\n- feat: 添加 InRegionDriverRevision 关键字到 MicrophoneDriverInfo.plist，更新 RemoteMicrophoneDriver 以支持驱动版本比较和状态检查，增加相关测试用例\n- feat: 更新 RemoteClient 和 ScreenStreamer 的连接逻辑，优化码率调整和测试用例\n- feat: Add AI tools management interface and functionality\n- feat: Enhance ClaudeCleanup and NetworkCore functionality\n- Refactor AppLock storage to use file-based implementation and migrate legacy keychain data\n- Enhance display management and input handling\n- fix: 修复内核崩溃、代理与DNS稳定性、无变更冷重启、自定义分辨率镜像及系统权限等问题 (v1.4.329\/427)\n- Refactor detach functionality in MacRemoteFullScreenSwitcherBar and related components",
+  "build" : 451,
+  "notes" : "- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能\n- feat: 添加从原始快照恢复编译选项的功能，增强 CatalogProfile 和 LocalWorkspace 的兼容性\n- feat: 更新 ClaudeCleanupView 以支持浏览器重新扫描时的全选功能，优化清理项显示逻辑\n- feat: 更新 RemoteConnection 和 RemoteEngineBridge 以支持 IO 错误处理，增加相关测试用例；优化 ScreenStreamer 和 NetworkProxy 相关逻辑\n- Refactor CleanupResultView to support detailed cleanup results and retry functionality\n- feat: Enhance CleanupResultView to display detailed cleanup results and support retry functionality\n- feat: 添加 InRegionDriverRevision 关键字到 MicrophoneDriverInfo.plist，更新 RemoteMicrophoneDriver 以支持驱动版本比较和状态检查，增加相关测试用例\n- feat: 更新 RemoteClient 和 ScreenStreamer 的连接逻辑，优化码率调整和测试用例\n- feat: Add AI tools management interface and functionality\n- feat: Enhance ClaudeCleanup and NetworkCore functionality\n- Refactor AppLock storage to use file-based implementation and migrate legacy keychain data",
   "pkg" : {
-    "ed25519_sig" : "Z8RAXT1YsclzhqXyQCBINjmYLz86jq+Ywb8J6psHQJHDGmGc4DuFbDDjiulJMXxs0hGb1hcoQZopp8\/thbcwCQ==",
-    "sha256" : "213b9e872f2c054fe69b914d19b636060469871c0486b6666e0f358fe7e15af6",
-    "size" : 45019727,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.351-b449\/InRegion-1.4.351-b449.pkg"
+    "ed25519_sig" : "MgiMiKOUEHXyKBNtQBhcrvEAa7Fnz5TgqjlRB5FbI77aJTKtNS7KLzO2lDEFjJn\/xyKShDSm7xZOqjRAnR3RDA==",
+    "sha256" : "2119af8d96d8a49f3a759d5148f080ab8542d8b0a4f4a7acada28cef263433a3",
+    "size" : 45079998,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.353-b451\/InRegion-1.4.353-b451.pkg"
   },
-  "pub_date" : "2026-12-11T12:37:04Z",
-  "version" : "1.4.351"
+  "pub_date" : "2026-12-11T13:48:31Z",
+  "version" : "1.4.353"
 }
