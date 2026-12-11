@@ -1,13 +1,13 @@
 {
-  "build" : 451,
+  "build" : 457,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "861ba36093d59e612885123fe446c7967bb9febd6f86af1f7ffc01e2785469ce",
-    "size" : 38287523,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.353-b451\/InRegion-iOS-1.4.353-b451.ipa"
+    "sha256" : "fe08227568114070363731a56d96859a3bd915244c478cc99b65f779441ca2e0",
+    "size" : 38331442,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.359-b457\/InRegion-iOS-1.4.359-b457.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能\n- feat: 添加从原始快照恢复编译选项的功能，增强 CatalogProfile 和 LocalWorkspace 的兼容性\n- feat: 更新 ClaudeCleanupView 以支持浏览器重新扫描时的全选功能，优化清理项显示逻辑\n- feat: 更新 RemoteConnection 和 RemoteEngineBridge 以支持 IO 错误处理，增加相关测试用例；优化 ScreenStreamer 和 NetworkProxy 相关逻辑\n- Refactor CleanupResultView to support detailed cleanup results and retry functionality\n- feat: Enhance CleanupResultView to display detailed cleanup results and support retry functionality\n- feat: 添加 InRegionDriverRevision 关键字到 MicrophoneDriverInfo.plist，更新 RemoteMicrophoneDriver 以支持驱动版本比较和状态检查，增加相关测试用例\n- feat: 更新 RemoteClient 和 ScreenStreamer 的连接逻辑，优化码率调整和测试用例\n- feat: Add AI tools management interface and functionality\n- feat: Enhance ClaudeCleanup and NetworkCore functionality\n- Refactor AppLock storage to use file-based implementation and migrate legacy keychain data",
-  "pub_date" : "2026-12-11T13:52:43Z",
-  "version" : "1.4.353"
+  "notes" : "- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能\n- feat: 添加从原始快照恢复编译选项的功能，增强 CatalogProfile 和 LocalWorkspace 的兼容性\n- feat: 更新 ClaudeCleanupView 以支持浏览器重新扫描时的全选功能，优化清理项显示逻辑\n- feat: 更新 RemoteConnection 和 RemoteEngineBridge 以支持 IO 错误处理，增加相关测试用例；优化 ScreenStreamer 和 NetworkProxy 相关逻辑\n- Refactor CleanupResultView to support detailed cleanup results and retry functionality\n- feat: Enhance CleanupResultView to display detailed cleanup results and support retry functionality\n- feat: 添加 InRegionDriverRevision 关键字到 MicrophoneDriverInfo.plist，更新 RemoteMicrophoneDriver 以支持驱动版本比较和状态检查，增加相关测试用例\n- feat: 更新 RemoteClient 和 ScreenStreamer 的连接逻辑，优化码率调整和测试用例\n- feat: Add AI tools management interface and functionality\n- feat: Enhance ClaudeCleanup and NetworkCore functionality",
+  "pub_date" : "2026-12-11T16:46:06Z",
+  "version" : "1.4.359"
 }
