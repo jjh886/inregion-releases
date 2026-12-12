@@ -1,13 +1,13 @@
 {
-  "build" : 463,
+  "build" : 465,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "c4c67fe5c691ed9ba1fc0b6f9dcdb2d2200082a8bc2dea6cd2aa5350a0fdb28f",
-    "size" : 38435866,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.365-b463\/InRegion-iOS-1.4.365-b463.ipa"
+    "sha256" : "4d578e09fc890e6ff57c43679b47c1fddcd10a1c19c8b9d0f79124f190dc6499",
+    "size" : 38443609,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.367-b465\/InRegion-iOS-1.4.367-b465.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距\n- Update version numbers and enhance StatusBarReader functionality\n- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能\n- feat: 添加从原始快照恢复编译选项的功能，增强 CatalogProfile 和 LocalWorkspace 的兼容性\n- feat: 更新 ClaudeCleanupView 以支持浏览器重新扫描时的全选功能，优化清理项显示逻辑\n- feat: 更新 RemoteConnection 和 RemoteEngineBridge 以支持 IO 错误处理，增加相关测试用例；优化 ScreenStreamer 和 NetworkProxy 相关逻辑\n- Refactor CleanupResultView to support detailed cleanup results and retry functionality\n- feat: Enhance CleanupResultView to display detailed cleanup results and support retry functionality\n- feat: 添加 InRegionDriverRevision 关键字到 MicrophoneDriverInfo.plist，更新 RemoteMicrophoneDriver 以支持驱动版本比较和状态检查，增加相关测试用例",
-  "pub_date" : "2026-12-11T19:44:20Z",
-  "version" : "1.4.365"
+  "notes" : "- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距\n- Update version numbers and enhance StatusBarReader functionality\n- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能\n- feat: 添加从原始快照恢复编译选项的功能，增强 CatalogProfile 和 LocalWorkspace 的兼容性\n- feat: 更新 ClaudeCleanupView 以支持浏览器重新扫描时的全选功能，优化清理项显示逻辑\n- feat: 更新 RemoteConnection 和 RemoteEngineBridge 以支持 IO 错误处理，增加相关测试用例；优化 ScreenStreamer 和 NetworkProxy 相关逻辑\n- Refactor CleanupResultView to support detailed cleanup results and retry functionality\n- feat: Enhance CleanupResultView to display detailed cleanup results and support retry functionality",
+  "pub_date" : "2026-12-12T11:08:47Z",
+  "version" : "1.4.367"
 }
