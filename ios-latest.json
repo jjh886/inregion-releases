@@ -1,13 +1,13 @@
 {
-  "build" : 488,
+  "build" : 496,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "609855c3b6a1f5edd11922b26d1a573401b288468a334160afad72f05b317dc6",
-    "size" : 38672468,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.390-b488\/InRegion-iOS-1.4.390-b488.ipa"
+    "sha256" : "0ccbb7b1f7c67a693c8962807f09c592a47758aa22eefa125437287380b5f271",
+    "size" : 38647233,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.398-b496\/InRegion-iOS-1.4.398-b496.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距",
-  "pub_date" : "2026-12-14T08:47:07Z",
-  "version" : "1.4.390"
+  "notes" : "- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁\n- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题",
+  "pub_date" : "2026-12-14T10:31:31Z",
+  "version" : "1.4.398"
 }
