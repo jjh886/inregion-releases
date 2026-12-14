@@ -1,13 +1,13 @@
 {
-  "build" : 478,
+  "build" : 486,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "1d00e53d9e72e0a2016206c34fe0c1964917af1d8c963dccf98f5a693af4c40e",
-    "size" : 38501659,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.380-b478\/InRegion-iOS-1.4.380-b478.ipa"
+    "sha256" : "5c9340e31e8fd612536bdc3ebdb604205f78be55f93de34eee59ab6a7e5b2ba3",
+    "size" : 38673031,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.388-b486\/InRegion-iOS-1.4.388-b486.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距\n- Update version numbers and enhance StatusBarReader functionality\n- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能",
-  "pub_date" : "2026-12-14T06:18:46Z",
-  "version" : "1.4.380"
+  "notes" : "- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距\n- Update version numbers and enhance StatusBarReader functionality\n- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing",
+  "pub_date" : "2026-12-14T06:31:48Z",
+  "version" : "1.4.388"
 }
