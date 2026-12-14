@@ -1,12 +1,12 @@
 {
-  "build" : 496,
-  "notes" : "- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁\n- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题",
+  "build" : 498,
+  "notes" : "- fix(remote): 修复自动解锁 willSet 竞态与锁屏密码键码节拍输入及失败提示\n- fix(remote): 支持锁屏遮罩一键进入原生锁屏并补充手动解锁等待超时保护\n- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁\n- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建",
   "pkg" : {
-    "ed25519_sig" : "vMgLvlaRVe\/hojnjBHxC6FeB7mnIcS4eKz+3+IzVH4V+KdmW\/YWUjXkOWwOQ8zApl3XZWeWgiiyLdZvJVgnZAw==",
-    "sha256" : "8af05bc1292be1c26e122feb8fae08808c79552a17dfbfb1a6d7db8b1b80d4f0",
-    "size" : 46020795,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.398-b496\/InRegion-1.4.398-b496.pkg"
+    "ed25519_sig" : "uwSKt2XEWs0lFlepXg5oPjxrUkMN\/c1Z4Y6noBpL9pX9tk6BQusR9FCTTg\/URwWCy6jaMk6KnMCKpjslKR3kDQ==",
+    "sha256" : "4ac431a4046ef49775c4bb11a02540dd0b924e2acdce95b6537aff595f93e535",
+    "size" : 46036962,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.400-b498\/InRegion-1.4.400-b498.pkg"
   },
-  "pub_date" : "2026-12-14T10:12:50Z",
-  "version" : "1.4.398"
+  "pub_date" : "2026-12-14T10:43:11Z",
+  "version" : "1.4.400"
 }
