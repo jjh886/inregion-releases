@@ -1,12 +1,12 @@
 {
-  "build" : 478,
-  "notes" : "- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距\n- Update version numbers and enhance StatusBarReader functionality\n- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing\n- feat: 优化网络策略处理，增加路由器环境剥离和运行态一致性判断功能",
+  "build" : 486,
+  "notes" : "- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距\n- Update version numbers and enhance StatusBarReader functionality\n- feat: Update version numbers and add Face ID usage description\n- feat: Add SurfaceQuotaParsers for AI tools quota response parsing",
   "pkg" : {
-    "ed25519_sig" : "heoA4qH++iP\/xUTsOPr+S4PcaxG1KQe12NrZy1Cy9+LQZtli5hGMtJmd8xwAhPJFY+BZDQL3xBSugI6RFK6uCA==",
-    "sha256" : "98d0dc5516e38069b5a7194e080ccdab33d3efcd18ed4cfa1a5207cc4bd7077d",
-    "size" : 45559282,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.380-b478\/InRegion-1.4.380-b478.pkg"
+    "ed25519_sig" : "4\/N9mkmtPTOo6aC2g5bWN1UxwKqPdmI\/CIIAfdUcpc7bx027qotaaPygtp0XS6+Y9jsCEjHoKC+JrkeWu1M0Cg==",
+    "sha256" : "5d2d22fa64c28efc78699eac277fa47eae4299158ea0d967fcaee0f7d3427cf3",
+    "size" : 46089078,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.388-b486\/InRegion-1.4.388-b486.pkg"
   },
-  "pub_date" : "2026-12-14T06:14:00Z",
-  "version" : "1.4.380"
+  "pub_date" : "2026-12-14T06:26:09Z",
+  "version" : "1.4.388"
 }
