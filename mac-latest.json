@@ -1,12 +1,12 @@
 {
-  "build" : 488,
-  "notes" : "- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化\n- feat: 更新版本号至 1.4.361，调整 RemoteSessionView 和 RemoteLandscapeEdgeRails 的布局与动画，优化 RemoteVoiceInputBar 的高度与间距",
+  "build" : 493,
+  "notes" : "- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题\n- fix(surfaces): 修复 macOS Claude 实时配额获取（支持 CLI get_usage、实时流与本地缓存）\n- Refactor MacRemoteSessionBodyView to use actions for event handling\n- feat: 升级版本号至 1.4.364，优化竖屏语音条下沉缩窄、状态栏弹窗独立流捕获与模式偏好持久化",
   "pkg" : {
-    "ed25519_sig" : "qqmpF2AI3PlJQzW1cIZvruByj+i2v2NJ4uNS+7BItbPxdeXSrMxLwxu5JewwKFjClIP9BmamKLWTtMJhIEHxCg==",
-    "sha256" : "33e10d1197e6e8e65ecfc9f527bab3c0b948b1b8ea2c3a863dfddc17218f8790",
-    "size" : 46088307,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.390-b488\/InRegion-1.4.390-b488.pkg"
+    "ed25519_sig" : "DURY+ODV4lLISS9LeHTlC+WwqRsp2zN+6yNvLzdh+g1MfCyWb9GzAJM6h5ZpvkVMMJoFIKCz6HNWmZRO9RONBA==",
+    "sha256" : "34b9664bead74ea80017440e171ead4824fb59fffc85a966b450bce936477152",
+    "size" : 46012002,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.395-b493\/InRegion-1.4.395-b493.pkg"
   },
-  "pub_date" : "2026-12-14T08:41:29Z",
-  "version" : "1.4.390"
+  "pub_date" : "2026-12-14T10:01:46Z",
+  "version" : "1.4.395"
 }
