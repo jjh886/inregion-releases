@@ -1,13 +1,13 @@
 {
-  "build" : 496,
+  "build" : 497,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "0ccbb7b1f7c67a693c8962807f09c592a47758aa22eefa125437287380b5f271",
-    "size" : 38647233,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.398-b496\/InRegion-iOS-1.4.398-b496.ipa"
+    "sha256" : "ebff8c619963a3bf9c757098ced5b2c25d459407bee987ff1171d2918d59d2f7",
+    "size" : 38647376,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.399-b497\/InRegion-iOS-1.4.399-b497.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁\n- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒\n- fix(network): 从根因修复透明代理阻断内网直连及路由器模式脏值问题",
-  "pub_date" : "2026-12-14T10:31:31Z",
-  "version" : "1.4.398"
+  "notes" : "- fix(remote): 支持锁屏遮罩一键进入原生锁屏并补充手动解锁等待超时保护\n- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁\n- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题\n- ci: 调整发布顺序为先执行 macOS 再执行 iOS\n- fix(mac): 修复 InRegion.app 启动被误判为 CLI 模式直接退出的问题\n- feat(remote): 实现深度 Agent 友好体系与 macOS\/iOS 共享远程终端\n- fix(dns): 从根因修复防泄漏开启后仍向国内\/直连 DNS 泄漏的问题\n- 修复跨网唤醒接口访问权限与设备标识调用并验证双端构建\n- 优化远程控制视频低延迟编码、特权安全输入、智能拖拽投放与跨网唤醒",
+  "pub_date" : "2026-12-14T10:36:38Z",
+  "version" : "1.4.399"
 }
