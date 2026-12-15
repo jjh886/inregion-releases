@@ -1,12 +1,12 @@
 {
-  "build" : 502,
-  "notes" : "- Refactor Remote Terminal View and Split Tree Implementation\n- fix(proxy): 修复定向站点DNS走DoH、放行列表覆盖订阅REJECT及跳过拦截组DNS策略 (v1.4.403\/501)\n- fix(proxy): 过滤订阅悬空出站与入口名冲突并清理失效本机网站绑定 (v1.4.402\/500)\n- 增加控制iOS的文档\n- fix(remote): 锁屏与安全输入切回 hidSystemState 并修复进入原生锁屏后键盘焦点未接管\n- fix(remote): 修复自动解锁 willSet 竞态与锁屏密码键码节拍输入及失败提示\n- fix(remote): 支持锁屏遮罩一键进入原生锁屏并补充手动解锁等待超时保护\n- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁\n- fix(remote): 彻底移除认证\/Face ID 弹窗与自动输入开关并修复锁屏自动解锁失效\n- fix(remote): 修复无 APNs 权限的 Mac 正式版因 CloudKit 推送订阅被拒而熔断打洞邮箱的问题",
+  "build" : 504,
+  "notes" : "- feat(remote): 独立原生风格身份验证悬浮弹窗、Touch ID 自动切密码与 iOS Face ID 确认 (v1.4.406\/504)\n- fix(proxy): 修复策略组叶子判定、复合规则解析、macOS全量误标pinned与放行IP豁免 (v1.4.405\/503)\n- Refactor Remote Terminal View and Split Tree Implementation\n- fix(proxy): 修复定向站点DNS走DoH、放行列表覆盖订阅REJECT及跳过拦截组DNS策略 (v1.4.403\/501)\n- fix(proxy): 过滤订阅悬空出站与入口名冲突并清理失效本机网站绑定 (v1.4.402\/500)\n- 增加控制iOS的文档\n- fix(remote): 锁屏与安全输入切回 hidSystemState 并修复进入原生锁屏后键盘焦点未接管\n- fix(remote): 修复自动解锁 willSet 竞态与锁屏密码键码节拍输入及失败提示\n- fix(remote): 支持锁屏遮罩一键进入原生锁屏并补充手动解锁等待超时保护\n- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)\n- fix(routing): 修复路由器子网节点回连冲突并支持当前局域网自动直连与内网规则风险提示\n- fix(dns): 按防泄漏档位隔离出口解析并修复 DoH 连接复用死锁",
   "pkg" : {
-    "ed25519_sig" : "hj3IK4KMp7xqLwO2ZDU3AnxGRNbzFsE3XojvmfQZQg2sNN+p7GwQtlbH2lHi2+HklRXTU39ZskvprhLRS7tMAw==",
-    "sha256" : "c9c96915264cab87c4e03a4d98075800e3e6e55afa4cd2e983e926768051ee77",
-    "size" : 46145299,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.404-b502\/InRegion-1.4.404-b502.pkg"
+    "ed25519_sig" : "MPoCGJl0722Mfs3Pnam1cSOzJ11u8iZW7UE0IOeo1JiaB02ZkcOm5mEXMDGcWgW8bs4GMmKTrhByeKFysUE9AA==",
+    "sha256" : "4986e733d4761438fec0639b0f7303bff12ee36a3458e54fbff82faba8308724",
+    "size" : 46239147,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.406-b504\/InRegion-1.4.406-b504.pkg"
   },
-  "pub_date" : "2026-12-15T07:08:59Z",
-  "version" : "1.4.404"
+  "pub_date" : "2026-12-15T07:31:57Z",
+  "version" : "1.4.406"
 }
