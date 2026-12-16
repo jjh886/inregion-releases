@@ -1,13 +1,13 @@
 {
-  "build" : 512,
+  "build" : 659,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "37f34c535113c1b29aabb4f79c91193484dd4166cf75b5d8d47b1958a967bd55",
-    "size" : 39777414,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.414-b512\/InRegion-iOS-1.4.414-b512.ipa"
+    "sha256" : "744123f40e8e0cf34401246f0a8d2cc357eea49f0bf58348e25931cd4d815878",
+    "size" : 41693960,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.561-b659\/InRegion-iOS-1.4.561-b659.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Add terminal line buffer tests and refactor terminal input handling\n- 完善 Mac\/iOS 跨端远控、文件传输、同步引擎与共享 Rust 内核\n- feat(remote): 独立原生风格身份验证悬浮弹窗、Touch ID 自动切密码与 iOS Face ID 确认 (v1.4.406\/504)\n- fix(proxy): 修复策略组叶子判定、复合规则解析、macOS全量误标pinned与放行IP豁免 (v1.4.405\/503)\n- Refactor Remote Terminal View and Split Tree Implementation\n- fix(proxy): 修复定向站点DNS走DoH、放行列表覆盖订阅REJECT及跳过拦截组DNS策略 (v1.4.403\/501)\n- fix(proxy): 过滤订阅悬空出站与入口名冲突并清理失效本机网站绑定 (v1.4.402\/500)\n- 增加控制iOS的文档\n- fix(remote): 锁屏与安全输入切回 hidSystemState 并修复进入原生锁屏后键盘焦点未接管\n- fix(remote): 修复自动解锁 willSet 竞态与锁屏密码键码节拍输入及失败提示\n- fix(remote): 支持锁屏遮罩一键进入原生锁屏并补充手动解锁等待超时保护\n- fix: 从根因修复异常磁盘写入、CloudKit 5xx 熔断、QUIC 视频乱序、透明代理半关闭与 Tailscale MagicDNS (v1.4.398\/496)",
-  "pub_date" : "2026-12-15T08:26:24Z",
-  "version" : "1.4.414"
+  "notes" : "- feat: 统一 Rust 共享核心，保持 Apple 原生 SwiftUI 并补齐 Windows\/Android 客户端 (v1.4.561\/659)\n- Add terminal line buffer tests and refactor terminal input handling\n- 完善 Mac\/iOS 跨端远控、文件传输、同步引擎与共享 Rust 内核\n- feat(remote): 独立原生风格身份验证悬浮弹窗、Touch ID 自动切密码与 iOS Face ID 确认 (v1.4.406\/504)\n- fix(proxy): 修复策略组叶子判定、复合规则解析、macOS全量误标pinned与放行IP豁免 (v1.4.405\/503)\n- Refactor Remote Terminal View and Split Tree Implementation\n- fix(proxy): 修复定向站点DNS走DoH、放行列表覆盖订阅REJECT及跳过拦截组DNS策略 (v1.4.403\/501)\n- fix(proxy): 过滤订阅悬空出站与入口名冲突并清理失效本机网站绑定 (v1.4.402\/500)\n- 增加控制iOS的文档\n- fix(remote): 锁屏与安全输入切回 hidSystemState 并修复进入原生锁屏后键盘焦点未接管\n- fix(remote): 修复自动解锁 willSet 竞态与锁屏密码键码节拍输入及失败提示\n- fix(remote): 支持锁屏遮罩一键进入原生锁屏并补充手动解锁等待超时保护",
+  "pub_date" : "2026-12-16T21:33:33Z",
+  "version" : "1.4.561"
 }
