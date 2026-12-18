@@ -1,13 +1,13 @@
 {
-  "build" : 706,
+  "build" : 709,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "79b2d47fb3638ef3cc1acff25225ca3d824bc6084b1dbcca54d74e89fe69d6cb",
-    "size" : 41147959,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.608-b706\/InRegion-iOS-1.4.608-b706.ipa"
+    "sha256" : "2d6f7c27d87e2c0ed8bce8480c065c1f24553ac5bf1339a23096f2ceb43762ad",
+    "size" : 40985032,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.611-b709\/InRegion-iOS-1.4.611-b709.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix(ios-host): 修复后台锁屏冷连卡死、保活冻结与自动解锁丢指令问题\n- feat: 更新图标资源，增加脑部和电话气泡图标，调整相关计数至185\n- feat: 删除不再需要的 Package.resolved 文件\n- feat: 更新多个组件的导入，优化代码结构和可读性\n- feat: 添加对主题模式的支持，重命名相关数据类以提高可读性\n- feat: 更新版本号至 1.4.605 和项目版本 703\n- Refactor RemoteClient session handling and timeout management\n- feat: 更新 Tailscale 远程主机暴露逻辑，优化网络连接处理\n- Refactor UI components to utilize EXTRA_COLORS for consistent theming\n- Remove \"AppCoreEngine\" from the list of UI architecture and icons in the test case.\n- feat: Enhance UI and service functionality\n- fix(settings): 更新网络代理设置的自动重连逻辑，添加启动时自动启动选项 feat(remote): 优化远程设置视图，支持自定义主机设置部分 chore(version): 更新版本号至 1.4.602",
-  "pub_date" : "2026-12-18T10:12:20Z",
-  "version" : "1.4.608"
+  "notes" : "- feat(remote): 重构全五端远程控制互斥状态机、显式授权模型与统一极简交互\n- feat: 更新 InRegion WinUI 3 图标资源数量至 185 枚，新增脑部和电话气泡图标\n- fix(ios-host): 修复后台锁屏冷连卡死、保活冻结与自动解锁丢指令问题\n- feat: 更新图标资源，增加脑部和电话气泡图标，调整相关计数至185\n- feat: 删除不再需要的 Package.resolved 文件\n- feat: 更新多个组件的导入，优化代码结构和可读性\n- feat: 添加对主题模式的支持，重命名相关数据类以提高可读性\n- feat: 更新版本号至 1.4.605 和项目版本 703\n- Refactor RemoteClient session handling and timeout management\n- feat: 更新 Tailscale 远程主机暴露逻辑，优化网络连接处理\n- Refactor UI components to utilize EXTRA_COLORS for consistent theming\n- Remove \"AppCoreEngine\" from the list of UI architecture and icons in the test case.",
+  "pub_date" : "2026-12-18T11:52:03Z",
+  "version" : "1.4.611"
 }
