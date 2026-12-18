@@ -1,12 +1,12 @@
 {
-  "build" : 699,
-  "notes" : "- fix(ios): 修复 VPN 隧道崩溃断流、空 providers 解析与 iOS 剪贴板多文件兼容 (v1.4.601)\n- fix(ci): 修复 build-rust.sh 缓存恢复在部分 target 缺失时非零退出\n- fix(ci): 移除 build-rust.sh 已废弃的 CoreFFI\/include 路径并校验 UniFFI 库时间戳 (v1.4.599)\n- refactor(core): 完成 Stage 1 业务下沉、五端 UniFFI 契约收口与单文件瘦身 (v1.4.598)\n- feat(windows): 搭建 Windows 纯原生底座与 1:1 桌面 WinUI 3 复刻\n- feat(android): 搭建 Android 原生底座与 1:1 移动端 Compose UI 复刻\n- feat(harmony): 搭建 HarmonyOS NEXT 原生工程底座与 1:1 移动端 UI 复刻\n- Remove unused Windows runner files: panels.cpp, texture.cpp, and video_stream.cpp\n- feat: 更新版本号至1.4.562，添加配对失败处理逻辑及相关测试\n- feat: 统一 Rust 共享核心，保持 Apple 原生 SwiftUI 并补齐 Windows\/Android 客户端 (v1.4.561\/659)\n- Add terminal line buffer tests and refactor terminal input handling\n- 完善 Mac\/iOS 跨端远控、文件传输、同步引擎与共享 Rust 内核",
+  "build" : 700,
+  "notes" : "- fix(settings): 更新网络代理设置的自动重连逻辑，添加启动时自动启动选项 feat(remote): 优化远程设置视图，支持自定义主机设置部分 chore(version): 更新版本号至 1.4.602\n- feat(remote): 添加 iOS 远程控制相关视图和功能实现\n- fix(ios): 修复 VPN 隧道崩溃断流、空 providers 解析与 iOS 剪贴板多文件兼容 (v1.4.601)\n- fix(ci): 修复 build-rust.sh 缓存恢复在部分 target 缺失时非零退出\n- fix(ci): 移除 build-rust.sh 已废弃的 CoreFFI\/include 路径并校验 UniFFI 库时间戳 (v1.4.599)\n- refactor(core): 完成 Stage 1 业务下沉、五端 UniFFI 契约收口与单文件瘦身 (v1.4.598)\n- feat(windows): 搭建 Windows 纯原生底座与 1:1 桌面 WinUI 3 复刻\n- feat(android): 搭建 Android 原生底座与 1:1 移动端 Compose UI 复刻\n- feat(harmony): 搭建 HarmonyOS NEXT 原生工程底座与 1:1 移动端 UI 复刻\n- Remove unused Windows runner files: panels.cpp, texture.cpp, and video_stream.cpp\n- feat: 更新版本号至1.4.562，添加配对失败处理逻辑及相关测试\n- feat: 统一 Rust 共享核心，保持 Apple 原生 SwiftUI 并补齐 Windows\/Android 客户端 (v1.4.561\/659)",
   "pkg" : {
-    "ed25519_sig" : "lEmbpCBp9z0OI+ND1Va7Pq2gq\/KO2ff+O7BA58Ue+gpPnjowxHriPhKW0hPWyAzfivAauY6u0ikNkM+s+OYtBw==",
-    "sha256" : "35c4a62383be0ed8fdb9db0623f4f1f06b3dd1626ba9999b10ef107bb49c8202",
-    "size" : 55036233,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.601-b699\/InRegion-1.4.601-b699.pkg"
+    "ed25519_sig" : "OPqkL1tjoG66fTcaXhvwO62XdbF1Xb+QQYw+RUeug+e2aizuqFu6ietQrDqdHiaFYjvat+2AT+p8fH+TgKI+AA==",
+    "sha256" : "9bb98d3f8738ac2282688779a60a6a87a8652d459fc448666a1f515cd63de15a",
+    "size" : 55037479,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.602-b700\/InRegion-1.4.602-b700.pkg"
   },
-  "pub_date" : "2026-12-18T03:45:58Z",
-  "version" : "1.4.601"
+  "pub_date" : "2026-12-18T05:55:36Z",
+  "version" : "1.4.602"
 }
