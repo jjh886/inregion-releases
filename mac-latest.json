@@ -1,12 +1,12 @@
 {
-  "build" : 722,
-  "notes" : "- fix(mac): 修复 UDPForwardingRouteTests 与 LocationHelper 模块导入导致的 CI 失败 (v1.4.624\/722)\n- feat: 增强 Tailscale 功能，添加状态更新和交互式登录支持\n- Add unit tests for core state projection, remote state handling, and VPN functionality\n- Remove TailscaleCompilerTests.swift file and all associated test cases for Tailscale configuration and routing logic.\n- Remove obsolete test files for RouterEnvironment, RouterProxySettings, TailscalePolicy, and TransferRate\n- chore: 更新版本号至 1.4.623 和项目版本 721\n- feat: 添加对 FilterCore 的依赖以增强功能\n- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components",
+  "build" : 723,
+  "notes" : "- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)\n- test: 更新测试用例以验证 RemoteHostProtocolHelper 功能和保护层级\n- feat: 增加 VPN 配置路径和模块路径支持，优化 VPN 连接管理\n- feat: 重构权限管理与设置流程，增加权限检测与反馈功能\n- Add unit tests for RemoteHostProtocolHelper functionality\n- Add UniFFI runtime support and native module types\n- feat: 将项目设置为自包含并删除不再需要的文件\n- feat: Enhance RemoteHostServerBridge and SessionCoordinator functionality\n- Refactor Windows installation and maintenance scripts\n- feat: add core assets and remote host protocol helper\n- fix(mac): 修复 UDPForwardingRouteTests 与 LocationHelper 模块导入导致的 CI 失败 (v1.4.624\/722)\n- feat: 增强 Tailscale 功能，添加状态更新和交互式登录支持",
   "pkg" : {
-    "ed25519_sig" : "UIjoSHS3HxcCFXplJV5J\/0lUvg8SAi0+BqsA\/bvKP67yLYObzJXmwmxy452nlgHKtxV8nSE04kzx\/njI4FXoDA==",
-    "sha256" : "7dc4969c0970ee18d2fd8d7e60bd550439c6418ccc889268b821d8594b20e903",
-    "size" : 56201305,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.624-b722\/InRegion-1.4.624-b722.pkg"
+    "ed25519_sig" : "mf7to2wlRFT\/eQyW4ULdYuW4FJBONmg816n7n1ZGVNolrCJ09sMKue4bIrVMeQJsjAGOscsb+zLdJKYNaatrAw==",
+    "sha256" : "65e95269103877bbf2bb2408017a9ef61d90a7e32e45a3c827c0c704d7ee40ba",
+    "size" : 56201239,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.625-b723\/InRegion-1.4.625-b723.pkg"
   },
-  "pub_date" : "2026-12-18T20:03:49Z",
-  "version" : "1.4.624"
+  "pub_date" : "2026-12-18T20:33:47Z",
+  "version" : "1.4.625"
 }
