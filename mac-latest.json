@@ -1,12 +1,12 @@
 {
-  "build" : 706,
-  "notes" : "- fix(ios-host): 修复后台锁屏冷连卡死、保活冻结与自动解锁丢指令问题\n- feat: 更新图标资源，增加脑部和电话气泡图标，调整相关计数至185\n- feat: 删除不再需要的 Package.resolved 文件\n- feat: 更新多个组件的导入，优化代码结构和可读性\n- feat: 添加对主题模式的支持，重命名相关数据类以提高可读性\n- feat: 更新版本号至 1.4.605 和项目版本 703\n- Refactor RemoteClient session handling and timeout management\n- feat: 更新 Tailscale 远程主机暴露逻辑，优化网络连接处理\n- Refactor UI components to utilize EXTRA_COLORS for consistent theming\n- Remove \"AppCoreEngine\" from the list of UI architecture and icons in the test case.\n- feat: Enhance UI and service functionality\n- fix(settings): 更新网络代理设置的自动重连逻辑，添加启动时自动启动选项 feat(remote): 优化远程设置视图，支持自定义主机设置部分 chore(version): 更新版本号至 1.4.602",
+  "build" : 722,
+  "notes" : "- fix(mac): 修复 UDPForwardingRouteTests 与 LocationHelper 模块导入导致的 CI 失败 (v1.4.624\/722)\n- feat: 增强 Tailscale 功能，添加状态更新和交互式登录支持\n- Add unit tests for core state projection, remote state handling, and VPN functionality\n- Remove TailscaleCompilerTests.swift file and all associated test cases for Tailscale configuration and routing logic.\n- Remove obsolete test files for RouterEnvironment, RouterProxySettings, TailscalePolicy, and TransferRate\n- chore: 更新版本号至 1.4.623 和项目版本 721\n- feat: 添加对 FilterCore 的依赖以增强功能\n- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components",
   "pkg" : {
-    "ed25519_sig" : "RVScl25oxwDm8pWqjZjfptTZdcCV7W\/vTOEekrX1zAqNajw5JqytMPdfqEUB5qvyDo3e+\/zi48ZaCcBgCFEZAA==",
-    "sha256" : "2e49866e66066f669f22f841a9b64047f8791b21c357a799f11fde4c0cdee3f4",
-    "size" : 55064422,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.608-b706\/InRegion-1.4.608-b706.pkg"
+    "ed25519_sig" : "UIjoSHS3HxcCFXplJV5J\/0lUvg8SAi0+BqsA\/bvKP67yLYObzJXmwmxy452nlgHKtxV8nSE04kzx\/njI4FXoDA==",
+    "sha256" : "7dc4969c0970ee18d2fd8d7e60bd550439c6418ccc889268b821d8594b20e903",
+    "size" : 56201305,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.624-b722\/InRegion-1.4.624-b722.pkg"
   },
-  "pub_date" : "2026-12-18T09:53:01Z",
-  "version" : "1.4.608"
+  "pub_date" : "2026-12-18T20:03:49Z",
+  "version" : "1.4.624"
 }
