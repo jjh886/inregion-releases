@@ -1,13 +1,13 @@
 {
-  "build" : 721,
+  "build" : 722,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "3316f1a5b7b2a771af42123fd159ebdcc7ca8d19fa54f7ec77feab0243e23621",
-    "size" : 41694536,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.623-b721\/InRegion-iOS-1.4.623-b721.ipa"
+    "sha256" : "261e7921742beb0a44a08bdef34a3edaf9a2b6a9af010b9e9379cefae9203bed",
+    "size" : 41694523,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.624-b722\/InRegion-iOS-1.4.624-b722.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore: 更新版本号至 1.4.623 和项目版本 721\n- feat: 添加对 FilterCore 的依赖以增强功能\n- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components\n- Refactor ProfileImporter to use CoreToolBridge for subscription import and node parsing\n- feat: Enhance Apple socket binding and DNS handling\n- feat: Add new tool proxy, remote, surface, and rollout ABIs\n- feat: Introduce new enums and data structures for platform-specific features\n- Remove unused FFI domain modules and their associated methods",
-  "pub_date" : "2026-12-18T19:17:43Z",
-  "version" : "1.4.623"
+  "notes" : "- fix(mac): 修复 UDPForwardingRouteTests 与 LocationHelper 模块导入导致的 CI 失败 (v1.4.624\/722)\n- feat: 增强 Tailscale 功能，添加状态更新和交互式登录支持\n- Add unit tests for core state projection, remote state handling, and VPN functionality\n- Remove TailscaleCompilerTests.swift file and all associated test cases for Tailscale configuration and routing logic.\n- Remove obsolete test files for RouterEnvironment, RouterProxySettings, TailscalePolicy, and TransferRate\n- chore: 更新版本号至 1.4.623 和项目版本 721\n- feat: 添加对 FilterCore 的依赖以增强功能\n- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components",
+  "pub_date" : "2026-12-18T20:21:23Z",
+  "version" : "1.4.624"
 }
