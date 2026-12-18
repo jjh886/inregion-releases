@@ -1,13 +1,13 @@
 {
-  "build" : 697,
+  "build" : 699,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "32e0c82dab41bd3aa4d1f09d2256009f8cee570912bfd3a0607fb9bd5219e3a1",
-    "size" : 43916214,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.599-b697\/InRegion-iOS-1.4.599-b697.ipa"
+    "sha256" : "60ee338e2bdb5cd3ea28b33b66a3f07790a941d32205ef6affe669fe2fa71989",
+    "size" : 41071530,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.601-b699\/InRegion-iOS-1.4.601-b699.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix(ci): 修复 build-rust.sh 缓存恢复在部分 target 缺失时非零退出\n- fix(ci): 移除 build-rust.sh 已废弃的 CoreFFI\/include 路径并校验 UniFFI 库时间戳 (v1.4.599)\n- refactor(core): 完成 Stage 1 业务下沉、五端 UniFFI 契约收口与单文件瘦身 (v1.4.598)\n- feat(windows): 搭建 Windows 纯原生底座与 1:1 桌面 WinUI 3 复刻\n- feat(android): 搭建 Android 原生底座与 1:1 移动端 Compose UI 复刻\n- feat(harmony): 搭建 HarmonyOS NEXT 原生工程底座与 1:1 移动端 UI 复刻\n- Remove unused Windows runner files: panels.cpp, texture.cpp, and video_stream.cpp\n- feat: 更新版本号至1.4.562，添加配对失败处理逻辑及相关测试\n- feat: 统一 Rust 共享核心，保持 Apple 原生 SwiftUI 并补齐 Windows\/Android 客户端 (v1.4.561\/659)\n- Add terminal line buffer tests and refactor terminal input handling\n- 完善 Mac\/iOS 跨端远控、文件传输、同步引擎与共享 Rust 内核\n- feat(remote): 独立原生风格身份验证悬浮弹窗、Touch ID 自动切密码与 iOS Face ID 确认 (v1.4.406\/504)",
-  "pub_date" : "2026-12-18T02:33:07Z",
-  "version" : "1.4.599"
+  "notes" : "- fix(ios): 修复 VPN 隧道崩溃断流、空 providers 解析与 iOS 剪贴板多文件兼容 (v1.4.601)\n- fix(ci): 修复 build-rust.sh 缓存恢复在部分 target 缺失时非零退出\n- fix(ci): 移除 build-rust.sh 已废弃的 CoreFFI\/include 路径并校验 UniFFI 库时间戳 (v1.4.599)\n- refactor(core): 完成 Stage 1 业务下沉、五端 UniFFI 契约收口与单文件瘦身 (v1.4.598)\n- feat(windows): 搭建 Windows 纯原生底座与 1:1 桌面 WinUI 3 复刻\n- feat(android): 搭建 Android 原生底座与 1:1 移动端 Compose UI 复刻\n- feat(harmony): 搭建 HarmonyOS NEXT 原生工程底座与 1:1 移动端 UI 复刻\n- Remove unused Windows runner files: panels.cpp, texture.cpp, and video_stream.cpp\n- feat: 更新版本号至1.4.562，添加配对失败处理逻辑及相关测试\n- feat: 统一 Rust 共享核心，保持 Apple 原生 SwiftUI 并补齐 Windows\/Android 客户端 (v1.4.561\/659)\n- Add terminal line buffer tests and refactor terminal input handling\n- 完善 Mac\/iOS 跨端远控、文件传输、同步引擎与共享 Rust 内核",
+  "pub_date" : "2026-12-18T03:52:05Z",
+  "version" : "1.4.601"
 }
