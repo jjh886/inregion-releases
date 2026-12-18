@@ -1,12 +1,12 @@
 {
-  "build" : 703,
-  "notes" : "- feat: 更新版本号至 1.4.605 和项目版本 703\n- Refactor RemoteClient session handling and timeout management\n- feat: 更新 Tailscale 远程主机暴露逻辑，优化网络连接处理\n- Refactor UI components to utilize EXTRA_COLORS for consistent theming\n- Remove \"AppCoreEngine\" from the list of UI architecture and icons in the test case.\n- feat: Enhance UI and service functionality\n- fix(settings): 更新网络代理设置的自动重连逻辑，添加启动时自动启动选项 feat(remote): 优化远程设置视图，支持自定义主机设置部分 chore(version): 更新版本号至 1.4.602\n- feat(remote): 添加 iOS 远程控制相关视图和功能实现\n- fix(ios): 修复 VPN 隧道崩溃断流、空 providers 解析与 iOS 剪贴板多文件兼容 (v1.4.601)\n- fix(ci): 修复 build-rust.sh 缓存恢复在部分 target 缺失时非零退出\n- fix(ci): 移除 build-rust.sh 已废弃的 CoreFFI\/include 路径并校验 UniFFI 库时间戳 (v1.4.599)\n- refactor(core): 完成 Stage 1 业务下沉、五端 UniFFI 契约收口与单文件瘦身 (v1.4.598)",
+  "build" : 706,
+  "notes" : "- fix(ios-host): 修复后台锁屏冷连卡死、保活冻结与自动解锁丢指令问题\n- feat: 更新图标资源，增加脑部和电话气泡图标，调整相关计数至185\n- feat: 删除不再需要的 Package.resolved 文件\n- feat: 更新多个组件的导入，优化代码结构和可读性\n- feat: 添加对主题模式的支持，重命名相关数据类以提高可读性\n- feat: 更新版本号至 1.4.605 和项目版本 703\n- Refactor RemoteClient session handling and timeout management\n- feat: 更新 Tailscale 远程主机暴露逻辑，优化网络连接处理\n- Refactor UI components to utilize EXTRA_COLORS for consistent theming\n- Remove \"AppCoreEngine\" from the list of UI architecture and icons in the test case.\n- feat: Enhance UI and service functionality\n- fix(settings): 更新网络代理设置的自动重连逻辑，添加启动时自动启动选项 feat(remote): 优化远程设置视图，支持自定义主机设置部分 chore(version): 更新版本号至 1.4.602",
   "pkg" : {
-    "ed25519_sig" : "iWHPlD87Er0lQ4ugfv5OJgYuWTh6eYW16H7zYJIsae3vX2ZpWUr8Te23sG5WyOYz2z0aR7PrzPUKq5CyrTeYBQ==",
-    "sha256" : "8fed4e227e90a2909bcd89791b9db3374b0e4bad854cfe2d59723e6bac6b0d7f",
-    "size" : 55063620,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.605-b703\/InRegion-1.4.605-b703.pkg"
+    "ed25519_sig" : "RVScl25oxwDm8pWqjZjfptTZdcCV7W\/vTOEekrX1zAqNajw5JqytMPdfqEUB5qvyDo3e+\/zi48ZaCcBgCFEZAA==",
+    "sha256" : "2e49866e66066f669f22f841a9b64047f8791b21c357a799f11fde4c0cdee3f4",
+    "size" : 55064422,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.608-b706\/InRegion-1.4.608-b706.pkg"
   },
-  "pub_date" : "2026-12-18T08:09:38Z",
-  "version" : "1.4.605"
+  "pub_date" : "2026-12-18T09:53:01Z",
+  "version" : "1.4.608"
 }
