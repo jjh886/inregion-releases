@@ -1,13 +1,13 @@
 {
-  "build" : 717,
+  "build" : 718,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "6e9e502efdc88e4d1f25bdfe7483e897d97acbddef7801b84bf9ae667b0f1d3a",
-    "size" : 41689836,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.619-b717\/InRegion-iOS-1.4.619-b717.ipa"
+    "sha256" : "33fac214fbd6c9b176397572303bcc4a3b2da70d5b5c6a256a9d5ce0f79461a4",
+    "size" : 41694516,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.620-b718\/InRegion-iOS-1.4.620-b718.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components\n- Refactor ProfileImporter to use CoreToolBridge for subscription import and node parsing\n- feat: Enhance Apple socket binding and DNS handling\n- feat: Add new tool proxy, remote, surface, and rollout ABIs\n- feat: Introduce new enums and data structures for platform-specific features\n- Remove unused FFI domain modules and their associated methods\n- Refactor update management and network proxy handling\n- Refactor IPAUpdateInspection to use CoreToolBridge for SHA-256 checks and provisioning inspections; enhance KeepAlive logic for location updates; implement tunnel retention and idle release in IOSRemoteHostCoordinator; update MobileUpdateDownloader and MobileUpdateFeed to utilize CoreToolBridge; improve BoundPacketRuntime with offline handling and interface selection logic.\n- fix: 修复符号检查，确保正确导出 uniffi_inregion_app_core_fn_constructor_appcoreengine_new\n- feat: 为 tailscale 参数设置默认值为 \"未配置\"",
-  "pub_date" : "2026-12-18T17:23:23Z",
-  "version" : "1.4.619"
+  "notes" : "- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components\n- Refactor ProfileImporter to use CoreToolBridge for subscription import and node parsing\n- feat: Enhance Apple socket binding and DNS handling\n- feat: Add new tool proxy, remote, surface, and rollout ABIs\n- feat: Introduce new enums and data structures for platform-specific features\n- Remove unused FFI domain modules and their associated methods\n- Refactor update management and network proxy handling\n- Refactor IPAUpdateInspection to use CoreToolBridge for SHA-256 checks and provisioning inspections; enhance KeepAlive logic for location updates; implement tunnel retention and idle release in IOSRemoteHostCoordinator; update MobileUpdateDownloader and MobileUpdateFeed to utilize CoreToolBridge; improve BoundPacketRuntime with offline handling and interface selection logic.",
+  "pub_date" : "2026-12-18T17:34:50Z",
+  "version" : "1.4.620"
 }
