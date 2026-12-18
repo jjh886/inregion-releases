@@ -1,13 +1,13 @@
 {
-  "build" : 709,
+  "build" : 717,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "2d6f7c27d87e2c0ed8bce8480c065c1f24553ac5bf1339a23096f2ceb43762ad",
-    "size" : 40985032,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.611-b709\/InRegion-iOS-1.4.611-b709.ipa"
+    "sha256" : "6e9e502efdc88e4d1f25bdfe7483e897d97acbddef7801b84bf9ae667b0f1d3a",
+    "size" : 41689836,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.619-b717\/InRegion-iOS-1.4.619-b717.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat(remote): 重构全五端远程控制互斥状态机、显式授权模型与统一极简交互\n- feat: 更新 InRegion WinUI 3 图标资源数量至 185 枚，新增脑部和电话气泡图标\n- fix(ios-host): 修复后台锁屏冷连卡死、保活冻结与自动解锁丢指令问题\n- feat: 更新图标资源，增加脑部和电话气泡图标，调整相关计数至185\n- feat: 删除不再需要的 Package.resolved 文件\n- feat: 更新多个组件的导入，优化代码结构和可读性\n- feat: 添加对主题模式的支持，重命名相关数据类以提高可读性\n- feat: 更新版本号至 1.4.605 和项目版本 703\n- Refactor RemoteClient session handling and timeout management\n- feat: 更新 Tailscale 远程主机暴露逻辑，优化网络连接处理\n- Refactor UI components to utilize EXTRA_COLORS for consistent theming\n- Remove \"AppCoreEngine\" from the list of UI architecture and icons in the test case.",
-  "pub_date" : "2026-12-18T11:52:03Z",
-  "version" : "1.4.611"
+  "notes" : "- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components\n- Refactor ProfileImporter to use CoreToolBridge for subscription import and node parsing\n- feat: Enhance Apple socket binding and DNS handling\n- feat: Add new tool proxy, remote, surface, and rollout ABIs\n- feat: Introduce new enums and data structures for platform-specific features\n- Remove unused FFI domain modules and their associated methods\n- Refactor update management and network proxy handling\n- Refactor IPAUpdateInspection to use CoreToolBridge for SHA-256 checks and provisioning inspections; enhance KeepAlive logic for location updates; implement tunnel retention and idle release in IOSRemoteHostCoordinator; update MobileUpdateDownloader and MobileUpdateFeed to utilize CoreToolBridge; improve BoundPacketRuntime with offline handling and interface selection logic.\n- fix: 修复符号检查，确保正确导出 uniffi_inregion_app_core_fn_constructor_appcoreengine_new\n- feat: 为 tailscale 参数设置默认值为 \"未配置\"",
+  "pub_date" : "2026-12-18T17:23:23Z",
+  "version" : "1.4.619"
 }
