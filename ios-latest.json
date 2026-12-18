@@ -1,13 +1,13 @@
 {
-  "build" : 718,
+  "build" : 721,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "33fac214fbd6c9b176397572303bcc4a3b2da70d5b5c6a256a9d5ce0f79461a4",
-    "size" : 41694516,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.620-b718\/InRegion-iOS-1.4.620-b718.ipa"
+    "sha256" : "3316f1a5b7b2a771af42123fd159ebdcc7ca8d19fa54f7ec77feab0243e23621",
+    "size" : 41694536,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.623-b721\/InRegion-iOS-1.4.623-b721.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components\n- Refactor ProfileImporter to use CoreToolBridge for subscription import and node parsing\n- feat: Enhance Apple socket binding and DNS handling\n- feat: Add new tool proxy, remote, surface, and rollout ABIs\n- feat: Introduce new enums and data structures for platform-specific features\n- Remove unused FFI domain modules and their associated methods\n- Refactor update management and network proxy handling\n- Refactor IPAUpdateInspection to use CoreToolBridge for SHA-256 checks and provisioning inspections; enhance KeepAlive logic for location updates; implement tunnel retention and idle release in IOSRemoteHostCoordinator; update MobileUpdateDownloader and MobileUpdateFeed to utilize CoreToolBridge; improve BoundPacketRuntime with offline handling and interface selection logic.",
-  "pub_date" : "2026-12-18T17:34:50Z",
-  "version" : "1.4.620"
+  "notes" : "- chore: 更新版本号至 1.4.623 和项目版本 721\n- feat: 添加对 FilterCore 的依赖以增强功能\n- chore: 更新版本号至 1.4.620 和项目版本 718\n- feat: 增强 Tailscale DNS 查询处理，支持私网路由器系统 DNS 查询\n- chore: 更新版本号至 1.4.619 和项目版本 717\n- Refactor RemoteVoiceInputEngine and add recognition pipeline\n- Refactor RemotePunchSignaling and related components\n- Refactor ProfileImporter to use CoreToolBridge for subscription import and node parsing\n- feat: Enhance Apple socket binding and DNS handling\n- feat: Add new tool proxy, remote, surface, and rollout ABIs\n- feat: Introduce new enums and data structures for platform-specific features\n- Remove unused FFI domain modules and their associated methods",
+  "pub_date" : "2026-12-18T19:17:43Z",
+  "version" : "1.4.623"
 }
