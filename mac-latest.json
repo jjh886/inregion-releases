@@ -1,12 +1,12 @@
 {
-  "build" : 749,
-  "notes" : "- Refactor Remote Control Components and Improve Functionality\n- feat: 更新应用版本至 1.4.651\n- Update version numbers and refactor location handling\n- feat: 优化 SwitchSource 方法中的路由转发模式设置逻辑\n- feat: 更新应用版本至 1.4.650，修改 HarmonySecretStoreDriver 的删除方法，并在 Index 页面中添加工作区快照的首选项设置\n- feat: 更新 SystemAndSyncCallbacks 中的自动重连设置，并在 InRegionWorkspaceOverlays 中添加响应审批和中断线程的回调\n- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验\n- feat: 添加 OneDrive OAuth 支持，增强同步功能和用户体验",
+  "build" : 750,
+  "notes" : "- fix: 修复虚拟定位、单应用模式、远控卡死、MITM证书、终端PTY与iOS蜂窝提示 (v1.4.652)\n- Refactor Remote Control Components and Improve Functionality\n- feat: 更新应用版本至 1.4.651\n- Update version numbers and refactor location handling\n- feat: 优化 SwitchSource 方法中的路由转发模式设置逻辑\n- feat: 更新应用版本至 1.4.650，修改 HarmonySecretStoreDriver 的删除方法，并在 Index 页面中添加工作区快照的首选项设置\n- feat: 更新 SystemAndSyncCallbacks 中的自动重连设置，并在 InRegionWorkspaceOverlays 中添加响应审批和中断线程的回调\n- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验",
   "pkg" : {
-    "ed25519_sig" : "hZUdeaTThjq7d6x5nFr4Z0v+fYxAg\/aLKUKJYGQHWKLZWj+alfYGn3JOesgpFYGS0khkPP1Wyf3sLNcM5eIPCw==",
-    "sha256" : "3a055abd6dd60a856eb82a27bc7cf2351c90d2b669145858989aeb75b54d1495",
-    "size" : 55985201,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.651-b749\/InRegion-1.4.651-b749.pkg"
+    "ed25519_sig" : "nnXLpSw3V7lrcO+uMw\/PkhZvg+qu7ZyQzRDfy8xf2hsTp\/pnhSen+TceBXx1VzQUT5cl8ikusfd20HF3wbWOAw==",
+    "sha256" : "9e0846ddabaecbbb768519b1b2791f90adc6498afa5cfc0409aa8c55382f6ed2",
+    "size" : 56026262,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.652-b750\/InRegion-1.4.652-b750.pkg"
   },
-  "pub_date" : "2026-12-19T09:58:02Z",
-  "version" : "1.4.651"
+  "pub_date" : "2026-12-19T11:48:26Z",
+  "version" : "1.4.652"
 }
