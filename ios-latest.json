@@ -1,13 +1,13 @@
 {
-  "build" : 723,
+  "build" : 739,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "c9849326b1abdd4226d0c183e0113f604620604c45bb08cd27827ba5fe318ae1",
-    "size" : 41705850,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.625-b723\/InRegion-iOS-1.4.625-b723.ipa"
+    "sha256" : "f61df6231c7eef7e5de6fbb93bcc67bdc4bc4566962bf45e7e262034eefa00e1",
+    "size" : 41488450,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.641-b739\/InRegion-iOS-1.4.641-b739.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)\n- test: 更新测试用例以验证 RemoteHostProtocolHelper 功能和保护层级\n- feat: 增加 VPN 配置路径和模块路径支持，优化 VPN 连接管理\n- feat: 重构权限管理与设置流程，增加权限检测与反馈功能\n- Add unit tests for RemoteHostProtocolHelper functionality\n- Add UniFFI runtime support and native module types\n- feat: 将项目设置为自包含并删除不再需要的文件\n- feat: Enhance RemoteHostServerBridge and SessionCoordinator functionality\n- Refactor Windows installation and maintenance scripts\n- feat: add core assets and remote host protocol helper\n- fix(mac): 修复 UDPForwardingRouteTests 与 LocationHelper 模块导入导致的 CI 失败 (v1.4.624\/722)\n- feat: 增强 Tailscale 功能，添加状态更新和交互式登录支持",
-  "pub_date" : "2026-12-18T20:44:01Z",
-  "version" : "1.4.625"
+  "notes" : "- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management\n- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)\n- test: 更新测试用例以验证 RemoteHostProtocolHelper 功能和保护层级\n- feat: 增加 VPN 配置路径和模块路径支持，优化 VPN 连接管理\n- feat: 重构权限管理与设置流程，增加权限检测与反馈功能\n- Add unit tests for RemoteHostProtocolHelper functionality\n- Add UniFFI runtime support and native module types\n- feat: 将项目设置为自包含并删除不再需要的文件\n- feat: Enhance RemoteHostServerBridge and SessionCoordinator functionality",
+  "pub_date" : "2026-12-19T05:08:47Z",
+  "version" : "1.4.641"
 }
