@@ -1,13 +1,13 @@
 {
-  "build" : 739,
+  "build" : 744,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "f61df6231c7eef7e5de6fbb93bcc67bdc4bc4566962bf45e7e262034eefa00e1",
-    "size" : 41488450,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.641-b739\/InRegion-iOS-1.4.641-b739.ipa"
+    "sha256" : "737c82b4e565b5b7c577428b1f8956d049e8df8749160443867260ea105df3e8",
+    "size" : 41850282,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.646-b744\/InRegion-iOS-1.4.646-b744.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management\n- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)\n- test: 更新测试用例以验证 RemoteHostProtocolHelper 功能和保护层级\n- feat: 增加 VPN 配置路径和模块路径支持，优化 VPN 连接管理\n- feat: 重构权限管理与设置流程，增加权限检测与反馈功能\n- Add unit tests for RemoteHostProtocolHelper functionality\n- Add UniFFI runtime support and native module types\n- feat: 将项目设置为自包含并删除不再需要的文件\n- feat: Enhance RemoteHostServerBridge and SessionCoordinator functionality",
-  "pub_date" : "2026-12-19T05:08:47Z",
-  "version" : "1.4.641"
+  "notes" : "- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management\n- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)",
+  "pub_date" : "2026-12-19T07:13:19Z",
+  "version" : "1.4.646"
 }
