@@ -3,18 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>InRegion — AI 时代的全能工具箱</title>
-  <meta name="description" content="InRegion 是一款面向 macOS、iPhone 与 iPad 的原生全能工具箱：自研 Rust 网络代理与分流、Claude 防风控体检与痕迹清理、系统级模拟定位与跨设备远程控制。" />
+  <title>InRegion — 五端全原生 AI 工具箱</title>
+  <meta name="description" content="InRegion 是一款面向 macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT 的全原生工具箱：统一 Rust 核心引擎、网络代理与分流、Claude 防风控体检与清理、全端远程控制、AI 会话控制台（Codex / Claude Code / Antigravity）、系统级定位模拟与跨端端到端加密同步。" />
   <link rel="icon" type="image/png" href="./app-icon.png" />
   <link rel="apple-touch-icon" href="./app-icon.png" />
   <style>
     :root {
       color-scheme: light dark;
       --bg: #f5f5f7;
-      --bg-elevated: rgba(255, 255, 255, 0.86);
       --nav-bg: rgba(245, 245, 247, 0.78);
       --card: #ffffff;
-      --card-muted: #f9f9fb;
       --text: #1d1d1f;
       --muted: #6e6e73;
       --subtle: #86868b;
@@ -22,7 +20,6 @@
       --border-strong: rgba(0, 0, 0, 0.14);
       --accent: #0071e3;
       --accent-2: #2997ff;
-      --accent-hover: #0062c4;
       --accent-soft: rgba(0, 113, 227, 0.1);
       --secondary-bg: rgba(0, 0, 0, 0.055);
       --secondary-hover: rgba(0, 0, 0, 0.09);
@@ -37,10 +34,8 @@
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0b0c0f;
-        --bg-elevated: rgba(28, 29, 34, 0.86);
         --nav-bg: rgba(11, 12, 15, 0.78);
         --card: #16181d;
-        --card-muted: #1d2027;
         --text: #f5f5f7;
         --muted: #a1a1a6;
         --subtle: #7e7e84;
@@ -48,7 +43,6 @@
         --border-strong: rgba(255, 255, 255, 0.18);
         --accent: #0a84ff;
         --accent-2: #409cff;
-        --accent-hover: #2191ff;
         --accent-soft: rgba(10, 132, 255, 0.16);
         --secondary-bg: rgba(255, 255, 255, 0.08);
         --secondary-hover: rgba(255, 255, 255, 0.14);
@@ -78,7 +72,7 @@
 
     .container {
       width: 100%;
-      max-width: 1020px;
+      max-width: 1040px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -134,9 +128,9 @@
 
     .nav-links a:hover { color: var(--text); }
 
-    /* Hero 与下载主区 */
+    /* Hero */
     .hero {
-      padding: 40px 0 24px;
+      padding: 40px 0 22px;
       text-align: center;
     }
 
@@ -172,21 +166,48 @@
 
     .hero-desc {
       margin: 14px auto 0;
-      max-width: 660px;
+      max-width: 700px;
       font-size: 14.5px;
       color: var(--muted);
     }
 
-    /* 双端下载中心 */
+    .platform-pills {
+      margin: 16px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .platform-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--secondary-bg);
+      border: 1px solid var(--border);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    /* 下载中心 */
     .download-section {
       padding: 16px 0 36px;
+      display: grid;
+      gap: 14px;
     }
 
     .download-grid {
       display: grid;
-      grid-template-columns: 1.18fr 0.82fr;
+      grid-template-columns: 1.16fr 0.84fr;
       gap: 16px;
       align-items: stretch;
+    }
+
+    .more-platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
     }
 
     .dl-card {
@@ -201,6 +222,12 @@
       gap: 16px;
     }
 
+    .dl-card.compact {
+      border-radius: 18px;
+      padding: 18px 20px;
+      gap: 12px;
+    }
+
     .dl-card.ios-card {
       border-color: rgba(0, 113, 227, 0.28);
       box-shadow: var(--shadow-md);
@@ -210,7 +237,7 @@
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
@@ -233,6 +260,10 @@
       letter-spacing: -0.015em;
     }
 
+    .dl-card.compact .dl-title {
+      font-size: 16.5px;
+    }
+
     .dl-badge {
       font-size: 12px;
       font-weight: 600;
@@ -248,6 +279,10 @@
       margin: 0;
       font-size: 13.5px;
       color: var(--muted);
+    }
+
+    .dl-card.compact .dl-copy {
+      font-size: 12.8px;
     }
 
     /* 超大号 iOS 一键安装按钮 */
@@ -312,7 +347,6 @@
       line-height: 1.3;
     }
 
-    /* 缩小弱化的 .ipa 手动下载入口 */
     .ipa-quiet-row {
       display: flex;
       align-items: center;
@@ -330,9 +364,7 @@
       transition: color 0.15s ease;
     }
 
-    .ipa-quiet-link:hover {
-      color: var(--text);
-    }
+    .ipa-quiet-link:hover { color: var(--text); }
 
     .safari-hint {
       display: none;
@@ -345,31 +377,35 @@
       text-align: center;
     }
 
-    .safari-hint.visible {
-      display: block;
-    }
+    .safari-hint.visible { display: block; }
 
-    /* macOS 主按钮 */
-    .btn-mac {
+    /* 通用按钮 */
+    .btn-secondary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       width: 100%;
-      height: 46px;
+      height: 44px;
       padding: 0 16px;
       border-radius: 12px;
       background: var(--secondary-bg);
       border: 1px solid var(--border);
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 600;
       text-decoration: none;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    .btn-mac:hover {
+    .btn-secondary:hover {
       background: var(--secondary-hover);
       border-color: var(--border-strong);
+    }
+
+    .dl-card.compact .btn-secondary {
+      height: 38px;
+      font-size: 13px;
+      border-radius: 10px;
     }
 
     .dl-foot {
@@ -405,6 +441,18 @@
       gap: 14px;
     }
 
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -434,12 +482,6 @@
       padding-left: 18px;
       display: grid;
       gap: 6px;
-    }
-
-    .arch-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
     }
 
     .specs {
@@ -505,6 +547,13 @@
       text-decoration: underline;
     }
 
+    @media (max-width: 860px) {
+      .more-platforms-grid,
+      .guide-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 780px) {
       .nav-links { gap: 12px; font-size: 12.5px; }
       .hero { padding: 26px 0 14px; }
@@ -531,7 +580,7 @@
       <div class="nav-links">
         <a href="#download">下载安装</a>
         <a href="#features">核心功能</a>
-        <a href="#architecture">技术架构</a>
+        <a href="#architecture">架构隐私</a>
         <a href="#guide">使用指南</a>
       </div>
     </div>
@@ -541,11 +590,18 @@
     <header class="hero">
       <img class="hero-icon" src="./app-icon.png" alt="InRegion App Icon" />
       <h1>InRegion</h1>
-      <p class="hero-tagline">AI 时代的全能工具箱</p>
+      <p class="hero-tagline">五端全原生 AI 工具箱</p>
       <p class="hero-motto"><em>Always where the policy says you should be.</em> · 永远身处政策允许之地</p>
       <p class="hero-desc">
-        面向 macOS、iPhone 与 iPad 的原生三端一体化工具，集成自研 Rust 网络代理与分流引擎、Claude 防风控体检与痕迹清理、系统级模拟定位及跨设备原生远程控制。
+        覆盖 macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT 的全原生一体化客户端，共享同一套 Rust 核心引擎，集成网络代理与分流、Claude 防风控体检与清理、全端远程控制、AI 会话控制台（Surfaces）、系统级定位模拟与端到端加密同步。
       </p>
+      <div class="platform-pills" aria-label="支持平台">
+        <span class="platform-pill">macOS · SwiftUI</span>
+        <span class="platform-pill">iOS / iPadOS · SwiftUI</span>
+        <span class="platform-pill">Windows · WinUI 3</span>
+        <span class="platform-pill">Android · Jetpack Compose</span>
+        <span class="platform-pill">HarmonyOS NEXT · ArkUI</span>
+      </div>
     </header>
 
     <section id="download" class="download-section" aria-label="客户端下载与安装">
@@ -557,7 +613,7 @@
                 <span class="dl-kicker">推荐 · iPhone / iPadOS 26+</span>
                 <h2 class="dl-title">iOS / iPadOS 无线安装</h2>
               </div>
-              <span class="dl-badge" id="ios-meta">v1.4.166 (264) · 33.5 MB</span>
+              <span class="dl-badge" id="ios-meta">v1.4.647 (745) · 39.9 MB</span>
             </div>
             <p class="dl-copy" style="margin-top: 10px;">
               在 iPhone 或 iPad 的 Safari 中点击下方按钮即可直接无线安装或原位覆盖升级，无需卸载旧版，完整保留本地订阅与设备配对数据。
@@ -608,22 +664,81 @@
                 <span class="dl-kicker">Apple Silicon · macOS 26+</span>
                 <h2 class="dl-title">macOS 客户端</h2>
               </div>
-              <span class="dl-badge" id="mac-meta">v1.4.167 (265) · 40.5 MB</span>
+              <span class="dl-badge" id="mac-meta">v1.4.647 (745) · 53.3 MB</span>
             </div>
             <p class="dl-copy" style="margin-top: 10px;">
-              已通过 Apple Developer ID 正式签名与官方公证，双击 <code>.pkg</code> 即可安装或覆盖升级；安装后可在客户端内自动检测并免密重启更新。
+              已通过 Apple Developer ID 正式签名与官方公证，双击 <code>.pkg</code> 即可安装或覆盖升级；安装后可在客户端内自动检测并更新。
             </p>
           </div>
 
           <div style="display: grid; gap: 10px;">
             <a
-              class="btn-mac"
+              class="btn-secondary"
               id="mac-pkg-link"
               href="https://inregion.workova.top/releases/latest/download/InRegion-macOS.pkg"
             >下载最新 InRegion-macOS.pkg</a>
             <div class="dl-foot" id="mac-foot">
-              永久固定下载直链 · 含网络代理与虚拟摄像头系统扩展
+              永久固定下载直链 · 含网络代理、虚拟摄像头与虚拟麦克风组件
             </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-platforms-grid" aria-label="其他原生平台">
+        <article class="dl-card compact">
+          <div>
+            <div class="dl-head">
+              <div class="dl-title-wrap">
+                <span class="dl-kicker">WinUI 3 · x64</span>
+                <h2 class="dl-title">Windows</h2>
+              </div>
+              <span class="dl-badge" id="win-meta">源码构建</span>
+            </div>
+            <p class="dl-copy" style="margin-top: 8px;">
+              Windows 10 / 11 x64 原生桌面客户端，对标 macOS 全部核心功能与远控宿主机。
+            </p>
+          </div>
+          <div style="display: grid; gap: 8px;">
+            <a class="btn-secondary" id="win-action" href="#guide">预编译包筹备中 · 查看说明</a>
+            <div class="dl-foot" id="win-foot">已配备完整构建与签名发布管线</div>
+          </div>
+        </article>
+
+        <article class="dl-card compact">
+          <div>
+            <div class="dl-head">
+              <div class="dl-title-wrap">
+                <span class="dl-kicker">Jetpack Compose · API 26+</span>
+                <h2 class="dl-title">Android</h2>
+              </div>
+              <span class="dl-badge">源码构建</span>
+            </div>
+            <p class="dl-copy" style="margin-top: 8px;">
+              Android 8.0+（arm64-v8a）原生客户端，支持 VPN 分流、无线 ADB 远控与定位模拟。
+            </p>
+          </div>
+          <div style="display: grid; gap: 8px;">
+            <a class="btn-secondary" href="#guide">查看构建指南</a>
+            <div class="dl-foot">UniFFI Kotlin + 零拷贝 JNI 热路径</div>
+          </div>
+        </article>
+
+        <article class="dl-card compact">
+          <div>
+            <div class="dl-head">
+              <div class="dl-title-wrap">
+                <span class="dl-kicker">ArkUI · API 12+</span>
+                <h2 class="dl-title">HarmonyOS NEXT</h2>
+              </div>
+              <span class="dl-badge">源码构建</span>
+            </div>
+            <p class="dl-copy" style="margin-top: 8px;">
+              HarmonyOS NEXT 5.0+ 原生客户端，支持 VPN 扩展、OH_AVCodec 串流与 hdc-rs。
+            </p>
+          </div>
+          <div style="display: grid; gap: 8px;">
+            <a class="btn-secondary" href="#guide">查看构建指南</a>
+            <div class="dl-foot">UniFFI ArkTS + 极薄 C++ N-API</div>
           </div>
         </article>
       </div>
@@ -631,43 +746,61 @@
 
     <section id="features" class="section">
       <div class="section-head">
-        <h2>四大核心模块</h2>
-        <p>首页快控总览聚合全部运行状态，三端共享配置与 iCloud 同步。</p>
+        <h2>六大核心模块</h2>
+        <p>首页快控聚合全部运行状态，五端共享同一套 Rust 单源引擎与强类型状态机。</p>
       </div>
       <div class="feature-grid">
         <article class="card">
           <h3>智能网络代理与分流</h3>
           <ul>
-            <li>自研 Rust 异步内核 <code>InRegionProxyEngine</code>，支持 Shadowsocks（含 SS2022）、VMess、VLESS（Reality / Vision）、Trojan、Hysteria2、TUIC、SOCKS5 / HTTP 与内置 Tailscale。</li>
-            <li>三端统一管理订阅、节点测速、代理链、网站/规则分流、脚本模块与可视化面板。</li>
-            <li>macOS 支持按应用精细选路；iOS / iPadOS 支持应用规则编辑与家庭网络自动识别。</li>
+            <li>自研 Rust 异步内核 <code>InRegionProxyEngine</code>，支持 Shadowsocks（含 SS2022）、VMess、VLESS（Reality / Vision）、Trojan、Hysteria2、TUIC、SOCKS5 / HTTP 与内置 Tailscale / Headscale。</li>
+            <li><code>Catalog</code> / <code>FilterCore</code> 单源编译规则，五端统一管理订阅、节点测速、代理链、网站/IP 分流与按应用选路。</li>
+            <li>防泄漏固定出口（节点缺失时阻断不降级直连）；iOS 扩展走独立 <code>TunnelFFI</code>，严守 <code>&lt; 35 MiB</code> 内存上限。</li>
           </ul>
         </article>
 
         <article class="card">
-          <h3>Claude 防风控体检与痕迹清理</h3>
+          <h3>Claude 防风控体检、过滤与清理</h3>
           <ul>
-            <li>自动排查出口 IP 地区与稳定性、系统定位与时区一致性及 CLI 环境，提供一键修复方案。</li>
-            <li>内置广告与追踪规则过滤、HTTPS 解密（MITM）及脚本扩展能力，守护日常隐私。</li>
-            <li>Mac 端支持扫描并分类清理 Claude Desktop 与 Claude Code 缓存、日志、Cookie 与设备标识，保留本地项目与 MCP 配置。</li>
+            <li>一键排查出口 IP 地区与稳定性、系统定位与时区一致性及 CLI 环境，提供针对性修复建议。</li>
+            <li>支持广告与追踪规则过滤、MITM HTTPS 解密（支持平台）、<code>rquickjs</code> 脚本扩展及应用锁（生物识别 + 密码）。</li>
+            <li>Mac 端支持扫描并分类清理 Claude Desktop 与 Claude Code 缓存、日志、Cookie 与设备标识，保留项目文件与 MCP 配置。</li>
           </ul>
         </article>
 
         <article class="card">
-          <h3>跨设备远程控制与 AI 控制台</h3>
+          <h3>全端远程控制</h3>
           <ul>
-            <li>自研 Rust 低延迟引擎 <code>InRegionRemoteEngine</code>（QUIC BBR + TLS 1.3 mTLS + TCP 回退），结合 Bonjour、内置 Tailscale 与 iCloud 自动建连。</li>
-            <li>支持 Mac 虚拟 HiDPI 显示器串流、隐私遮罩、跨设备键鼠触控板与输入法，以及 iOS 画中画。</li>
-            <li>支持 iPhone 虚拟摄像头推流至 Mac CMIO 系统扩展，以及跨设备实时查看与审批 Codex 会话。</li>
+            <li>自研 Rust 低延迟引擎 <code>InRegionRemoteEngine</code>（QUIC BBR + TLS 1.3 mTLS + TCP 回退 + NAT 打洞 + WOL），20 轮位承诺 6 位动态配对码与精准防反控。</li>
+            <li>桌面被控（macOS / Windows）支持 HiDPI 虚拟屏、隐私遮罩、双向音视频、键鼠输入法、文件管理与断点续传、PTY 终端及防回环剪贴板。</li>
+            <li>移动被控覆盖 iOS（CoreDevice RSD 零重编码、锁比例旋转与隐私黑屏）、Android（无线 ADB）与 HarmonyOS（<code>OH_AVScreenCapture</code>）；macOS 内置虚拟摄像头与虚拟麦克风。</li>
           </ul>
         </article>
 
         <article class="card">
-          <h3>系统级模拟定位</h3>
+          <h3>AI 会话控制台（Surfaces）</h3>
           <ul>
-            <li>地图中央固定选点图标，支持十进制经纬度双向同步、围绕中心点缩放、地点搜索与历史记录。</li>
-            <li>Mac 端支持关闭窗口后菜单栏后台保持、登录自动启动与启动后恢复上次模拟位置。</li>
-            <li>iOS / iPadOS 支持后台保持、灵动岛 / 实时活动状态展示，以及本机或 Mac 协助配对授权。</li>
+            <li>跨设备实时查看并操控本地 <strong>Codex</strong>、<strong>Claude Code</strong> 与 <strong>Antigravity</strong> 编程会话（含 Windows WSL）。</li>
+            <li>实时同步推理过程、终端输出、代码补丁、上下文与额度用量，支持远程追问、中断与操作审批。</li>
+            <li>支持模型 / 推理强度切换、会话交接（Handoff）与端侧语音输入（含口头禅智能过滤）。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>系统级定位模拟</h3>
+          <ul>
+            <li>地图中央固定大头针，拖动与十进制经纬度双向同步、中心点缩放、地点搜索、收藏夹、最近 5 个历史与离线城市检索。</li>
+            <li>macOS 支持关闭窗口后菜单栏后台保持、登录自启、恢复上次模拟与 USB 协助 iOS 配对；iOS 支持后台保持与灵动岛实时活动。</li>
+            <li>Windows（LAF / <code>GPSDirect</code>）、Android（模拟定位 + 无线 ADB）与 HarmonyOS（<code>hdc-rs</code>）均提供原生定位适配。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>跨端加密同步与零后端隐私</h3>
+          <ul>
+            <li>无需注册账号，无开发者后端服务器或遥测上报；所有订阅、节点与流量仅在你自己的设备与节点间流转。</li>
+            <li>支持 Apple iCloud，以及跨端 <strong>Schema 4</strong>（OneDrive / Google Drive 应用目录、局域网 P2P 直传与 <code>.irbak</code> 加密备份），数据离开本机前统一经 <code>zstd + AES-256-GCM</code> 加密。</li>
+            <li>私钥、登录密码、远控信任名单、AppLock 与 AI 会话记录严格留在本机；「发现 ≠ 授权」，收到配置与实际生效严格分离。</li>
           </ul>
         </article>
       </div>
@@ -675,42 +808,42 @@
 
     <section id="architecture" class="section">
       <div class="section-head">
-        <h2>关于项目与技术架构</h2>
-        <p>为什么叫 InRegion，以及背后的跨平台原生工程实现。</p>
+        <h2>关于项目与三层单源架构</h2>
+        <p>为什么叫 InRegion，以及五端如何共用同一套 Rust 核心。</p>
       </div>
       <div class="arch-grid">
         <article class="card">
-          <h3>为什么叫 InRegion？</h3>
+          <h3>为什么叫 InRegion？与隐私原则</h3>
           <p>
-            这个名字源自一个现实痛点：为了随时随地稳定使用 Claude。面对严苛的区域校验，单纯切换节点往往不够——出口 IP 抖动、时区与系统定位不一致、历史设备标识残留都可能触发高危风控。
+            这个名字源自一个现实痛点：为了随时随地稳定使用 Claude。面对严苛的区域校验，单纯切换节点往往不够——出口 IP 抖动、时区与系统定位不一致、历史设备标识残留都可能触发风控。
           </p>
           <p style="margin-top: 10px;">
-            因此我们将它命名为 <strong>InRegion</strong>——通过网络分流、环境体检、定位对齐、痕迹清理与跨设备协同，让使用环境始终保持自洽且合规：既然规则要求身处允许之地，那就干脆永远 <em>InRegion</em>。
+            因此我们通过网络分流、环境体检、定位对齐、痕迹清理与跨设备协同，让环境始终保持自洽：既然规则要求身处允许之地，那就干脆永远 <em>InRegion</em>。同时全项目坚持<strong>零注册、无后端服务器、端到端加密</strong>，你的数据完全由你自己掌控。
           </p>
         </article>
 
         <article class="card">
-          <h3>技术栈与运行要求</h3>
+          <h3>三层单源架构与五端技术栈</h3>
           <dl class="specs">
             <div class="spec-row">
-              <dt>运行系统</dt>
-              <dd>macOS 26+ (Apple Silicon) · iOS / iPadOS 26+</dd>
+              <dt>L1 唯一业务核心</dt>
+              <dd><code>Shared/</code> Rust Workspace（AppCore / Proxy / Remote / Sync / Surfaces）</dd>
             </div>
             <div class="spec-row">
-              <dt>原生界面</dt>
-              <dd>Swift / SwiftUI / AppKit / UIKit</dd>
+              <dt>L2 控制与热路径</dt>
+              <dd>UniFFI 0.29（Contract v4）+ 零拷贝纯 C ABI + 无状态 OS Driver</dd>
             </div>
             <div class="spec-row">
-              <dt>自研 Rust 内核</dt>
-              <dd>InRegionProxyEngine · InRegionRemoteEngine</dd>
+              <dt>L3 Apple 基准端</dt>
+              <dd>macOS 26+（SwiftUI / AppKit）· iOS / iPadOS 26+（SwiftUI / UIKit）</dd>
             </div>
             <div class="spec-row">
-              <dt>传输与系统能力</dt>
-              <dd>QUIC (quinn) · TLS 1.3 mTLS · NetworkExtension · CGVirtualDisplay</dd>
+              <dt>L3 桌面与移动扩展端</dt>
+              <dd>Windows 10/11（WinUI 3）· Android 8+（Compose）· HarmonyOS 5+（ArkUI）</dd>
             </div>
             <div class="spec-row">
-              <dt>数据同步</dt>
-              <dd>CloudKit (iCloud) · Keychain · YAML</dd>
+              <dt>传输与同步底座</dt>
+              <dd>QUIC (quinn) · TLS 1.3 mTLS · zstd + AES-256-GCM · Schema 4</dd>
             </div>
           </dl>
         </article>
@@ -720,35 +853,45 @@
     <section id="guide" class="section">
       <div class="section-head">
         <h2>快速上手指南</h2>
-        <p>首次安装与日常使用建议。</p>
+        <p>安装授权、日常配置与源码构建说明。</p>
       </div>
-      <div class="arch-grid">
+      <div class="guide-grid">
         <article class="card">
-          <h3>iPhone / iPad 安装与升级</h3>
+          <h3>iPhone / iPad 无线安装</h3>
           <ol>
-            <li>安装前请确认设备已在「设置 → 隐私与安全性 → 开发者模式」中开启开发者模式；然后在 <strong>Safari</strong> 中打开本页面，点击「一键无线安装 / 更新」。</li>
-            <li>在系统弹窗中确认安装，返回主屏幕等待 InRegion 图标下载完成（若首次提示受限，可在「设置 → 通用 → VPN 与设备管理」中信任证书）。</li>
-            <li>首次使用请按引导授予网络扩展（VPN）、应用来源过滤与定位权限；后续更新也可直接在 App 内点击「更新」原位升级。</li>
+            <li>在「设置 → 隐私与安全性 → 开发者模式」中开启开发者模式；用 <strong>Safari</strong> 打开本页并点击「一键无线安装 / 更新」。</li>
+            <li>在系统弹窗中确认安装，等待主屏幕下载完成（首次若提示受限，前往「设置 → 通用 → VPN 与设备管理」信任证书）。</li>
+            <li>按引导授予网络扩展（VPN）、来源过滤与定位权限；后续可在 App 内直接原位更新。</li>
           </ol>
         </article>
 
         <article class="card">
-          <h3>macOS 安装与定位/风控校验</h3>
+          <h3>macOS 安装与风控校验</h3>
           <ol>
-            <li>下载并双击 <code>InRegion-macOS.pkg</code> 按向导安装；首次开启代理或虚拟摄像头时在「系统设置 → 登录项与扩展」放行扩展。</li>
-            <li>在「网络 → 订阅」导入配置，确保 AI / Claude 分流走支持地区的稳定固定出口节点。</li>
-            <li>开启「过滤与隐私 → Claude 环境体检」，按提示对齐系统定位、时区或清理历史缓存。</li>
+            <li>下载并双击 <code>InRegion-macOS.pkg</code> 安装；首次开启代理或虚拟摄像头时在「系统设置 → 通用 → 登录项与扩展」放行。</li>
+            <li>在「网络 → 订阅」导入配置，确保 AI / Claude 分流指向支持地区的稳定固定出口节点。</li>
+            <li>运行「过滤与隐私 → Claude 环境体检」，按提示对齐系统定位、时区或清理历史缓存。</li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h3>远控配对、同步与源码构建</h3>
+          <ol>
+            <li><strong>远控配对</strong>：被控端开启「允许被控」获取 6 位配对码，主控端输入完成显式授权后，即可经局域网或内置 Tailscale 直连。</li>
+            <li><strong>跨端同步</strong>：Apple 端可选 iCloud；跨端可在设置接入 OneDrive / Google Drive（鸿蒙除外）、P2P 交接密钥或使用 <code>.irbak</code> 备份。</li>
+            <li><strong>Windows / Android / 鸿蒙</strong>：当前可通过仓库根目录 <code>Makefile</code> 与 <code>Windows/scripts/release.ps1</code> 自行编译构建。</li>
           </ol>
         </article>
       </div>
     </section>
 
     <footer>
-      <span>InRegion · AI 时代的全能工具箱</span>
+      <span>InRegion · 五端全原生 AI 工具箱</span>
       <div class="footer-links">
         <a href="./ios-manifest.plist">OTA 清单 (plist)</a>
         <a href="./ios-latest.json">iOS 元数据 (JSON)</a>
         <a href="./mac-latest.json">macOS 元数据 (JSON)</a>
+        <a href="./windows-latest.json" id="win-json-link" style="display: none;">Windows 元数据 (JSON)</a>
       </div>
     </footer>
   </main>
@@ -803,8 +946,31 @@
           var foot = document.getElementById("mac-foot");
           var dateStr = formatDate(data.pub_date);
           if (foot && dateStr) {
-            foot.textContent = "最近发布于 " + dateStr + " · 含网络代理与虚拟摄像头系统扩展";
+            foot.textContent = "最近发布于 " + dateStr + " · 含网络代理、虚拟摄像头与虚拟麦克风组件";
           }
+        })
+        .catch(function () {});
+
+      fetch("./windows-latest.json", { cache: "no-store" })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data || !data.version || !data.exe || !data.exe.url) return;
+          var meta = document.getElementById("win-meta");
+          if (meta) {
+            meta.textContent = "v" + data.version + " (" + data.build + ")" + formatMB(data.exe.size);
+          }
+          var action = document.getElementById("win-action");
+          if (action) {
+            action.href = data.exe.url;
+            action.textContent = "下载最新 Windows 安装包";
+          }
+          var foot = document.getElementById("win-foot");
+          var dateStr = formatDate(data.pub_date);
+          if (foot && dateStr) {
+            foot.textContent = "最近发布于 " + dateStr + " · Ed25519 验签直链";
+          }
+          var jsonLink = document.getElementById("win-json-link");
+          if (jsonLink) jsonLink.style.display = "";
         })
         .catch(function () {});
     })();
