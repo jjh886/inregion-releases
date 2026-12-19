@@ -1,13 +1,13 @@
 {
-  "build" : 746,
+  "build" : 747,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "9b0e5369705e24959828aef043197dc024076bbbb153020f69b4c04ec681e017",
-    "size" : 41857009,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.648-b746\/InRegion-iOS-1.4.648-b746.ipa"
+    "sha256" : "208ea01cde8cd971ee4594a74f1020ed503d597aad31b6ca13b46bfda66ce141",
+    "size" : 41907699,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.649-b747\/InRegion-iOS-1.4.649-b747.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: 更新 TailscaleNetstack 以支持 TCP 状态管理和连接驱动重载，添加相关单元测试\n- fix: 根治 macOS 多核心重载冲突、iOS 后台 UDP 死循环与隧道休眠唤醒风暴 (1.4.647)\n- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling",
-  "pub_date" : "2026-12-19T07:50:55Z",
-  "version" : "1.4.648"
+  "notes" : "- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验\n- feat: 添加 OneDrive OAuth 支持，增强同步功能和用户体验\n- feat: Enhance network connection management and backup functionalities\n- Refactor macOS README.md: Update application capabilities, environment requirements, and development workflow; enhance clarity and structure for better user guidance.\n- feat: 更新 TailscaleNetstack 以支持 TCP 状态管理和连接驱动重载，添加相关单元测试\n- fix: 根治 macOS 多核心重载冲突、iOS 后台 UDP 死循环与隧道休眠唤醒风暴 (1.4.647)\n- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections",
+  "pub_date" : "2026-12-19T08:41:37Z",
+  "version" : "1.4.649"
 }
