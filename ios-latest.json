@@ -1,13 +1,13 @@
 {
-  "build" : 749,
+  "build" : 750,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "18d27a977998c388b6421ccb6f5d06b777eaeb3eba5e0cece762161199c32220",
-    "size" : 41922856,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.651-b749\/InRegion-iOS-1.4.651-b749.ipa"
+    "sha256" : "4cab2f136379c96a28a01658bf2a203f26e6d369429508df12758a7edf614a7a",
+    "size" : 41946119,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.652-b750\/InRegion-iOS-1.4.652-b750.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Refactor Remote Control Components and Improve Functionality\n- feat: 更新应用版本至 1.4.651\n- Update version numbers and refactor location handling\n- feat: 优化 SwitchSource 方法中的路由转发模式设置逻辑\n- feat: 更新应用版本至 1.4.650，修改 HarmonySecretStoreDriver 的删除方法，并在 Index 页面中添加工作区快照的首选项设置\n- feat: 更新 SystemAndSyncCallbacks 中的自动重连设置，并在 InRegionWorkspaceOverlays 中添加响应审批和中断线程的回调\n- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验\n- feat: 添加 OneDrive OAuth 支持，增强同步功能和用户体验",
-  "pub_date" : "2026-12-19T10:03:37Z",
-  "version" : "1.4.651"
+  "notes" : "- fix: 修复虚拟定位、单应用模式、远控卡死、MITM证书、终端PTY与iOS蜂窝提示 (v1.4.652)\n- Refactor Remote Control Components and Improve Functionality\n- feat: 更新应用版本至 1.4.651\n- Update version numbers and refactor location handling\n- feat: 优化 SwitchSource 方法中的路由转发模式设置逻辑\n- feat: 更新应用版本至 1.4.650，修改 HarmonySecretStoreDriver 的删除方法，并在 Index 页面中添加工作区快照的首选项设置\n- feat: 更新 SystemAndSyncCallbacks 中的自动重连设置，并在 InRegionWorkspaceOverlays 中添加响应审批和中断线程的回调\n- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验",
+  "pub_date" : "2026-12-19T11:55:11Z",
+  "version" : "1.4.652"
 }
