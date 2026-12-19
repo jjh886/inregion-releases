@@ -1,12 +1,12 @@
 {
-  "build" : 745,
-  "notes" : "- fix: 根治 macOS 多核心重载冲突、iOS 后台 UDP 死循环与隧道休眠唤醒风暴 (1.4.647)\n- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management",
+  "build" : 746,
+  "notes" : "- feat: 更新 TailscaleNetstack 以支持 TCP 状态管理和连接驱动重载，添加相关单元测试\n- fix: 根治 macOS 多核心重载冲突、iOS 后台 UDP 死循环与隧道休眠唤醒风暴 (1.4.647)\n- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling",
   "pkg" : {
-    "ed25519_sig" : "i9HXm36Za2QJS3m6Rpk87wFRUSfT7PVzcMmbH7fSulCFurxYy6sjQzP+YKL7xtGQt0pN06d0EOaqH2lFApkWCg==",
-    "sha256" : "f5303a3cfbf6c89db1b46ffa2bc3a69f43d80804852daca27a053853ba6e5010",
-    "size" : 55918014,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.647-b745\/InRegion-1.4.647-b745.pkg"
+    "ed25519_sig" : "4hcVLsvU5cxUVhzDwdO38p\/qDZaAEZTd076nnQhWQAUBWwI0s4Yr\/xFW0kvImQqqw4yTH7zUxeOSZYBLSya8Cg==",
+    "sha256" : "633b4355e3ed41855d7da13a4a580f49d05c0abb3e064afe9e3ad16279bf5bf1",
+    "size" : 55927438,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.648-b746\/InRegion-1.4.648-b746.pkg"
   },
-  "pub_date" : "2026-12-19T07:22:51Z",
-  "version" : "1.4.647"
+  "pub_date" : "2026-12-19T07:44:29Z",
+  "version" : "1.4.648"
 }
