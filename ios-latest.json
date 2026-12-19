@@ -1,13 +1,13 @@
 {
-  "build" : 744,
+  "build" : 745,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "737c82b4e565b5b7c577428b1f8956d049e8df8749160443867260ea105df3e8",
-    "size" : 41850282,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.646-b744\/InRegion-iOS-1.4.646-b744.ipa"
+    "sha256" : "fbacf8013e3d21f36956c9933aadb0143b58260cc186f43896ace304c9da1cfb",
+    "size" : 41854065,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.647-b745\/InRegion-iOS-1.4.647-b745.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management\n- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)",
-  "pub_date" : "2026-12-19T07:13:19Z",
-  "version" : "1.4.646"
+  "notes" : "- fix: 根治 macOS 多核心重载冲突、iOS 后台 UDP 死循环与隧道休眠唤醒风暴 (1.4.647)\n- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management",
+  "pub_date" : "2026-12-19T07:29:59Z",
+  "version" : "1.4.647"
 }
