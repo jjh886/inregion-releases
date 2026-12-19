@@ -1,12 +1,12 @@
 {
-  "build" : 739,
-  "notes" : "- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management\n- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)\n- test: 更新测试用例以验证 RemoteHostProtocolHelper 功能和保护层级\n- feat: 增加 VPN 配置路径和模块路径支持，优化 VPN 连接管理\n- feat: 重构权限管理与设置流程，增加权限检测与反馈功能\n- Add unit tests for RemoteHostProtocolHelper functionality\n- Add UniFFI runtime support and native module types\n- feat: 将项目设置为自包含并删除不再需要的文件\n- feat: Enhance RemoteHostServerBridge and SessionCoordinator functionality",
+  "build" : 744,
+  "notes" : "- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections\n- Refactor network policy handling and improve remote session management\n- feat: Enhance NativeHotpathBridge with new methods for authentication and touch events\n- Remove obsolete test files for Remote Input, Audio, State, Protocol, VPN, UI Architecture, and WaveG Protocol\n- refactor: update remote control specifications for precise anti-reverse control and UI enhancements\n- feat(docs): 更新项目基础架构与跨端规范，增加五端技术栈与三层边界说明\n- refactor(core): 收敛单源Rust控制面与远控主控端并清零重复持久化 (v1.4.641\/739)\n- feat: Enhance AppLockMaskView with password unlock option and update modal dialog text\n- Add unit tests for media projection, LAN discovery, and main activity consent handling\n- feat(settings): enhance installer reveal functionality and add error handling for password management\n- fix(ios): 自更新提交系统替换时释放网络扩展避免插件锁死锁 (v1.4.625\/723)",
   "pkg" : {
-    "ed25519_sig" : "+Z15lCmXucc1p6f3F\/Z3\/RMD\/81DNak+G8ve12ceQENTnusU0jlaUjJIhYKdtaI2HOkyFb3euSYEts1GCyqnCw==",
-    "sha256" : "4408052a016b8a8abe36292352a5e70c2c35824914450d2fdfec16a99e8a5743",
-    "size" : 55193466,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.641-b739\/InRegion-1.4.641-b739.pkg"
+    "ed25519_sig" : "IVv1NWcSWQPFlXtuVs31yNV2YSzoqs8IZZhDD5sAiOnGPR+ovSPUPVc3cKWD\/M4sY7LEp3oyJKZWVZQmQU3eAg==",
+    "sha256" : "6c374ccb4251e1742db336f556e21d6358ce2d1a95514f919ee2301e2353d353",
+    "size" : 55905040,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.646-b744\/InRegion-1.4.646-b744.pkg"
   },
-  "pub_date" : "2026-12-19T05:01:03Z",
-  "version" : "1.4.641"
+  "pub_date" : "2026-12-19T07:04:25Z",
+  "version" : "1.4.646"
 }
