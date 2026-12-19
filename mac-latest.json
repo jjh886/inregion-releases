@@ -1,12 +1,12 @@
 {
-  "build" : 747,
-  "notes" : "- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验\n- feat: 添加 OneDrive OAuth 支持，增强同步功能和用户体验\n- feat: Enhance network connection management and backup functionalities\n- Refactor macOS README.md: Update application capabilities, environment requirements, and development workflow; enhance clarity and structure for better user guidance.\n- feat: 更新 TailscaleNetstack 以支持 TCP 状态管理和连接驱动重载，添加相关单元测试\n- fix: 根治 macOS 多核心重载冲突、iOS 后台 UDP 死循环与隧道休眠唤醒风暴 (1.4.647)\n- 更新 Android 相关路径，添加 Android 构建和测试命令，更新版本号\n- Refactor Privacy, Remote, Sync, and Tailscale Settings Sections",
+  "build" : 749,
+  "notes" : "- Refactor Remote Control Components and Improve Functionality\n- feat: 更新应用版本至 1.4.651\n- Update version numbers and refactor location handling\n- feat: 优化 SwitchSource 方法中的路由转发模式设置逻辑\n- feat: 更新应用版本至 1.4.650，修改 HarmonySecretStoreDriver 的删除方法，并在 Index 页面中添加工作区快照的首选项设置\n- feat: 更新 SystemAndSyncCallbacks 中的自动重连设置，并在 InRegionWorkspaceOverlays 中添加响应审批和中断线程的回调\n- feat: 更新版本号至 1.4.649 和项目版本 747\n- feat: 移除 WindowsLocationDriver 中的伴生 iOS 设备相关功能，并更新测试用例以处理不支持的平台异常\n- feat: Enhance CoreToolBridge with Apple NE binding methods and JSON export functionality\n- feat: 重构应用锁功能，移除不再使用的 AppLock.swift 文件，优化网络策略和更新管理逻辑\n- feat: 添加应用锁功能，增强安全性和用户体验\n- feat: 添加 OneDrive OAuth 支持，增强同步功能和用户体验",
   "pkg" : {
-    "ed25519_sig" : "io6yBeVTJ8Cns\/eFwjHyp6z7sBNdoAngvXQANe0v6DbX+JY08oAY\/5b7zFpU6gyhjdujLdT\/6XvTcpmjZE3WCA==",
-    "sha256" : "5a98318a5e6fe9fbb650470df1b8e1451b4c8d8c03fb8e2646457a3974442ff6",
-    "size" : 55986833,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.649-b747\/InRegion-1.4.649-b747.pkg"
+    "ed25519_sig" : "hZUdeaTThjq7d6x5nFr4Z0v+fYxAg\/aLKUKJYGQHWKLZWj+alfYGn3JOesgpFYGS0khkPP1Wyf3sLNcM5eIPCw==",
+    "sha256" : "3a055abd6dd60a856eb82a27bc7cf2351c90d2b669145858989aeb75b54d1495",
+    "size" : 55985201,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.651-b749\/InRegion-1.4.651-b749.pkg"
   },
-  "pub_date" : "2026-12-19T08:34:44Z",
-  "version" : "1.4.649"
+  "pub_date" : "2026-12-19T09:58:02Z",
+  "version" : "1.4.651"
 }
