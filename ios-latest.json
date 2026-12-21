@@ -1,13 +1,13 @@
 {
-  "build" : 766,
+  "build" : 767,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "2d28a0c01281b9f8e366a0f5920f7f3a38364b7fc3b79ec0b4e7029049bba842",
-    "size" : 42479139,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.668-b766\/InRegion-iOS-1.4.668-b766.ipa"
+    "sha256" : "8a7ea3eb0d0b9ea72ca01616181e7dbdc3eba7af5451fb09e7e434c4514e9c7f",
+    "size" : 42484843,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.669-b767\/InRegion-iOS-1.4.669-b767.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix: 修复跨端订阅与配置保存、代理握手、远控传输及 Windows 安装包\n- fix: 修复远控配对与设备目录、代理出口检测和配置保存，整合五端组件与诊断优化\n- feat: 更新组件注册，添加 SubscriptionCard 和 PermissionGateSheet\n- Refactor: Remove deprecated functions and add new remote session methods\n- feat: 添加自动启动模式选项，更新组件注册和工作区状态，增强测试覆盖\n- Remove outdated remote control redesign specification document to streamline project documentation and focus on current implementation standards.\n- feat: 补齐同步断桥与单一契约、打通五端令牌生成与 AI 工程门禁 (v1.4.653)\n- 优化 P2P 主机邀请处理逻辑，增强错误处理和状态通知机制\n- 增强坐标解析功能，添加 Rust 解析钩子以支持更灵活的坐标输入；优化网络路由处理逻辑，确保应用服务预设规则的正确应用\n- 更新文档：添加 Apple 隔离扩展与宿主持久化边界说明，完善契约演进规则，调整 iOS PacketTunnel 扩展内存峰值校验标准\n- Refactor DiagnosticLog to remove deduplication logic and streamline logging process; add new command for configuring drive sync authentication in AppCommand; update FfiConverterTypeAppCommand to handle new command and adjust indices for existing commands; simplify AppCoreStore command handling; enhance CoreRuntime to utilize CoreToolBridge for parsing proxy summaries and connections; improve LiveConnectionsPage and ProxyTrafficMonitor to leverage new parsing methods; modify AppleLocationDriver to throw an error for unsupported features; optimize MobileUpdateFeed to reduce complexity in manifest fetching; update AppUpdateManager to handle download status more effectively and remove unnecessary signature verification logic.\n- 增强错误处理和初始化逻辑，确保网络规则钩子在多个组件中正确调用",
-  "pub_date" : "2026-12-20T21:26:19Z",
-  "version" : "1.4.668"
+  "notes" : "- fix: 同步后按本机目录恢复订阅，保留下载状态与更新入口\n- fix: 修复跨端订阅与配置保存、代理握手、远控传输及 Windows 安装包\n- fix: 修复远控配对与设备目录、代理出口检测和配置保存，整合五端组件与诊断优化\n- feat: 更新组件注册，添加 SubscriptionCard 和 PermissionGateSheet\n- Refactor: Remove deprecated functions and add new remote session methods\n- feat: 添加自动启动模式选项，更新组件注册和工作区状态，增强测试覆盖\n- Remove outdated remote control redesign specification document to streamline project documentation and focus on current implementation standards.\n- feat: 补齐同步断桥与单一契约、打通五端令牌生成与 AI 工程门禁 (v1.4.653)\n- 优化 P2P 主机邀请处理逻辑，增强错误处理和状态通知机制\n- 增强坐标解析功能，添加 Rust 解析钩子以支持更灵活的坐标输入；优化网络路由处理逻辑，确保应用服务预设规则的正确应用\n- 更新文档：添加 Apple 隔离扩展与宿主持久化边界说明，完善契约演进规则，调整 iOS PacketTunnel 扩展内存峰值校验标准\n- Refactor DiagnosticLog to remove deduplication logic and streamline logging process; add new command for configuring drive sync authentication in AppCommand; update FfiConverterTypeAppCommand to handle new command and adjust indices for existing commands; simplify AppCoreStore command handling; enhance CoreRuntime to utilize CoreToolBridge for parsing proxy summaries and connections; improve LiveConnectionsPage and ProxyTrafficMonitor to leverage new parsing methods; modify AppleLocationDriver to throw an error for unsupported features; optimize MobileUpdateFeed to reduce complexity in manifest fetching; update AppUpdateManager to handle download status more effectively and remove unnecessary signature verification logic.",
+  "pub_date" : "2026-12-21T02:10:13Z",
+  "version" : "1.4.669"
 }
