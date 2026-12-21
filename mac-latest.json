@@ -1,12 +1,12 @@
 {
-  "build" : 773,
-  "notes" : "- fix(apple): 跨网连接前引导开启组网，修正单应用画布和配对同步显示\n- chore: 同步页面契约、原生截图与五端原型交互检查\n- test(android): 隔离重装前后的截图文件，验证深浅色导出\n- chore: 同步鸿蒙版本、五端组件契约、原型与原生界面检查材料\n- fix(windows): 同步已验证的订阅规则与配置恢复内核\n- chore: 更新版本号至 1.4.672 和项目版本 770\n- feat: 更新生成和检查逻辑，添加原型构建支持\n- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理\n- feat: 将缓存规则文件的读取逻辑改为异步处理\n- feat: 更新配对活动逻辑，优化实时活动状态检查和URL处理",
+  "build" : 775,
+  "notes" : "- fix: 持久化 Apple 被控授权和启动选择，稳定 VPN 换网与远控传输，补齐五端体验工具\n- fix: 更新屏幕组件和版本信息，修正SHA256校验值\n- fix(apple): 跨网连接前引导开启组网，修正单应用画布和配对同步显示\n- chore: 同步页面契约、原生截图与五端原型交互检查\n- test(android): 隔离重装前后的截图文件，验证深浅色导出\n- chore: 同步鸿蒙版本、五端组件契约、原型与原生界面检查材料\n- fix(windows): 同步已验证的订阅规则与配置恢复内核\n- chore: 更新版本号至 1.4.672 和项目版本 770\n- feat: 更新生成和检查逻辑，添加原型构建支持\n- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理",
   "pkg" : {
-    "ed25519_sig" : "k+F9PI5R2UIOQ3KHUBjTYPNuzwGSwSBWFrKwRz4aeo7CwdEcNC86ILq44Yc036qUOmDceWm1eVQXplnAWw1qAg==",
-    "sha256" : "a60b765c0ae550e5de01adbb80263f8a6b0928d2897da5b58a2f255f577f0f82",
-    "size" : 56945580,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.675-b773\/InRegion-1.4.675-b773.pkg"
+    "ed25519_sig" : "zBsWu0kV\/6LFWfPDznaeQxkjjbFYP342YC06O7x\/7\/+ksGY1rcVQUhSpBkgxyqt8DkVJlaJ96a2W4YYD2OpaCA==",
+    "sha256" : "ef92647efa9618bebddfd93e28ef7c43aac8f0087819cc8edb3e6f3493e29603",
+    "size" : 56942791,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.677-b775\/InRegion-1.4.677-b775.pkg"
   },
-  "pub_date" : "2026-12-21T05:06:29Z",
-  "version" : "1.4.675"
+  "pub_date" : "2026-12-21T06:21:14Z",
+  "version" : "1.4.677"
 }
