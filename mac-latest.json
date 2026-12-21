@@ -1,12 +1,12 @@
 {
-  "build" : 783,
-  "notes" : "- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools\n- fix: 更新同步身份管理与远控授权逻辑，确保设备状态独立性\n- Refactor Sync and Tailscale Settings UI\n- fix: 统一远控设备身份与连接状态，修复同步备份并完善五端原生界面\n- Refactor DeviceCard and Subscription Rendering\n- fix: 持久化 Apple 被控授权和启动选择，稳定 VPN 换网与远控传输，补齐五端体验工具\n- fix: 更新屏幕组件和版本信息，修正SHA256校验值\n- fix(apple): 跨网连接前引导开启组网，修正单应用画布和配对同步显示\n- chore: 同步页面契约、原生截图与五端原型交互检查\n- test(android): 隔离重装前后的截图文件，验证深浅色导出\n- chore: 同步鸿蒙版本、五端组件契约、原型与原生界面检查材料",
+  "build" : 784,
+  "notes" : "- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools\n- fix: 更新同步身份管理与远控授权逻辑，确保设备状态独立性\n- Refactor Sync and Tailscale Settings UI\n- fix: 统一远控设备身份与连接状态，修复同步备份并完善五端原生界面\n- Refactor DeviceCard and Subscription Rendering\n- fix: 持久化 Apple 被控授权和启动选择，稳定 VPN 换网与远控传输，补齐五端体验工具\n- fix: 更新屏幕组件和版本信息，修正SHA256校验值\n- fix(apple): 跨网连接前引导开启组网，修正单应用画布和配对同步显示",
   "pkg" : {
-    "ed25519_sig" : "KTEgB8GKSG9IZO2I8Eq5siWZqcURICmkQ74kc4j9IQ4tlTXnzpYT65lsjDgWGesnKdbZYb1BLDLVYBkGGJqmDw==",
-    "sha256" : "44846ce102ed9b51c24409f848c046417e0c7262b78ab6d42967a59ee5112e84",
-    "size" : 57062689,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.685-b783\/InRegion-1.4.685-b783.pkg"
+    "ed25519_sig" : "m39RJ0N\/HTPBjxGRr0341hjPPuRoxn3t0XH3kBTcsJEckQkPY\/7iEL4jqji3IaenWzIoH6YSn83lUhMRcz4rDw==",
+    "sha256" : "edf985f4ad5731739cc2e93ffc0a6d4d0e2a4e147b9bf2bf6d1d1793d2d870cc",
+    "size" : 57077867,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.686-b784\/InRegion-1.4.686-b784.pkg"
   },
-  "pub_date" : "2026-12-21T10:44:44Z",
-  "version" : "1.4.685"
+  "pub_date" : "2026-12-21T11:33:01Z",
+  "version" : "1.4.686"
 }
