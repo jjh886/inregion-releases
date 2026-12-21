@@ -1,13 +1,13 @@
 {
-  "build" : 800,
+  "build" : 822,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "70a76336d67253c6c49bee3f55f5c1eeaa5d21421f4687327eb19321c5811c1c",
-    "size" : 42768800,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.702-b800\/InRegion-iOS-1.4.702-b800.ipa"
+    "sha256" : "f2008dff3f5cc6f31a0b5bf353128fe96bbac4b248de29951f9e7749b415a5f4",
+    "size" : 42772081,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.724-b822\/InRegion-iOS-1.4.724-b822.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools",
-  "pub_date" : "2026-12-21T16:24:27Z",
-  "version" : "1.4.702"
+  "notes" : "- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式",
+  "pub_date" : "2026-12-21T18:12:39Z",
+  "version" : "1.4.724"
 }
