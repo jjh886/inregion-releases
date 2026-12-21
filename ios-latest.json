@@ -1,13 +1,13 @@
 {
-  "build" : 788,
+  "build" : 800,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "3139879fa22dbaa1f942a274d6d393d54784aadba5439ac762f5b90e6df49be8",
-    "size" : 42758544,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.690-b788\/InRegion-iOS-1.4.690-b788.ipa"
+    "sha256" : "70a76336d67253c6c49bee3f55f5c1eeaa5d21421f4687327eb19321c5811c1c",
+    "size" : 42768800,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.702-b800\/InRegion-iOS-1.4.702-b800.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools\n- fix: 更新同步身份管理与远控授权逻辑，确保设备状态独立性\n- Refactor Sync and Tailscale Settings UI",
-  "pub_date" : "2026-12-21T16:09:48Z",
-  "version" : "1.4.690"
+  "notes" : "- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools",
+  "pub_date" : "2026-12-21T16:24:27Z",
+  "version" : "1.4.702"
 }
