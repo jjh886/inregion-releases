@@ -1,12 +1,12 @@
 {
-  "build" : 800,
-  "notes" : "- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools",
+  "build" : 822,
+  "notes" : "- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式",
   "pkg" : {
-    "ed25519_sig" : "8+LznbEh5GrEeFvTfFCHnLVXFy1mPGzXS5iLTJtOrW5AGanTJ6LVtE74Zc1\/C2JaScFtAW6wuTwP3s9aTx6lAQ==",
-    "sha256" : "39049bdd9fa201279a15350fc176b2d171f61fdbcbc0cce4042edb4e91a374de",
-    "size" : 57137271,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.702-b800\/InRegion-1.4.702-b800.pkg"
+    "ed25519_sig" : "zWHWHNTwQgerbhWAXc0ie4yN3HyblckA9gCPYFCcn6BOOfWKboDtb65MBmxQYU45lUwlcT9k8G2c57PR4atqCw==",
+    "sha256" : "4aed7bff23dd20dcccd6e0a2f64eb242b75450023f25b5a4adf223298a513ab5",
+    "size" : 57158027,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.724-b822\/InRegion-1.4.724-b822.pkg"
   },
-  "pub_date" : "2026-12-21T16:00:17Z",
-  "version" : "1.4.702"
+  "pub_date" : "2026-12-21T18:03:00Z",
+  "version" : "1.4.724"
 }
