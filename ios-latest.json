@@ -1,13 +1,13 @@
 {
-  "build" : 784,
+  "build" : 788,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "c2bbdb20464f02c8d312be24e9033f620d9d820dcc2b4330b87174bc77df7789",
-    "size" : 42723657,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.686-b784\/InRegion-iOS-1.4.686-b784.ipa"
+    "sha256" : "3139879fa22dbaa1f942a274d6d393d54784aadba5439ac762f5b90e6df49be8",
+    "size" : 42758544,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.690-b788\/InRegion-iOS-1.4.690-b788.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools\n- fix: 更新同步身份管理与远控授权逻辑，确保设备状态独立性\n- Refactor Sync and Tailscale Settings UI\n- fix: 统一远控设备身份与连接状态，修复同步备份并完善五端原生界面\n- Refactor DeviceCard and Subscription Rendering\n- fix: 持久化 Apple 被控授权和启动选择，稳定 VPN 换网与远控传输，补齐五端体验工具\n- fix: 更新屏幕组件和版本信息，修正SHA256校验值\n- fix(apple): 跨网连接前引导开启组网，修正单应用画布和配对同步显示",
-  "pub_date" : "2026-12-21T11:37:50Z",
-  "version" : "1.4.686"
+  "notes" : "- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments\n- fix: 更新设计令牌中的颜色值，调整选择控件的布局和样式\n- Refactor UI components and improve styling\n- fix: 修复远控断开后的在线状态、同步权限和 iOS 多文件粘贴，统一五端原生页面契约\n- feat: Implement native view generation for node collections and enhance existing view generation tools\n- fix: 更新同步身份管理与远控授权逻辑，确保设备状态独立性\n- Refactor Sync and Tailscale Settings UI",
+  "pub_date" : "2026-12-21T16:09:48Z",
+  "version" : "1.4.690"
 }
