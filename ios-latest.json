@@ -1,13 +1,13 @@
 {
-  "build" : 769,
+  "build" : 770,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "0f575d4f1e7624efac27c06842939f2bc9a312daf28c826a8fb914af4b0edac5",
-    "size" : 42580434,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.671-b769\/InRegion-iOS-1.4.671-b769.ipa"
+    "sha256" : "397459dde4b318ee10f6523327742bb5666588fcd129898e2026f932202cf6c0",
+    "size" : 42582897,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.672-b770\/InRegion-iOS-1.4.672-b770.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理\n- feat: 将缓存规则文件的读取逻辑改为异步处理\n- feat: 更新配对活动逻辑，优化实时活动状态检查和URL处理\n- feat: 更新配对码提交逻辑，支持传递目标设备信息并优化相关功能\n- fix: 更新 SHA256 校验和并添加 IrSettingRow 组件到节点和订阅表单\n- feat: Add generated UI components and props for adaptive navigation, modals, and forms\n- feat: Add subscription form and related components\n- feat: Add generated components and props for standard UI elements\n- fix: 同步后按本机目录恢复订阅，保留下载状态与更新入口\n- fix: 修复跨端订阅与配置保存、代理握手、远控传输及 Windows 安装包",
-  "pub_date" : "2026-12-21T03:32:56Z",
-  "version" : "1.4.671"
+  "notes" : "- chore: 更新版本号至 1.4.672 和项目版本 770\n- feat: 更新生成和检查逻辑，添加原型构建支持\n- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理\n- feat: 将缓存规则文件的读取逻辑改为异步处理\n- feat: 更新配对活动逻辑，优化实时活动状态检查和URL处理\n- feat: 更新配对码提交逻辑，支持传递目标设备信息并优化相关功能\n- fix: 更新 SHA256 校验和并添加 IrSettingRow 组件到节点和订阅表单\n- feat: Add generated UI components and props for adaptive navigation, modals, and forms\n- feat: Add subscription form and related components\n- feat: Add generated components and props for standard UI elements",
+  "pub_date" : "2026-12-21T03:38:08Z",
+  "version" : "1.4.672"
 }
