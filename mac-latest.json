@@ -1,12 +1,12 @@
 {
-  "build" : 767,
-  "notes" : "- fix: 同步后按本机目录恢复订阅，保留下载状态与更新入口\n- fix: 修复跨端订阅与配置保存、代理握手、远控传输及 Windows 安装包\n- fix: 修复远控配对与设备目录、代理出口检测和配置保存，整合五端组件与诊断优化\n- feat: 更新组件注册，添加 SubscriptionCard 和 PermissionGateSheet\n- Refactor: Remove deprecated functions and add new remote session methods\n- feat: 添加自动启动模式选项，更新组件注册和工作区状态，增强测试覆盖\n- Remove outdated remote control redesign specification document to streamline project documentation and focus on current implementation standards.\n- feat: 补齐同步断桥与单一契约、打通五端令牌生成与 AI 工程门禁 (v1.4.653)\n- 优化 P2P 主机邀请处理逻辑，增强错误处理和状态通知机制\n- 增强坐标解析功能，添加 Rust 解析钩子以支持更灵活的坐标输入；优化网络路由处理逻辑，确保应用服务预设规则的正确应用\n- 更新文档：添加 Apple 隔离扩展与宿主持久化边界说明，完善契约演进规则，调整 iOS PacketTunnel 扩展内存峰值校验标准\n- Refactor DiagnosticLog to remove deduplication logic and streamline logging process; add new command for configuring drive sync authentication in AppCommand; update FfiConverterTypeAppCommand to handle new command and adjust indices for existing commands; simplify AppCoreStore command handling; enhance CoreRuntime to utilize CoreToolBridge for parsing proxy summaries and connections; improve LiveConnectionsPage and ProxyTrafficMonitor to leverage new parsing methods; modify AppleLocationDriver to throw an error for unsupported features; optimize MobileUpdateFeed to reduce complexity in manifest fetching; update AppUpdateManager to handle download status more effectively and remove unnecessary signature verification logic.",
+  "build" : 769,
+  "notes" : "- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理\n- feat: 将缓存规则文件的读取逻辑改为异步处理\n- feat: 更新配对活动逻辑，优化实时活动状态检查和URL处理\n- feat: 更新配对码提交逻辑，支持传递目标设备信息并优化相关功能\n- fix: 更新 SHA256 校验和并添加 IrSettingRow 组件到节点和订阅表单\n- feat: Add generated UI components and props for adaptive navigation, modals, and forms\n- feat: Add subscription form and related components\n- feat: Add generated components and props for standard UI elements\n- fix: 同步后按本机目录恢复订阅，保留下载状态与更新入口\n- fix: 修复跨端订阅与配置保存、代理握手、远控传输及 Windows 安装包",
   "pkg" : {
-    "ed25519_sig" : "Qkf8C\/P4wTv4acM91uR\/nLArgs+VcdNyQJ\/D7+0x6A6KkU529O3RaysXzsmTfX346+j9P+TwGaaWv8pEl0zhCw==",
-    "sha256" : "bd2613077f7107572f9497d72529b39a4346448aca22775407be566147b855fd",
-    "size" : 56710029,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.669-b767\/InRegion-1.4.669-b767.pkg"
+    "ed25519_sig" : "+WFyyEeLHVQf6dPjWGfGwbcPwM5UVbiCQW0kZoJ0RXMkkqPG7EDrMKdjf16MUmXFk95lVXn0KhRO09zmYge4DQ==",
+    "sha256" : "ac0c6ba4bd3edf651861dd76762b688ccb409d55d3b3f4e2c770e1e6a050d816",
+    "size" : 56885257,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.671-b769\/InRegion-1.4.671-b769.pkg"
   },
-  "pub_date" : "2026-12-21T02:04:12Z",
-  "version" : "1.4.669"
+  "pub_date" : "2026-12-21T03:17:17Z",
+  "version" : "1.4.671"
 }
