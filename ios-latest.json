@@ -1,13 +1,13 @@
 {
-  "build" : 828,
+  "build" : 830,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "08728333000ba9403802c4154a5c7bf385a89ddfc02550d157203aad52e862a8",
-    "size" : 42771830,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.730-b828\/InRegion-iOS-1.4.730-b828.ipa"
+    "sha256" : "70e253e657ad402026d1231c89766ec37e57e43e6177167362d4b88734f848ed",
+    "size" : 42771829,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.732-b830\/InRegion-iOS-1.4.732-b830.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix: 让 iOS 更新请求按分流规则选择出口\n- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability\n- feat: Enhance modal bottom sheets with drag handles and layout adjustments",
-  "pub_date" : "2026-12-21T18:47:32Z",
-  "version" : "1.4.730"
+  "notes" : "- fix(mac): 重启定位服务前同步并核对模拟位置，修复重复选点不生效\n- fix: 让 iOS 更新请求按分流规则选择出口\n- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability",
+  "pub_date" : "2026-12-21T19:14:02Z",
+  "version" : "1.4.732"
 }
