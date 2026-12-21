@@ -1,12 +1,12 @@
 {
-  "build" : 769,
-  "notes" : "- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理\n- feat: 将缓存规则文件的读取逻辑改为异步处理\n- feat: 更新配对活动逻辑，优化实时活动状态检查和URL处理\n- feat: 更新配对码提交逻辑，支持传递目标设备信息并优化相关功能\n- fix: 更新 SHA256 校验和并添加 IrSettingRow 组件到节点和订阅表单\n- feat: Add generated UI components and props for adaptive navigation, modals, and forms\n- feat: Add subscription form and related components\n- feat: Add generated components and props for standard UI elements\n- fix: 同步后按本机目录恢复订阅，保留下载状态与更新入口\n- fix: 修复跨端订阅与配置保存、代理握手、远控传输及 Windows 安装包",
+  "build" : 770,
+  "notes" : "- chore: 更新版本号至 1.4.672 和项目版本 770\n- feat: 更新生成和检查逻辑，添加原型构建支持\n- feat: Add generated SwiftUI components and screens for ProxyViews\n- fix: 对齐规则缓存与启动读取，修正鸿蒙回调和 iOS 剪贴板文件传输\n- feat: 添加订阅规则处理逻辑，优化订阅管理和错误处理\n- feat: 将缓存规则文件的读取逻辑改为异步处理\n- feat: 更新配对活动逻辑，优化实时活动状态检查和URL处理\n- feat: 更新配对码提交逻辑，支持传递目标设备信息并优化相关功能\n- fix: 更新 SHA256 校验和并添加 IrSettingRow 组件到节点和订阅表单\n- feat: Add generated UI components and props for adaptive navigation, modals, and forms\n- feat: Add subscription form and related components\n- feat: Add generated components and props for standard UI elements",
   "pkg" : {
-    "ed25519_sig" : "+WFyyEeLHVQf6dPjWGfGwbcPwM5UVbiCQW0kZoJ0RXMkkqPG7EDrMKdjf16MUmXFk95lVXn0KhRO09zmYge4DQ==",
-    "sha256" : "ac0c6ba4bd3edf651861dd76762b688ccb409d55d3b3f4e2c770e1e6a050d816",
-    "size" : 56885257,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.671-b769\/InRegion-1.4.671-b769.pkg"
+    "ed25519_sig" : "+YZ2MkTQ0y2OGYQrg7bAni096aHKDJW97OmU51tONRaset60ENBIev1ZGlRmzgVEp5Z9oUS1G09snS\/6Lq0ODQ==",
+    "sha256" : "c754550311cb915c0a0deb1db931ffa52773a9d346a77a92a746926d868d74d0",
+    "size" : 56901263,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.672-b770\/InRegion-1.4.672-b770.pkg"
   },
-  "pub_date" : "2026-12-21T03:17:17Z",
-  "version" : "1.4.671"
+  "pub_date" : "2026-12-21T03:22:20Z",
+  "version" : "1.4.672"
 }
