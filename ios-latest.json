@@ -1,13 +1,13 @@
 {
-  "build" : 985,
+  "build" : 995,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "bea9a15a5e4d6129d45663eabfdb74ec55ba9852caa8e0e915153fddcff0d2a1",
-    "size" : 43485104,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.887-b985\/InRegion-iOS-1.4.887-b985.ipa"
+    "sha256" : "21e5750bb2e2cb8c1a57a8a5ce4172a4111c2d8b70dd013e529d71444e2869a6",
+    "size" : 43497694,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.897-b995\/InRegion-iOS-1.4.897-b995.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability\n- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入\n- docs: Update remote control and Windows development plan documentation\n- fix(mac): 重启定位服务前同步并核对模拟位置，修复重复选点不生效\n- fix: 让 iOS 更新请求按分流规则选择出口",
-  "pub_date" : "2026-12-22T18:13:23Z",
-  "version" : "1.4.887"
+  "notes" : "- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability\n- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入\n- docs: Update remote control and Windows development plan documentation",
+  "pub_date" : "2026-12-22T19:42:52Z",
+  "version" : "1.4.897"
 }
