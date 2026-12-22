@@ -1,0 +1,390 @@
+# InRegion
+
+> 覆盖 macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT 的五端全原生一体化客户端。共用同一套 Rust 核心引擎，集成全端远程控制、AI 会话控制台（Codex / Claude Code / Antigravity / ACP）、智能网络代理与分流、系统级定位模拟、Claude 防风控体检与清理，以及零后端端到端加密同步。
+
+- [官网主页](https://inregion.workova.top/)
+- [总览与常见问题（Markdown）](https://inregion.workova.top/index.md)
+- [客户端下载](https://inregion.workova.top/#download)
+- 系统要求：macOS 26+（Apple Silicon）、iOS / iPadOS 26+、Windows 10 2004 / 11（x64）、Android 8.0+（ARM64）、HarmonyOS NEXT 5.0+（ARM64）。
+- 隐私与账号：无需注册账号，无开发者后端服务器，无分析或广告 SDK。高敏凭据严格留在本机，跨端同步离机前统一经 `zstd + AES-256-GCM` 加密。
+
+## Skills（面向 AI 助手的分步排障指令）
+
+- [全端远控配对与权限排查](https://inregion.workova.top/skills/inregion-remote-setup/SKILL.md)
+- [内置 Tailscale 跨网直连实测](https://inregion.workova.top/skills/inregion-tailscale-vpn/SKILL.md)
+- [Claude 防风控体检与定位对齐](https://inregion.workova.top/skills/inregion-claude-check/SKILL.md)
+
+## 使用指南
+
+- [五端安装与 5 分钟快速上手](https://inregion.workova.top/guides/getting-started/) · [Markdown](https://inregion.workova.top/guides/getting-started/index.md)：涵盖 macOS、iOS Safari 无线安装、Windows、Android 与 HarmonyOS NEXT 的权限放行与首连验收。
+- [局域网与外网（内置 Tailscale）跨端远控](https://inregion.workova.top/guides/remote-control-tailscale/) · [Markdown](https://inregion.workova.top/guides/remote-control-tailscale/index.md)：6 位动态码 mTLS 配对、无需外部 Tailscale App 实现跨网直连，以及出门前的关 Wi-Fi 蜂窝实测。
+- [Claude 防风控实操：固定出口、定位对齐与清理](https://inregion.workova.top/guides/claude-region-protection/) · [Markdown](https://inregion.workova.top/guides/claude-region-protection/index.md)：配置防泄漏固定出口、对齐系统定位与时区、运行环境体检并在 Mac 端安全清理历史痕迹。
+- [零后端跨端加密同步指南](https://inregion.workova.top/guides/cross-platform-sync/) · [Markdown](https://inregion.workova.top/guides/cross-platform-sync/index.md)：Apple iCloud 与五端 OneDrive / Google Drive / 局域网 P2P 直传说明。
+
+## 完整文档汇总
+
+- [全部指南全文合并（llms-full.txt）](https://inregion.workova.top/llms-full.txt)
+
+---
+
+# InRegion — 五端全原生远控、AI 会话控制台与防风控网络工具箱
+
+*Always where the policy says you should be.* · 永远身处政策允许之地。
+
+[官网主页](https://inregion.workova.top/) · [下载中心](https://inregion.workova.top/#download) · [上手指南](https://inregion.workova.top/guides/getting-started/) · [AI Skills](https://inregion.workova.top/#skills)
+
+## 一句话概述
+
+InRegion 是一款覆盖 **macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT** 的五端全原生一体化客户端，底层共用同一套 **Rust 核心引擎与统一控制面**，把日常使用 AI 与跨设备协作绕不开的能力收进同一个应用：
+
+- **全端远程控制**：QUIC BBR + TLS 1.3 mTLS + TCP 回退 + NAT 打洞 + WOL；20 轮位承诺 6 位动态配对码与精准防反控；桌面 HiDPI 虚拟屏、隐私黑屏自动回锁、断点续传文件管理、PTY/ConPTY 远程终端、防回环剪贴板、虚拟摄像头与虚拟麦克风。
+- **AI 会话控制台（Surfaces）**：跨五端实时操控本机与 Windows WSL 中的 **Codex**、**Claude Code**、**Antigravity** 及标准 **ACP** 编程会话，同步推理过程、代码补丁、终端输出与额度，支持追问、模型/强度切换、会话交接（Handoff）、端侧语音输入与审批。
+- **智能网络代理与分流**：自研 Rust 代理内核 `InRegionProxyEngine`，支持 SS2022、VMess、VLESS（Reality / Vision）、Trojan、Hysteria2、TUIC、SOCKS5 / HTTP 与内置 Tailscale / Headscale；受保护 AI 规则支持防泄漏固定出口（节点缺失时阻断绝不降级直连）；iOS 扩展走独立 `TunnelFFI` 严守 `< 35 MiB` 内存红线。
+- **系统级定位模拟**：地图中央固定大头针、十进制经纬度双向同步、中心点缩放、收藏与历史、离线城市检索；五端原生定位保持。
+- **Claude 防风控体检与清理**：一键体检出口地区稳定性、定位与时区一致性及 CLI 环境；Mac 端分类扫描并安全移至废纸篓清理缓存、日志、Cookie 与设备标识，不碰项目文件与 MCP 配置。
+- **零后端端到端加密同步**：无账号、无开发者后端；纯 Apple 走你自己的 iCloud，跨五端走你自己的 OneDrive / Google Drive（鸿蒙隐藏 Google Drive）或 P2P 直传，离机前统一经 `zstd + AES-256-GCM` 加密。
+
+## 技术规格
+
+- **支持系统**：macOS 26+（Apple Silicon）、iOS / iPadOS 26+、Windows 10 2004 / 11（x64）、Android 8.0+（ARM64）、HarmonyOS NEXT 5.0+（ARM64）。
+- **三层单源架构**：L1 唯一 Rust 工作区（`AppCore` / `ProxyEngine` / `RemoteEngine` / `FilterCore` / `SyncCore` / `Surfaces` / `Catalog` / `NetCommon`）· L2 UniFFI 0.29 + 零拷贝 C ABI + 无状态系统驱动 · L3 五端纯原生界面（SwiftUI / WinUI 3 / Jetpack Compose / ArkUI）。
+- **默认远控端口**：TCP & UDP `59420`，局域网 Bonjour 服务类型 `_inregion-remote._tcp`，ALPN `inregion-remote/1`。
+- **高敏数据边界**：私钥、登录密码、远控信任名单、Tailscale AuthKey、AppLock、生物识别、当前 GPS、AI 会话记录与本机清理记录严格留在本地，永不参与同步。
+
+## 常见问题
+
+### 出门在外远程控制电脑，还需要另外安装 Tailscale App 吗？
+不需要。InRegion 五端已内置唯一一套 Tailscale / Headscale 互联引擎（`tsnet`），远程控制、跨端同步与代理分流共用同一组网状态，无需额外安装独立客户端。
+
+### Windows、Android 和 HarmonyOS 与 Apple 端的功能有区别吗？
+核心业务全部由同一套 Rust 核心引擎驱动，桌面端（Windows 对齐 macOS）与移动端（Android / HarmonyOS 对齐 iOS）保持交互一致。仅平台专属生态按系统适配（例如非 Apple 端不展示 iCloud，鸿蒙隐藏 Google Drive）。
+
+### 开启「系统级定位模拟」后，出口 IP 也会改变吗？
+不会。定位模拟改变系统 GPS 信号，出口 IP 由网络代理决定。防风控应先在「网络 → 分流」绑定稳定固定节点，再在「定位」页将坐标对齐到相同城市，最后跑一次「Claude 环境体检」核对。
+
+### 远程桌面画面、密码或订阅配置会经过开发者服务器吗？
+不会。InRegion 没有账号系统也没有开发者后端。远控流量经 TLS 1.3 mTLS 在设备间直连（或经你自己的 Tailscale）；跨端同步在离机前统一用 `zstd + AES-256-GCM` 加密，存放在你自己名下的云盘或走局域网 P2P 直传。
+
+### 为什么 iPhone / iPad 无线安装后打不开或提示受限？
+请使用 Safari 打开下载页点击「一键无线安装 / 更新」；安装前开启「设置 → 隐私与安全性 → 开发者模式」，首次打开若提示受限，前往「设置 → 通用 → VPN 与设备管理」信任证书。
+
+---
+
+Source: https://inregion.workova.top/guides/getting-started/
+
+# 五端安装与 5 分钟快速上手
+
+本指南带你完成 macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT 客户端的安装、必要系统权限放行与首次运行验收。
+
+## 1. 按平台安装与放行权限
+
+### macOS（Apple Silicon · macOS 26+）
+1. 在[下载中心](https://inregion.workova.top/#download)下载经公证的 `InRegion-macOS.pkg`，双击完成安装或覆盖升级。
+2. 首次启动代理时按系统弹窗允许网络扩展；若需远程被控，在「系统设置 → 隐私与安全性」中授予**屏幕录制**与**辅助功能**权限。
+3. 如使用**虚拟摄像头**或**虚拟麦克风**，在「系统设置 → 通用 → 登录项与扩展」放行 InRegion 组件。
+
+### iPhone / iPad（iOS / iPadOS 26+）
+1. 前往「设置 → 隐私与安全性 → 开发者模式」开启开发者模式。
+2. 用系统自带的 **Safari** 打开 `https://inregion.workova.top/#download`，点击「一键无线安装 / 更新」（请勿在微信/QQ 等内置浏览器中直接点击）。
+3. 返回主屏幕等待安装完成；首次打开若提示受限，前往「设置 → 通用 → VPN 与设备管理」信任证书。
+4. 按引导允许 VPN 配置与定位权限；后续更新可直接原位覆盖，不会丢失本地配置。
+
+### Windows（Windows 10 2004 / 11 · x64）
+1. 下载经 Ed25519 签名校验的 `InRegion-Windows-x64.exe` 安装包并运行。
+2. 按提示安装系统服务（Session 0 服务用于代理隧道、远控与定位驱动），并在 Windows 防火墙中允许局域网通信。
+
+### Android（Android 8.0+ · ARM64）
+1. 下载 `InRegion-Android-arm64.apk`，按系统提示允许本来源安装。
+2. 首次开启代理时确认系统 VPN 授权；若需要本机模拟定位或无线控屏，开启开发者选项中的**无线调试**并按应用内引导完成配对。
+
+### HarmonyOS NEXT（HarmonyOS 5.0+ · ARM64）
+1. 下载对应签名通道的 `InRegion-HarmonyOS-arm64.hap` 安装包并安装。
+2. 首次开启代理时授予 `VpnExtensionAbility` 权限；如需本机定位模拟或远控被控，按界面引导完成 `hdc` 调试授权。
+
+## 2. 首次运行验收清单
+
+1. **代理可用**：前往「网络 → 订阅」导入配置，切到「网络 → 连接」开启代理并点击**检测出口 IP**，确认出现目标国家/地区与延迟。
+2. **定位就绪**：前往「定位」页拖动地图选点并点击**模拟此位置**，确认底部状态切换为保持中。
+3. **首页聚合**：回到「首页」，确认代理、分流、定位与远程控制状态卡片均实时显示。
+
+## 常见问题排查
+
+- **iOS 点击无线安装没反应**：确认使用的是系统 Safari 而非第三方浏览器或 App 内置网页，并检查设备已登记开发签名。
+- **macOS 升级后网络扩展未生效**：系统依赖构建号替换系统扩展，建议直接安装官网最新版本并在「登录项与扩展」确认已启用。
+- **Android / 鸿蒙升级提示签名不一致**：升级时需保持与原版本相同的安装来源。
+
+---
+
+Source: https://inregion.workova.top/guides/remote-control-tailscale/
+
+# 局域网与外网（内置 Tailscale）跨端远控指南
+
+本指南带你使用 InRegion 的 Rust 传输内核（QUIC BBR + TLS 1.3 mTLS）在五端之间建立低延迟远程控制，并通过内置 Tailscale 完成出门前的真实蜂窝跨网验收。
+
+## 为什么不需要额外安装 Tailscale App？
+
+InRegion 五端内置唯一一套 Tailscale / Headscale 互联引擎（`tsnet`），远程控制、跨端加密同步与网络代理共用同一组网状态。你无需在手机上再装独立 Tailscale 客户端，也避免与系统唯一 VPN 槽位冲突。
+
+## 第一步：局域网 6 位动态码显式配对
+
+1. **准备被控端**：打开被控电脑或手机的 InRegion → **远程控制**，开启**允许其他设备控制本机**。
+2. **开启配对窗口**：点击**配对新设备**，被控端会生成一次性 6 位动态配对码（采用 20 轮位承诺协议，防止中间人重放与离线暴力破解）。
+3. **主控端配对**：在同一局域网的主控端打开**远程控制 → 添加设备**，选择 Bonjour 自动发现的设备，输入 6 位配对码完成 mTLS 双向证书授权。
+4. **首连测试**：点击设备卡片，选择**原始桌面**、**单应用**或**AI 模式（Surfaces）**，在远端点击任意菜单或查看当前编程会话，确认画面与输入正常。
+
+## 第二步：启用内置 Tailscale 互联
+
+1. 在**被控端**打开「设置 → Tailscale」，启用内置组网并登录你的 Tailscale 账号（或填入自建 Headscale 控制面地址），等待显示 `100.x` 内网地址与在线状态。
+2. 在**控制端**重复相同步骤，登录同一组网账号。
+3. 回到控制端**远程控制**页刷新，确认目标设备卡片已出现 **Tailscale** 标签。
+
+## 第三步：出门前务必做一次「关 Wi-Fi 蜂窝实测」
+
+> **关键提醒**：设备列表里保存了 Tailscale 标签，**不等于**刚才的连接真的走了外网（在家里时客户端会自动优先走局域网）。
+
+1. 保持被控电脑在线、未休眠、已登录桌面且开启**允许被控**。
+2. 在手机控制端**关闭 Wi-Fi**，仅保留蜂窝移动网络。
+3. 回到 InRegion → **远程控制**，重新点击该电脑建立会话。
+4. 在远端执行一次无害点击（如打开文件管理器或切换窗口）验证响应正常。
+5. **测试结束后记得重新打开手机 Wi-Fi**。
+
+## 按症状排查
+
+- **能看到画面，但鼠标点不动或键盘无反应**：检查 macOS「辅助功能」权限或 Android 无线 ADB 授权状态。
+- **提示防反控拦截**：当 A 正在控制 B 时，B 无法反向控制 A（可继续控制其他已授权设备 C/D）。断开当前会话即可解除。
+- **在咖啡馆 / 酒店 Wi-Fi 连不上家里电脑**：公共 Wi-Fi 网段常与家庭内网冲突（如 `192.168.1.x`），关闭 Wi-Fi 改走蜂窝测试内置 Tailscale。
+- **电脑重启后连不上**：重启后系统尚未进入用户图形会话，需在电脑本机登录一次桌面。
+
+---
+
+Source: https://inregion.workova.top/guides/claude-region-protection/
+
+# Claude 防风控实操：固定出口、定位对齐与清理
+
+面对严格的地区限制，仅仅挂上代理往往仍然会触发 `not supported in your region` 或账号风控。本指南教你用 InRegion 完成「固定出口 → 定位与时区对齐 → 环境体检 → 按需安全清理」四步闭环。
+
+## 第一步：绑定防泄漏固定出口
+
+1. 在「网络 → 订阅」导入节点，避免直接把 Claude 绑定到高频自动切换地区的测速分组。
+2. 打开「网络 → 分流」，开启**自定义分流**：
+   - 将 `Claude` 应用及 `claude.ai` / `anthropic` 域名规则绑定到单个稳定的支持地区节点，或绑定到已测通的**代理链**（例如前置中转 → 固定落地出口）。
+3. **防泄漏机制说明**：InRegion 对受保护的 AI 规则实施严格阻断——一旦绑定的出口节点暂时失效或缺失，连接会保持阻断并提示等待依赖，**绝不静默降级为直连**。
+
+## 第二步：对齐系统级定位与时区
+
+> **提醒**：修改系统定位不会改变你的公网出口 IP，必须与第一步的固定出口配合使用。
+
+1. 前往「网络 → 连接」，点击**检测出口 IP**，记录当前出口显示的国家、城市与时区（例如 `United States · America/Los_Angeles` 或 `Japan · Asia/Tokyo`）。
+2. 前往「定位」页，搜索相同城市（或输入精确十进制经纬度），确认地图中央固定大头针停留在目标位置后点击**模拟此位置**。
+3. 按平台确认定位保持：
+   - **macOS**：关闭窗口后自动留在菜单栏后台保持，可在设置开启登录自启与恢复上次模拟；并支持通过 USB 协助 iPhone 授权。
+   - **iOS / iPadOS**：保持定位会话，灵动岛与实时活动会持续展示运行状态。
+   - **Windows / Android / HarmonyOS**：按界面引导启用原生定位适配。
+
+## 第三步：运行 Claude 环境体检与安全清理（Mac）
+
+1. 打开「过滤与隐私」（或 Mac 侧边栏「Claude 清理」），点击运行**Claude 环境体检**，核对出口稳定性、定位对齐、时区一致性与 CLI 环境评分。
+2. 如设备此前在非允许地区登录过或缓存残留较多（仅 Mac 端）：
+   - **日常清缓存（推荐）**：清理 Claude Desktop 与 Claude Code 缓存与日志，**保留登录态、钥匙串、项目文件与 MCP 配置**。
+   - **换号或彻底重置**：先完全退出 Claude 相关应用，按需勾选设备标识与站点数据；所有本地文件仅移至废纸篓，浏览器 Cookie 按精确域名清理，不波及 Google / GitHub 等其他网站。
+
+## 第四步：闭环验证
+
+1. 再次点击**重新体检**，确认核心环境项全部显示正常。
+2. 打开 Claude 客户端或网页版，确认可稳定进入会话且未发生出口节点漂移。
+
+---
+
+Source: https://inregion.workova.top/guides/cross-platform-sync/
+
+# 零后端跨端加密同步指南
+
+InRegion 不设用户账号，也没有开发者后端服务器。你在五端之间的订阅、规则、收藏地点与偏好配置，全部通过你自己的云盘目录或设备间 P2P 直传完成同步，离机前统一经 Rust `SyncCore` 完成 `zstd + AES-256-GCM` 端到端加密。
+
+## 同步方式对比
+
+| 方式 | 适用平台 | 特点 |
+| :--- | :--- | :--- |
+| **iCloud** | macOS、iOS / iPadOS | 仅在 Apple 端展示，依托你名下的 iCloud 静默同步 |
+| **OneDrive 应用目录** | 全五端（macOS / iOS / Windows / Android / HarmonyOS） | 只读写应用专属目录，不访问你网盘里的其他文件 |
+| **Google Drive 应用数据目录** | macOS / iOS / Windows / Android（鸿蒙端自动隐藏） | 写入隔离应用数据区，离机前已完成 AES-256-GCM 加密 |
+| **局域网 / Tailscale P2P 直传** | 全五端 | 不经任何云盘，设备间直接加密交接与增量同步 |
+
+## 哪些数据会同步，哪些永不出本机？
+
+### 参与端到端加密同步
+- 订阅源与自定义分流规则、代理链配置
+- 收藏地点与定位预设
+- 过滤与通用偏好设置（按 CRDT 策略无冲突合并）
+
+### 严格留在本地，绝不离开设备
+- 设备私钥与自签名身份证书
+- 系统登录密码与已批准的远控信任名单（「发现 ≠ 授权」）
+- Tailscale AuthKey
+- 应用锁（AppLock）密码与生物识别配置
+- 当前实时 GPS、VPN 开关状态、AI 会话记录与本机清理记录
+
+## 首次配置与验证步骤
+
+1. 在主力设备打开「设置 → 同步」，选择你的同步渠道（例如 Apple 端选 iCloud，跨五端选 OneDrive 或 P2P），设定你的端到端加密口令或配对交接密钥。
+2. 点击**立即同步**，确认状态显示上次同步时间与加密校验通过。
+3. 在第二台设备上选择同一渠道并输入相同口令（或扫码 P2P 交接密钥）。
+4. 在主力设备收藏一个测试地点，数秒后在第二台设备「定位 → 收藏与最近」中确认出现该地点，即完成跨端加密同步闭环验证。
+
+---
+
+Source: https://inregion.workova.top/skills/inregion-remote-setup/SKILL.md
+
+---
+name: inregion-remote-setup
+description: 协助用户在 macOS、iOS/iPadOS、Windows、Android 与 HarmonyOS NEXT 之间完成 InRegion 远程控制配对、系统权限放行、防反控排查与跨设备连接验证。
+---
+
+# 配对并验证 InRegion 全端远程控制
+
+始终使用用户的语言回复。每次只给出一个明确步骤，说明屏幕上应当出现的可见结果并等待确认。若用户已描述具体故障现象，直接从「按症状排查」开始。
+
+## 隐私与安全约束
+
+- 绝不向用户索要 6 位配对码、登录密码、设备私钥、局域网/公网敏感地址或含私密内容的屏幕截图。
+- 只询问可见状态标签（例如「已开启 · 等待连接」「局域网」「Tailscale」）或脱敏后的错误提示。
+- 「账号目录发现」不等于「授权」。所有新控制端都必须在被控端开启配对窗口并完成显式配对后才能连接。
+
+## 第一步：确认被控端权限与被控开关
+
+询问用户哪台设备作为**被控端**、哪台作为**控制端**，以及各自的操作系统。
+
+1. **macOS 被控端**：打开 InRegion → **远程控制** → 打开**允许其他设备控制本机**。确认系统设置中的**屏幕录制**与**辅助功能**均已授权；若需使用虚拟摄像头或虚拟麦克风，前往「系统设置 → 通用 → 登录项与扩展」放行 InRegion 组件。
+2. **Windows 被控端**：确认已安装运行 InRegion（含 Windows 系统服务），在**远程控制**页开启**允许其他设备控制本机**，并在系统防火墙放行 InRegion 本地端口（默认 TCP/UDP `59420`）。
+3. **iOS / iPadOS 被控端**：按应用内引导完成本机回环隧道与定位/配对准备后再开启被控。
+4. **Android 被控端**：开启**无线调试**并按引导完成本机无线 ADB 授权与录屏权限授予。
+5. **HarmonyOS NEXT 被控端**：按应用内引导完成 `hdc` 调试授权并授予屏幕采集权限。
+
+## 第二步：6 位动态配对码显式授权
+
+1. 确认两台设备先位于同一局域网（或已接入同一内置 Tailscale 组网）。
+2. 在被控端**远程控制**页点击**配对新设备**，让用户自己查看 6 位动态配对码（不要发到聊天里）。
+3. 在控制端**远程控制**页点击**添加设备**，选择已发现的设备并私下输入 6 位配对码完成双向证书（mTLS）与 20 轮位承诺验证。
+4. 确认控制端设备列表中出现该设备且状态变为**可连接**或**在线**。
+
+## 第三步：实测控制与模式切换
+
+1. 在控制端点击已授权设备，按需选择**原始桌面**、**单应用**或**AI 模式（Surfaces）**。
+2. 邀请用户在远端做一个无害操作（例如打开一个空白窗口、点击顶部菜单或查看当前 AI 会话列表），确认画面清晰且输入响应正常。
+3. 若需测试外出可用性，参见 `inregion-tailscale-vpn` 技能进行蜂窝网络实测。
+
+## 按症状排查
+
+- **能看到桌面但无法点击或输入** — 检查被控端辅助功能权限（macOS：系统设置 → 隐私与安全性 → 辅助功能；Android：无线 ADB 授权状态）。
+- **提示「防环路拦截 / 禁止反向控制」** — 设备 A 正在控制设备 B 时，B 无法反向控制 A，且任何设备不能自连。先断开 A → B 的会话，或改连其他已授权设备。
+- **同局域网搜不到设备** — 确认未开启隔离的访客 Wi‑Fi，检查 macOS「本地网络」权限或 Windows 专用网络防火墙设置，也可改用内置 Tailscale 组网。
+- **黑屏或断开后电脑自动锁屏** — 这是「隐私屏」的预期行为：连接期间遮黑物理显示器，全部客户端断开后自动恢复桌面并在原本锁屏时重新回锁。
+- **AI 模式看不到 Codex / Claude Code / Antigravity 会话** — 确认被控端已运行对应工具，并在「设置 → 远程控制 → AI 模式工具管理」中刷新检查状态（Windows 下支持读取 WSL 会话）。
+
+最后明确告知用户：哪些检查已验证通过，哪些项目（例如蜂窝跨网连接）尚未验证。
+
+---
+
+Source: https://inregion.workova.top/skills/inregion-tailscale-vpn/SKILL.md
+
+---
+name: inregion-tailscale-vpn
+description: 协助用户配置 InRegion 内置的 Tailscale / Headscale 互联引擎，排查「家里 Wi-Fi 可连但外出蜂窝连不上」的问题，并完成真实的跨网连接验证。
+---
+
+# 通过内置 Tailscale 实现跨网直连与验证
+
+始终使用用户的语言回复。每次只给出一个步骤，说明应当看到的状态并等待确认。
+
+## 隐私与安全约束
+
+- 绝不向用户索要 Tailscale AuthKey、Headscale 私有控制面令牌、登录密码、设备完整公网 IP 或个人节点配置文件。
+- 仅询问应用内显示的状态标签（例如「已连接 · Tailscale」「局域网」「未加入组网」）与脱敏错误说明。
+
+## 核心说明：无需额外安装独立 Tailscale App
+
+InRegion 五端已内置唯一一套 Tailscale / Headscale 互联引擎（`tsnet`），代理、远程控制与跨端同步共用同一套组网状态，不需要在手机或电脑上再装外部 Tailscale 客户端（同时避免与其他系统 VPN 抢占移动端唯一的 VPN 槽位）。
+
+## 第一步：在双端启用内置 Tailscale
+
+1. 在**被控端**打开 InRegion → **设置 → Tailscale**（或配置向导中的跨网互联入口），启用内置 Tailscale 并登录你的 Tailscale 账号（或填入你的自建 Headscale 服务器地址）。
+2. 等待状态显示**已在线**且分配到 `100.x.x.x` 内网地址。
+3. 在**控制端**重复同样操作，使用**同一个 Tailscale / Headscale 账号与组网**登录。
+4. 确认控制端「远程控制」列表中，目标设备标签已出现 **Tailscale** 标识。
+
+## 第二步：在出门前完成「关 Wi-Fi 蜂窝实测」
+
+注意：**列表中显示过 Tailscale 路由，并不代表当前会话已经走通外网直连**（在家时控制端可能优先走了局域网）。务必按以下步骤做一次真实跨网测试：
+
+1. 保持被控电脑在线、未休眠，且 InRegion 在后台运行并开启**允许被控**。
+2. 在手机控制端**关闭 Wi‑Fi**，切到蜂窝移动网络（或连接到另一台热点）。
+3. 回到 InRegion → **远程控制**，点击目标设备发起连接。
+4. 在远端执行一次无害点击（如打开文件管理器或切换标签页），确认画面与操作均正常。
+5. 测试完成后**提醒用户重新打开手机 Wi‑Fi**（无论测试成功或失败）。
+
+## 按症状排查
+
+- **家里能连，切蜂窝后一直连接中或超时** — 检查双端是否登录在同一 Tailscale / Headscale 账号；检查被控电脑是否已自动休眠（macOS / Windows 需关闭合盖休眠或在电源设置中保持唤醒）。
+- **连接缓慢或画面卡顿** — 运营商严苛 NAT 下可能暂时无法 UDP 打洞直连，导致传输回退 TCP 或经由 DERP 中继；可尝试切换网络环境或检查路由器是否屏蔽 UDP。
+- **电脑重启后连不上** — 系统重启后尚未进入桌面用户会话前，系统级图形界面与应用可能未启动；需在电脑本机完成一次登录后再远程连接。
+- **咖啡馆 / 酒店 Wi-Fi 连不上家里设备** — 公共 Wi-Fi 网段常与家庭路由器网段冲突（如均为 `192.168.1.x`），或禁止设备间通讯。暂时关闭 Wi‑Fi 改用蜂窝通过内置 Tailscale 连接即可验证。
+
+总结本次已验证的网络链路（局域网 / 蜂窝 Tailscale），并注明未测试的环境。
+
+---
+
+Source: https://inregion.workova.top/skills/inregion-claude-check/SKILL.md
+
+---
+name: inregion-claude-check
+description: 协助用户排查 Claude 地区限制与风控风险：配置防泄漏固定出口、对齐系统级定位与时区、运行 Claude 环境体检并在必要时安全清理 Mac 本机缓存与设备标识。
+---
+
+# 配置 Claude 防风控环境与体检对齐
+
+始终使用用户的语言回复。每次只给出一个步骤，说明应当看到的体检结果并等待确认。
+
+## 隐私与安全约束
+
+- 绝不向用户索要订阅链接、机场账号、节点密码、Cookie、Session Token、真实家庭地址或完整公网 IP。
+- 仅询问地区归属（例如「日本 东京」「美国 洛杉矶」）、体检评分状态与脱敏报错。
+
+## 为什么光挂代理还不够？
+
+触发 `not supported in your region` 或账号风控，常见根因是四个信号互相矛盾：
+1. 出口 IP 频繁飘移（选了自动测速切换的节点组），或节点失效时悄悄回落直连。
+2. 系统 GPS 定位、系统时区与代理出口所在国家/城市不一致。
+3. 浏览器或桌面端残留旧地区 Cookie、离线缓存与设备标识。
+4. 移动端或桌面端后台请求漏出代理之外。
+
+## 第一步：绑定稳定固定出口（防泄漏）
+
+1. 打开 InRegion → **网络 → 订阅**，确认节点列表已导入且状态可用。
+2. 切到 **网络 → 分流**，开启**自定义分流**，将 `Claude` 应用及 `claude.ai` / `anthropic` 相关规则绑定到**单个稳定的支持地区固定节点**（或稳定的代理链，切勿绑定到频繁自动切换地区的测速分组）。
+3. 确认 InRegion 的**防泄漏策略**已生效：当绑定的受保护节点暂时不可用时，规则会阻断连接并提示等待依赖，**绝不会静默降级为直连**。
+
+## 第二步：对齐系统级定位与时区
+
+> 提醒：修改系统定位**不会**改变公网出口 IP，必须与第一步的网络分流配合使用。
+
+1. 打开 InRegion → **网络 → 连接**，点击**检测出口 IP**，查看当前代理出口所在的国家、城市与时区。
+2. 前往 **定位** 页，搜索与出口一致的城市（或粘贴十进制经纬度），让大头针落在该城市后点击**模拟此位置**。
+3. 确认各平台定位权限已就绪：
+   - **macOS**：保持应用在菜单栏后台运行，可开启登录自启与恢复上次模拟；支持通过 USB 协助 iPhone 授权。
+   - **iOS / iPadOS**：保持定位会话（灵动岛 / 实时活动显示运行状态）。
+   - **Windows / Android / HarmonyOS**：按界面引导完成原生定位驱动 / 无线 ADB / `hdc` 授权。
+
+## 第三步：运行 Claude 环境体检与按需清理（Mac）
+
+1. 前往 **过滤与隐私**（或在 Mac 侧边栏打开 **Claude 清理**），运行 **Claude 环境体检**。
+2. 逐项核对：出口地区稳定性、系统定位与出口一致性、系统时区对齐情况与本机 CLI 环境。
+3. 若体检提示历史残留或曾经触发过地区风控（仅 Mac 端）：
+   - 日常维护选择 **日常清缓存（推荐）**：清理桌面版与 Claude Code 缓存与日志，**保留登录状态、钥匙串、项目文件与 MCP 配置**。
+   - 如需重置旧地区设备痕迹，先退出 Claude 相关应用，再按需勾选清理项（所有文件默认移至废纸篓，浏览器 Cookie 按精确域名清理，不波及 Google / GitHub 等其他网站）。
+
+## 第四步：验证闭环
+
+1. 重新执行一次 **Claude 环境体检**，确认全部关键项显示通过。
+2. 打开 Claude 网页或客户端，确认能正常进入工作区，且期间出口节点未发生跳转。
+
+说明已完成验证的项目与用户尚未执行的可选清理项。
