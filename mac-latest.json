@@ -1,12 +1,12 @@
 {
-  "build" : 969,
-  "notes" : "- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability\n- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入\n- docs: Update remote control and Windows development plan documentation\n- fix(mac): 重启定位服务前同步并核对模拟位置，修复重复选点不生效\n- fix: 让 iOS 更新请求按分流规则选择出口\n- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复",
+  "build" : 972,
+  "notes" : "- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability\n- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入\n- docs: Update remote control and Windows development plan documentation\n- fix(mac): 重启定位服务前同步并核对模拟位置，修复重复选点不生效\n- fix: 让 iOS 更新请求按分流规则选择出口\n- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main",
   "pkg" : {
-    "ed25519_sig" : "PusZpubJ2nMGuROkSqDC656bZHMntUaCDESD\/HM8EACmnhU5eQuBCqScfQAL\/aSRk+oGq3d+Y9rIxb1inFU5AA==",
-    "sha256" : "c11bf275452b69831cbd7a45f84b3d73d39197c17241b6bc2f2d3f1f4beec492",
-    "size" : 59001382,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.871-b969\/InRegion-1.4.871-b969.pkg"
+    "ed25519_sig" : "CCy+1bvTeGJ2iQO4trzkWTTbe6p+58OEzqUT+DGoIF48LRv7\/hHXoLJX48VA00FoIEeX+E7WPRUtEaz4fbI1Dw==",
+    "sha256" : "b176286fcfdb02e4e91185ac5709d926ea338a7fb3e53d729c4acead6213fba7",
+    "size" : 59002505,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.874-b972\/InRegion-1.4.874-b972.pkg"
   },
-  "pub_date" : "2026-12-22T14:02:34Z",
-  "version" : "1.4.871"
+  "pub_date" : "2026-12-22T14:38:33Z",
+  "version" : "1.4.874"
 }
