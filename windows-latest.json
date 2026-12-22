@@ -1,12 +1,12 @@
 {
-  "build" : 985,
+  "build" : 995,
   "exe" : {
-    "ed25519_sig" : "OL4USft9ccAIoGpxGBJ9iH5pUnfCkU4oQvgBuw2bYmFzanD1xH2LH\/EaqkelWrvxWLqpVKQvcwZNWripPblUAQ==",
-    "sha256" : "925d250d5c0d1adfb4bc2bf28ba7c30b100cfb6f52cc12386f86220a4d8cd1ce",
-    "size" : 62039670,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.887-b985\/InRegion-Windows-x64-1.4.887-b985.exe"
+    "ed25519_sig" : "foYiUCsWCLAiTSGTzSUk7rcqu5KU6bgPJZ7tydIRPIAAgeZ485EpFjywA\/3TetBTv\/8u+xWJ2xSD+gTrRPbkCw==",
+    "sha256" : "e9162fc0471552c11c32808e6cd06510d01fa7c58b639f275e23f7c59aed6414",
+    "size" : 62079443,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.897-b995\/InRegion-Windows-x64-1.4.897-b995.exe"
   },
-  "notes" : "InRegion Windows 1.4.887 (985)",
-  "pub_date" : "2026-12-22T18:53:23Z",
-  "version" : "1.4.887"
+  "notes" : "InRegion Windows 1.4.897 (995)",
+  "pub_date" : "2026-12-22T20:24:07Z",
+  "version" : "1.4.897"
 }
