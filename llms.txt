@@ -1,0 +1,26 @@
+# InRegion
+
+> 覆盖 macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT 的五端全原生一体化客户端。共用同一套 Rust 核心引擎，集成全端远程控制、AI 会话控制台（Codex / Claude Code / Antigravity / ACP）、智能网络代理与分流、系统级定位模拟、Claude 防风控体检与清理，以及零后端端到端加密同步。
+
+- [官网主页](https://inregion.workova.top/)
+- [总览与常见问题（Markdown）](https://inregion.workova.top/index.md)
+- [客户端下载](https://inregion.workova.top/#download)
+- 系统要求：macOS 26+（Apple Silicon）、iOS / iPadOS 26+、Windows 10 2004 / 11（x64）、Android 8.0+（ARM64）、HarmonyOS NEXT 5.0+（ARM64）。
+- 隐私与账号：无需注册账号，无开发者后端服务器，无分析或广告 SDK。高敏凭据严格留在本机，跨端同步离机前统一经 `zstd + AES-256-GCM` 加密。
+
+## Skills（面向 AI 助手的分步排障指令）
+
+- [全端远控配对与权限排查](https://inregion.workova.top/skills/inregion-remote-setup/SKILL.md)
+- [内置 Tailscale 跨网直连实测](https://inregion.workova.top/skills/inregion-tailscale-vpn/SKILL.md)
+- [Claude 防风控体检与定位对齐](https://inregion.workova.top/skills/inregion-claude-check/SKILL.md)
+
+## 使用指南
+
+- [五端安装与 5 分钟快速上手](https://inregion.workova.top/guides/getting-started/) · [Markdown](https://inregion.workova.top/guides/getting-started/index.md)：涵盖 macOS、iOS Safari 无线安装、Windows、Android 与 HarmonyOS NEXT 的权限放行与首连验收。
+- [局域网与外网（内置 Tailscale）跨端远控](https://inregion.workova.top/guides/remote-control-tailscale/) · [Markdown](https://inregion.workova.top/guides/remote-control-tailscale/index.md)：6 位动态码 mTLS 配对、无需外部 Tailscale App 实现跨网直连，以及出门前的关 Wi-Fi 蜂窝实测。
+- [Claude 防风控实操：固定出口、定位对齐与清理](https://inregion.workova.top/guides/claude-region-protection/) · [Markdown](https://inregion.workova.top/guides/claude-region-protection/index.md)：配置防泄漏固定出口、对齐系统定位与时区、运行环境体检并在 Mac 端安全清理历史痕迹。
+- [零后端跨端加密同步指南](https://inregion.workova.top/guides/cross-platform-sync/) · [Markdown](https://inregion.workova.top/guides/cross-platform-sync/index.md)：Apple iCloud 与五端 OneDrive / Google Drive / 局域网 P2P 直传说明。
+
+## 完整文档汇总
+
+- [全部指南全文合并（llms-full.txt）](https://inregion.workova.top/llms-full.txt)
