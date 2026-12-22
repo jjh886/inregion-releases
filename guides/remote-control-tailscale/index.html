@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark light" />
+  <title>局域网与外网（内置 Tailscale）跨端远控指南 | InRegion 指南</title>
+  <meta name="description" content="6 位动态码 mTLS 配对、无需独立 Tailscale App 实现跨网直连与关 Wi-Fi 蜂窝实测。" />
+  <link rel="alternate" type="text/markdown" href="./index.md" />
+  <link rel="icon" type="image/png" href="../../app-icon.png" />
+  <link rel="stylesheet" href="../../site.css" />
+</head>
+<body>
+  <header class="nav scrolled" id="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../app-icon.png" alt="InRegion" width="29" height="29" />
+        <span>InRegion</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="../../#demo">演示</a>
+        <a href="../../#platforms">五端原生</a>
+        <a href="../../#remote-ai">远控与 AI</a>
+        <a href="../../guides/">全部指南</a>
+        <a href="../../#skills">AI Skills</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-pill" id="theme-toggle" type="button" aria-label="切换主题">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" /><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
+          </svg>
+        </button>
+        <a class="nav-cta" href="../../#download">下载客户端</a>
+        <button class="icon-pill nav-toggle" id="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="doc-page">
+    <div class="doc-crumbs"><a href="../../">首页</a><span>/</span><a href="../">指南</a><span>/</span><span>局域网与外网（内置 Tailscale）跨端远控指南</span></div>
+    <h1>局域网与外网（内置 Tailscale）跨端远控指南</h1>
+    <p class="doc-intro">6 位动态码 mTLS 配对、无需独立 Tailscale App 实现跨网直连与关 Wi-Fi 蜂窝实测。</p>
+    <div class="doc-meta"><span>适用范围：macOS · iOS / iPadOS · Windows · Android · HarmonyOS NEXT</span><a href="./index.md">查看 Markdown 原文</a></div>
+<p>本指南带你使用 InRegion 的 Rust 传输内核（QUIC BBR + TLS 1.3 mTLS）在五端之间建立低延迟远程控制，并通过内置 Tailscale 完成出门前的真实蜂窝跨网验收。</p>
+<h2>为什么不需要额外安装 Tailscale App？</h2>
+<p>InRegion 五端内置唯一一套 Tailscale / Headscale 互联引擎（<code>tsnet</code>），远程控制、跨端加密同步与网络代理共用同一组网状态。你无需在手机上再装独立 Tailscale 客户端，也避免与系统唯一 VPN 槽位冲突。</p>
+<h2>第一步：局域网 6 位动态码显式配对</h2>
+<ol>
+<li><strong>准备被控端</strong>：打开被控电脑或手机的 InRegion → <strong>远程控制</strong>，开启<strong>允许其他设备控制本机</strong>。</li>
+<li><strong>开启配对窗口</strong>：点击<strong>配对新设备</strong>，被控端会生成一次性 6 位动态配对码（采用 20 轮位承诺协议，防止中间人重放与离线暴力破解）。</li>
+<li><strong>主控端配对</strong>：在同一局域网的主控端打开<strong>远程控制 → 添加设备</strong>，选择 Bonjour 自动发现的设备，输入 6 位配对码完成 mTLS 双向证书授权。</li>
+<li><strong>首连测试</strong>：点击设备卡片，选择<strong>原始桌面</strong>、<strong>单应用</strong>或<strong>AI 模式（Surfaces）</strong>，在远端点击任意菜单或查看当前编程会话，确认画面与输入正常。</li>
+</ol>
+<h2>第二步：启用内置 Tailscale 互联</h2>
+<ol>
+<li>在<strong>被控端</strong>打开「设置 → Tailscale」，启用内置组网并登录你的 Tailscale 账号（或填入自建 Headscale 控制面地址），等待显示 <code>100.x</code> 内网地址与在线状态。</li>
+<li>在<strong>控制端</strong>重复相同步骤，登录同一组网账号。</li>
+<li>回到控制端<strong>远程控制</strong>页刷新，确认目标设备卡片已出现 <strong>Tailscale</strong> 标签。</li>
+</ol>
+<h2>第三步：出门前务必做一次「关 Wi-Fi 蜂窝实测」</h2>
+<div class="doc-callout"><strong>关键提醒</strong>：设备列表里保存了 Tailscale 标签，<strong>不等于</strong>刚才的连接真的走了外网（在家里时客户端会自动优先走局域网）。</div>
+<ol>
+<li>保持被控电脑在线、未休眠、已登录桌面且开启<strong>允许被控</strong>。</li>
+<li>在手机控制端<strong>关闭 Wi-Fi</strong>，仅保留蜂窝移动网络。</li>
+<li>回到 InRegion → <strong>远程控制</strong>，重新点击该电脑建立会话。</li>
+<li>在远端执行一次无害点击（如打开文件管理器或切换窗口）验证响应正常。</li>
+<li><strong>测试结束后记得重新打开手机 Wi-Fi</strong>。</li>
+</ol>
+<h2>按症状排查</h2>
+<ul>
+<li><strong>能看到画面，但鼠标点不动或键盘无反应</strong>：检查 macOS「辅助功能」权限或 Android 无线 ADB 授权状态。</li>
+<li><strong>提示防反控拦截</strong>：当 A 正在控制 B 时，B 无法反向控制 A（可继续控制其他已授权设备 C/D）。断开当前会话即可解除。</li>
+<li><strong>在咖啡馆 / 酒店 Wi-Fi 连不上家里电脑</strong>：公共 Wi-Fi 网段常与家庭内网冲突（如 <code>192.168.1.x</code>），关闭 Wi-Fi 改走蜂窝测试内置 Tailscale。</li>
+<li><strong>电脑重启后连不上</strong>：重启后系统尚未进入用户图形会话，需在电脑本机登录一次桌面。</li>
+</ul>
+    <div class="doc-next">
+      <a class="btn btn-primary" href="../../#download">前往五端下载中心</a>
+      <a class="btn btn-ghost" href="../claude-region-protection/">下一篇：Claude 防风控实操：固定出口、定位对齐与清理 →</a>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <span>InRegion · 五端全原生一体化客户端</span>
+      <div class="footer-links">
+        <a href="../../">首页</a>
+        <a href="../../guides/">全部指南</a>
+        <a href="../../llms.txt">llms.txt</a>
+        <a href="../../#download">下载中心</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../site.js" defer></script>
+</body>
+</html>
