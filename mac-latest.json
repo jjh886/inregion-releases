@@ -1,12 +1,12 @@
 {
-  "build" : 830,
-  "notes" : "- fix(mac): 重启定位服务前同步并核对模拟位置，修复重复选点不生效\n- fix: 让 iOS 更新请求按分流规则选择出口\n- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本\n- fix: 改善 iOS 隧道恢复、配置落盘和 macOS 单应用远控\n- Update contract version to 5 and enhance backup functionalities\n- Refactor code structure for improved readability and maintainability",
+  "build" : 849,
+  "notes" : "- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入\n- docs: Update remote control and Windows development plan documentation\n- fix(mac): 重启定位服务前同步并核对模拟位置，修复重复选点不生效\n- fix: 让 iOS 更新请求按分流规则选择出口\n- fix: 保持订阅目录唯一，修复 Mac 单应用窗口跳动和 iPad 启动状态更新\n- ci: 补全主分支视图生成器，分离原生契约与本地预览检查\n- feat: Update contract version and enhance permission handling\n- Merge Apple sync and remote reachability fixes into main\n- fix: 同步实际配置变更，修复远控可达性和 iOS 监听恢复\n- Merge pull request #1 from jjh886\/codex\/inregion-apple-fixes\n- feat: 添加位置覆盖事件及其处理逻辑，更新应用版本",
   "pkg" : {
-    "ed25519_sig" : "AOMwP6IdfC+Ry9UDiRE4M6j7+BmQDS2WeejyPJ3qvFHn28D0OwMuzQ85mcIFGXFHaTyMd2f4jTXXXRgJPPKcCw==",
-    "sha256" : "379f2e5544860654511c84bab531849b6f204bc420d1cd94f7fefb7e011f77fd",
-    "size" : 57160694,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.732-b830\/InRegion-1.4.732-b830.pkg"
+    "ed25519_sig" : "2tPM4NBYlBc53lmwYyP1dcRfL4N+F\/sPODAqFIkRm7fWidPYRPcRgkHcBPXnwlehyxrptmrQYW94Cs3cuDYrDg==",
+    "sha256" : "2e05712706788e9923847a7fe616a38580af61e42d73c9b1548f7faea0eb7538",
+    "size" : 57853146,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.751-b849\/InRegion-1.4.751-b849.pkg"
   },
-  "pub_date" : "2026-12-21T19:05:17Z",
-  "version" : "1.4.732"
+  "pub_date" : "2026-12-22T06:13:08Z",
+  "version" : "1.4.751"
 }
