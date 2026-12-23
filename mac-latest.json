@@ -1,12 +1,12 @@
 {
-  "build" : 1020,
-  "notes" : "- feat(ui): 统一五端授权引导，直接请求简单权限并复查系统设置\n- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability\n- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入",
+  "build" : 1033,
+  "notes" : "- refactor(core): 统一代理运行时与 Apple 远控、定位状态接线\n- fix(clients): 打通远控 AI、终端和文件传输，修复窗口资源泄漏\n- feat(ui): 统一五端授权引导，直接请求简单权限并复查系统设置\n- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability",
   "pkg" : {
-    "ed25519_sig" : "+TWy5MJGj1H8Zk\/3hLodVVG4P+pg1VrijtMfw2BpX\/hR\/BRjtUh+Prs3SUsQNg1IaLQ7j+OUzUeu0BN9eYmyDg==",
-    "sha256" : "dc5503a548667141da443ca3615cdf3b7bf2991763165d4679ab70f07ef79efe",
-    "size" : 59146606,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.922-b1020\/InRegion-1.4.922-b1020.pkg"
+    "ed25519_sig" : "CqY3uM8PPEIpkmPJrscZhNVsA\/SKhPjy3quyxd7t0hDJy0Q9VSYnF8nnQ6UI89ZVsCPL4plO3ZDkxByoU\/4KAg==",
+    "sha256" : "aa0a698af987ec18c082b60a4d92dd317acb5c21e32b29e9f86ad6e419749302",
+    "size" : 59225495,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.935-b1033\/InRegion-1.4.935-b1033.pkg"
   },
-  "pub_date" : "2026-12-22T21:50:21Z",
-  "version" : "1.4.922"
+  "pub_date" : "2026-12-23T00:24:56Z",
+  "version" : "1.4.935"
 }
