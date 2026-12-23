@@ -1,12 +1,12 @@
 {
-  "build" : 1033,
+  "build" : 1034,
   "exe" : {
-    "ed25519_sig" : "OjU0evkYS5pOCgVIRJ9paRJlYmS6QdZHQJ8trvx\/1XrVJrMssWMZ+ibpTVJPgnLkmqq0GdQvdH\/6COApCJH4BQ==",
-    "sha256" : "5f3a7749d6cba2a5db345abf236786b3be513c02de846c1ad3e40f07d66bf35c",
-    "size" : 62103277,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.935-b1033\/InRegion-Windows-x64-1.4.935-b1033.exe"
+    "ed25519_sig" : "1zANsHJc7+KnRGxQ2O+qLm91f9Ft6K9SIQ3sBvk9zZiuKFO1BhKLnxhYFID\/ftKq7tcmEUBAiqn97+RDbH21Bg==",
+    "sha256" : "f8c9ad4988a62f730a5a00ed65624b3dcec5b84a16b4a268cc62ebfb79cfb580",
+    "size" : 62122842,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.936-b1034\/InRegion-Windows-x64-1.4.936-b1034.exe"
   },
-  "notes" : "InRegion Windows 1.4.935 (1033)",
-  "pub_date" : "2026-12-23T01:09:16Z",
-  "version" : "1.4.935"
+  "notes" : "InRegion Windows 1.4.936 (1034)",
+  "pub_date" : "2026-12-23T02:19:51Z",
+  "version" : "1.4.936"
 }
