@@ -175,8 +175,25 @@
     if (cmpRange) cmpRange.value = String(v);
   }
   if (cmpRange) {
-    setSplit(50);
-    cmpRange.addEventListener("input", function () { setSplit(cmpRange.value); });
+    setSplit(34);
+    var cmpUserMoved = false;
+    var stopCmpAuto = function () { cmpUserMoved = true; };
+    cmpRange.addEventListener("input", function () { stopCmpAuto(); setSplit(cmpRange.value); });
+    cmpRange.addEventListener("pointerdown", stopCmpAuto);
+    if (!reducedMotion && "IntersectionObserver" in window && cmpStage) {
+      var cmpPlayed = false;
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && !cmpPlayed) {
+            cmpPlayed = true;
+            setTimeout(function () { if (!cmpUserMoved) setSplit(66); }, 420);
+            setTimeout(function () { if (!cmpUserMoved) setSplit(34); }, 1180);
+            cio.disconnect();
+          }
+        });
+      }, { threshold: 0.35 });
+      cio.observe(cmpStage);
+    }
   }
   document.querySelectorAll("[data-cmp-jump]").forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -268,6 +285,9 @@
     rotBtn.addEventListener("click", function () {
       var rotated = multiDesk.classList.toggle("rotated");
       rotBtn.textContent = rotated ? "切回竖屏比例" : "模拟横竖屏自动跟随";
+      multiDesk.querySelectorAll("img[data-portrait-src][data-landscape-src]").forEach(function (img) {
+        img.src = rotated ? img.getAttribute("data-landscape-src") : img.getAttribute("data-portrait-src");
+      });
     });
   }
   document.querySelectorAll("[data-md-win]").forEach(function (win) {
@@ -317,6 +337,8 @@
   /* 7d. 广告过滤开启前后实时对比切换 */
   var shieldDemo = document.getElementById("shield-demo");
   var shieldBanner = document.getElementById("shield-banner");
+  var shieldCount = document.getElementById("shield-stat-count");
+  var shieldLabel = document.getElementById("shield-stat-label");
   document.querySelectorAll("[data-shield-mode]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var off = btn.getAttribute("data-shield-mode") === "off";
@@ -329,6 +351,8 @@
           ? "⚠ 未开启防护：开屏广告、悬浮弹窗与后台追踪正在运行"
           : "✓ 已拦截开屏广告 · 网页弹窗 · 后台追踪器";
       }
+      if (shieldCount) shieldCount.textContent = off ? "0 次" : "1,284 次";
+      if (shieldLabel) shieldLabel.textContent = off ? "未拦广告" : "今日拦截";
     });
   });
 
@@ -353,19 +377,31 @@
   var vRaw = document.getElementById("voice-raw");
   var vClean = document.getElementById("voice-clean");
   var vMeta = document.getElementById("voice-meta");
-  function showVoice(i) {
+  var vCleanBox = vClean && vClean.closest(".voice-box");
+  var voiceTimer = null;
+  function showVoice(i, animate) {
     var s = voiceScenarios[i] || voiceScenarios[0];
-    if (vRaw) vRaw.innerHTML = s.raw;
-    if (vClean) vClean.textContent = s.clean;
-    if (vMeta) vMeta.textContent = s.meta;
+    if (voiceTimer) { clearTimeout(voiceTimer); voiceTimer = null; }
     document.querySelectorAll("[data-voice-idx]").forEach(function (b) {
       b.setAttribute("aria-pressed", Number(b.getAttribute("data-voice-idx")) === i ? "true" : "false");
     });
+    if (vRaw) vRaw.innerHTML = s.raw;
+    if (vClean) vClean.textContent = s.clean;
+    if (vMeta) vMeta.textContent = s.meta;
+    if (animate && !reducedMotion && vRaw && vCleanBox) {
+      var fillers = vRaw.querySelectorAll(".filler");
+      fillers.forEach(function (f) { f.classList.remove("purged"); });
+      vCleanBox.classList.add("animating");
+      fillers.forEach(function (f, idx) {
+        setTimeout(function () { f.classList.add("purged"); }, 220 + idx * 160);
+      });
+      voiceTimer = setTimeout(function () { vCleanBox.classList.remove("animating"); }, 460);
+    }
   }
   if (vRaw) {
-    showVoice(0);
+    showVoice(0, false);
     document.querySelectorAll("[data-voice-idx]").forEach(function (b) {
-      b.addEventListener("click", function () { showVoice(Number(b.getAttribute("data-voice-idx"))); });
+      b.addEventListener("click", function () { showVoice(Number(b.getAttribute("data-voice-idx")), true); });
     });
   }
 
@@ -441,7 +477,7 @@
     });
   }
 
-  /* 11. 隐私黑屏实时开关 */
+  /* 11. 隐私黑屏、远程唤醒与多显示器切换 */
   var boBtn = document.getElementById("blackout-toggle");
   var boBox = document.getElementById("blackout-box");
   var boText = document.getElementById("blackout-text");
@@ -452,6 +488,21 @@
       boBtn.textContent = on ? "恢复显示" : "试一下黑屏";
     });
   }
+  var wolBtn = document.getElementById("wol-toggle");
+  var wolBox = document.getElementById("wol-box");
+  var wolText = document.getElementById("wol-text");
+  if (wolBtn && wolBox && wolText) {
+    wolBtn.addEventListener("click", function () {
+      var awake = wolBox.classList.toggle("awake");
+      wolText.textContent = awake ? "✓ 已唤醒在线，可直接输入密码解锁" : "主机休眠中 · 等待唤醒";
+      wolBtn.textContent = awake ? "重置状态" : "试一下唤醒";
+    });
+  }
+  document.querySelectorAll("[data-mon]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("[data-mon]").forEach(function (b) { b.classList.toggle("active", b === btn); });
+    });
+  });
 
   /* 12. 应用分流实时熔断沙盘 */
   var sandbox = document.getElementById("routing-sandbox");
@@ -465,13 +516,16 @@
     });
   }
 
-  /* 13. 虚拟定位城市快切 */
+  /* 13. 虚拟定位四城真地图联动 */
   var cities = {
-    tokyo: { name: "东京 · 日本", coord: "35.6762, 139.6503", tz: "UTC+9 (Asia/Tokyo)", island: "正在模拟 · 东京站" },
-    sg: { name: "新加坡", coord: "1.2834, 103.8607", tz: "UTC+8 (Asia/Singapore)", island: "正在模拟 · 滨海湾" },
-    sf: { name: "旧金山 · 美国", coord: "37.7749, -122.4194", tz: "UTC-8 (America/Los_Angeles)", island: "正在模拟 · 旧金山" },
-    lon: { name: "伦敦 · 英国", coord: "51.5072, -0.1276", tz: "UTC+0 (Europe/London)", island: "正在模拟 · 国王十字" }
+    tokyo: { name: "东京 · 日本", coord: "35.6762, 139.6503", tz: "UTC+9 (Asia/Tokyo)", island: "正在模拟 · 东京站", badge: "东京站 · 35.6762, 139.6503", img: "./assets/screens/loc-tokyo.webp", alt: "InRegion Mac 深色高清虚拟定位地图 — 东京站" },
+    sg: { name: "新加坡", coord: "1.2834, 103.8607", tz: "UTC+8 (Asia/Singapore)", island: "正在模拟 · 滨海湾", badge: "新加坡滨海湾 · 1.2834, 103.8607", img: "./assets/screens/loc-sg.webp", alt: "InRegion Mac 深色高清虚拟定位地图 — 新加坡滨海湾" },
+    sf: { name: "旧金山 · 美国", coord: "37.7955, -122.3937", tz: "UTC-8 (America/Los_Angeles)", island: "正在模拟 · 渡轮大厦", badge: "旧金山渡轮大厦 · 37.7955, -122.3937", img: "./assets/screens/loc-sf.webp", alt: "InRegion Mac 深色高清虚拟定位地图 — 旧金山渡轮大厦" },
+    lon: { name: "伦敦 · 英国", coord: "51.5308, -0.1238", tz: "UTC+0 (Europe/London)", island: "正在模拟 · 国王十字", badge: "伦敦国王十字 · 51.5308, -0.1238", img: "./assets/screens/loc-lon.webp", alt: "InRegion Mac 深色高清虚拟定位地图 — 伦敦国王十字" }
   };
+  var locMapImg = document.getElementById("loc-map-img");
+  var locMapFrame = locMapImg && locMapImg.closest(".loc-map-frame");
+  var locMapBadge = document.getElementById("loc-map-badge");
   document.querySelectorAll("[data-city]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var key = btn.getAttribute("data-city");
@@ -486,6 +540,20 @@
       if (cc) cc.textContent = c.coord;
       if (ct) ct.textContent = c.tz;
       if (ci) ci.textContent = c.island;
+      if (locMapBadge) locMapBadge.textContent = c.badge;
+      if (locMapImg && locMapImg.getAttribute("src") !== c.img) {
+        if (locMapFrame) locMapFrame.classList.add("switching");
+        var loader = new Image();
+        loader.onload = function () {
+          locMapImg.src = c.img;
+          locMapImg.alt = c.alt;
+          if (locMapFrame) locMapFrame.classList.remove("switching");
+        };
+        loader.onerror = function () {
+          if (locMapFrame) locMapFrame.classList.remove("switching");
+        };
+        loader.src = c.img;
+      }
     });
   });
 
