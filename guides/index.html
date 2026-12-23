@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="dark light" />
   <title>使用指南 | InRegion 指南</title>
-  <meta name="description" content="InRegion 五端安装、远控、Claude 防风控与加密同步场景化指南。" />
+  <meta name="description" content="InRegion 五端安装、远程控制、应用分流、Claude 清理与加密同步使用指南。" />
   <link rel="icon" type="image/png" href="../app-icon.png" />
   <link rel="stylesheet" href="../site.css" />
 </head>
@@ -13,15 +13,15 @@
   <header class="nav scrolled" id="site-nav">
     <div class="wrap nav-inner">
       <a class="brand" href="../">
-        <img src="../app-icon.png" alt="InRegion" width="29" height="29" />
+        <img src="../app-icon.png" alt="InRegion" width="28" height="28" />
         <span>InRegion</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
         <a href="../#demo">演示</a>
-        <a href="../#platforms">五端原生</a>
-        <a href="../#remote-ai">远控与 AI</a>
+        <a href="../#single-app">远程控制</a>
+        <a href="../#ai-console">随身 AI</a>
+        <a href="../#protection">分流与隐私</a>
         <a href="../guides/">全部指南</a>
-        <a href="../#skills">AI Skills</a>
       </nav>
       <div class="nav-tools">
         <button class="icon-pill" id="theme-toggle" type="button" aria-label="切换主题">
@@ -29,7 +29,7 @@
             <circle cx="12" cy="12" r="4.5" /><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
           </svg>
         </button>
-        <a class="nav-cta" href="../#download">下载客户端</a>
+        <a class="nav-cta" href="../#download">立即下载</a>
         <button class="icon-pill nav-toggle" id="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
         </button>
@@ -38,50 +38,50 @@
   </header>
   <main class="doc-page">
     <div class="doc-crumbs"><a href="../">首页</a><span>/</span><span>使用指南</span></div>
-    <h1>InRegion 场景化使用指南</h1>
-    <p class="doc-intro">覆盖五端安装、局域网与内置 Tailscale 远控实测、Claude 防风控体检对齐与零后端跨端加密同步。每篇指南均同时提供 Markdown 原文。</p>
+    <h1>InRegion 使用指南</h1>
+    <p class="doc-intro">涵盖五端安装、远程控制与移动端被控、应用分流与 Claude 清理，以及多设备加密同步。每篇指南都同时提供纯文本版。</p>
     <div class="guides-grid" style="margin-top:2rem;">
       <article class="guide-card">
-        <span class="eyebrow">GUIDE 01</span>
-        <h3>五端安装与 5 分钟快速上手</h3>
-        <p>涵盖 macOS、iOS Safari 无线安装、Windows、Android 与 HarmonyOS NEXT 的首次权限放行与验收。</p>
+        <span class="eyebrow">指南 01</span>
+        <h3>五端安装与 5 分钟上手</h3>
+        <p>Mac、iPhone / iPad 无线安装、Windows、Android 和鸿蒙怎么装、先开哪几个开关最省事。</p>
         <div class="guide-links">
           <a href="./getting-started/">阅读指南 →</a>
-          <a class="md-link" href="./getting-started/index.md">Markdown</a>
+          <a class="md-link" href="./getting-started/index.md">纯文本版</a>
         </div>
       </article>
       <article class="guide-card">
-        <span class="eyebrow">GUIDE 02</span>
-        <h3>局域网与外网（内置 Tailscale）跨端远控指南</h3>
-        <p>6 位动态码 mTLS 配对、无需独立 Tailscale App 实现跨网直连与关 Wi-Fi 蜂窝实测。</p>
+        <span class="eyebrow">指南 02</span>
+        <h3>在家和出门远程控制设备</h3>
+        <p>6 位码配对、单应用模式、移动端被控、安卓远程桌面与内置 Tailscale，以及出门前流量实测。</p>
         <div class="guide-links">
           <a href="./remote-control-tailscale/">阅读指南 →</a>
-          <a class="md-link" href="./remote-control-tailscale/index.md">Markdown</a>
+          <a class="md-link" href="./remote-control-tailscale/index.md">纯文本版</a>
         </div>
       </article>
       <article class="guide-card">
-        <span class="eyebrow">GUIDE 03</span>
-        <h3>Claude 防风控实操：固定出口、定位对齐与清理</h3>
-        <p>绑定防泄漏固定节点、对齐系统坐标与时区、运行环境体检并在 Mac 端安全清理。</p>
+        <span class="eyebrow">指南 03</span>
+        <h3>稳用 Claude：防风控防封号、应用分流与清理</h3>
+        <p>告别地区受限与莫名封号：锁定固定出口、对齐位置与时区、一键体检与安全清理。</p>
         <div class="guide-links">
           <a href="./claude-region-protection/">阅读指南 →</a>
-          <a class="md-link" href="./claude-region-protection/index.md">Markdown</a>
+          <a class="md-link" href="./claude-region-protection/index.md">纯文本版</a>
         </div>
       </article>
       <article class="guide-card">
-        <span class="eyebrow">GUIDE 04</span>
-        <h3>零后端跨端加密同步指南</h3>
-        <p>Apple iCloud 与五端 OneDrive / Google Drive / P2P 加密直传及高敏数据边界说明。</p>
+        <span class="eyebrow">指南 04</span>
+        <h3>多设备加密同步与换机备份</h3>
+        <p>Apple 设备用 iCloud，跨平台用 OneDrive、Google Drive 或扫码直传，并说明哪些永不上传。</p>
         <div class="guide-links">
           <a href="./cross-platform-sync/">阅读指南 →</a>
-          <a class="md-link" href="./cross-platform-sync/index.md">Markdown</a>
+          <a class="md-link" href="./cross-platform-sync/index.md">纯文本版</a>
         </div>
       </article>
     </div>
   </main>
   <footer class="footer">
     <div class="wrap footer-grid">
-      <span>InRegion · 五端全原生一体化客户端</span>
+      <span>InRegion · 掌控你的每一台设备</span>
       <div class="footer-links">
         <a href="../">首页</a>
         <a href="../guides/">全部指南</a>
