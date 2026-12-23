@@ -1,12 +1,12 @@
 {
-  "build" : 1080,
-  "notes" : "- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图\n- feat(ui): 用 JSON 生成 Apple 原生页面并统一组件与体验包适配\n- fix(site): 修复五个指南页跳转到远程控制介绍的链接\n- Refactor skills documentation for clarity and conciseness across inregion-claude-check, inregion-remote-setup, and inregion-tailscale-vpn. Updated descriptions, privacy guidelines, and step-by-step instructions to enhance user understanding and experience.\n- test(ui): 校验跨端交互契约与 Android 自适应弹窗",
+  "build" : 1082,
+  "notes" : "- feat(remote): 移动端一键切换鼠标\/触摸屏并仅在聚焦时显示键盘语音快捷图标\n- 将单应用选择移至主控端启动台，复用受信会话的应用、窗口与文件访问\n- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图\n- feat(ui): 用 JSON 生成 Apple 原生页面并统一组件与体验包适配\n- fix(site): 修复五个指南页跳转到远程控制介绍的链接",
   "pkg" : {
-    "ed25519_sig" : "pwRnnoVKGBTK\/URyvWKNIoPu3hknLB+BtQPyxYPO7KKl7gUaebBrfJ2yK9I9apnD07+9cdZuafIB01HG6+1GBQ==",
-    "sha256" : "a7e3e2da002c1983a5cd5e7d6e4cf1f7a3cc1829cc22ec42fca763a4bcf46579",
-    "size" : 58653918,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.982-b1080\/InRegion-1.4.982-b1080.pkg"
+    "ed25519_sig" : "j+LsQzpDfLdE6fXIwqr\/4o1nd8xwmGoKRHFqPWrCcjEw2iy1LE\/YULGv4wk83nUsq+OzbCr9dta8v07JxozyAA==",
+    "sha256" : "a7a29249526742f37909a502fef1c10b1c7a5ce44dd0abf122540c6d477ee41c",
+    "size" : 58663438,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.984-b1082\/InRegion-1.4.984-b1082.pkg"
   },
-  "pub_date" : "2026-12-23T15:07:37Z",
-  "version" : "1.4.982"
+  "pub_date" : "2026-12-23T15:21:02Z",
+  "version" : "1.4.984"
 }
