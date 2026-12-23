@@ -1,13 +1,13 @@
 {
-  "build" : 1082,
+  "build" : 1085,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "43baa26c1d530f83c89642bdb010bab1f29411e22075ef7c115c01c5e34f3e66",
-    "size" : 43311909,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.984-b1082\/InRegion-iOS-1.4.984-b1082.ipa"
+    "sha256" : "69ce6ace34b71393842e25c7402b1b741ddf5664a7494326bd32513e0c053f4e",
+    "size" : 43316693,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.987-b1085\/InRegion-iOS-1.4.987-b1085.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat(remote): 移动端一键切换鼠标\/触摸屏并仅在聚焦时显示键盘语音快捷图标\n- 将单应用选择移至主控端启动台，复用受信会话的应用、窗口与文件访问\n- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图\n- feat(ui): 用 JSON 生成 Apple 原生页面并统一组件与体验包适配\n- fix(site): 修复五个指南页跳转到远程控制介绍的链接",
-  "pub_date" : "2026-12-23T15:39:34Z",
-  "version" : "1.4.984"
+  "notes" : "- test(core): 隔离不可写工作区用例并复用真实远控会话验证焦点\n- 修复单应用视口适配、窗口预览、终端回显及 Windows 盘符导航\n- feat(remote): 移动端一键切换鼠标\/触摸屏并仅在聚焦时显示键盘语音快捷图标\n- 将单应用选择移至主控端启动台，复用受信会话的应用、窗口与文件访问\n- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图",
+  "pub_date" : "2026-12-23T17:14:36Z",
+  "version" : "1.4.987"
 }
