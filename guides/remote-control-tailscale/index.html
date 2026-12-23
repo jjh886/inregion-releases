@@ -4,9 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="dark light" />
-  <title>局域网与外网（内置 Tailscale）跨端远控指南 | InRegion 指南</title>
-  <meta name="description" content="6 位动态码 mTLS 配对、无需独立 Tailscale App 实现跨网直连与关 Wi-Fi 蜂窝实测。" />
-  <link rel="alternate" type="text/markdown" href="./index.md" />
+  <title>在家和出门远程控制设备 | InRegion 指南</title>
+  <meta name="description" content="6 位码配对、单应用模式、移动端被控、安卓远程桌面与内置 Tailscale，以及出门前流量实测。" />
   <link rel="icon" type="image/png" href="../../app-icon.png" />
   <link rel="stylesheet" href="../../site.css" />
 </head>
@@ -14,15 +13,15 @@
   <header class="nav scrolled" id="site-nav">
     <div class="wrap nav-inner">
       <a class="brand" href="../../">
-        <img src="../../app-icon.png" alt="InRegion" width="29" height="29" />
+        <img src="../../app-icon.png" alt="InRegion" width="28" height="28" />
         <span>InRegion</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
         <a href="../../#demo">演示</a>
-        <a href="../../#platforms">五端原生</a>
-        <a href="../../#remote-ai">远控与 AI</a>
+        <a href="../../#single-app">远程控制</a>
+        <a href="../../#ai-console">随身 AI</a>
+        <a href="../../#protection">分流与隐私</a>
         <a href="../../guides/">全部指南</a>
-        <a href="../../#skills">AI Skills</a>
       </nav>
       <div class="nav-tools">
         <button class="icon-pill" id="theme-toggle" type="button" aria-label="切换主题">
@@ -30,7 +29,7 @@
             <circle cx="12" cy="12" r="4.5" /><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
           </svg>
         </button>
-        <a class="nav-cta" href="../../#download">下载客户端</a>
+        <a class="nav-cta" href="../../#download">立即下载</a>
         <button class="icon-pill nav-toggle" id="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
         </button>
@@ -38,50 +37,33 @@
     </div>
   </header>
   <main class="doc-page">
-    <div class="doc-crumbs"><a href="../../">首页</a><span>/</span><a href="../">指南</a><span>/</span><span>局域网与外网（内置 Tailscale）跨端远控指南</span></div>
-    <h1>局域网与外网（内置 Tailscale）跨端远控指南</h1>
-    <p class="doc-intro">6 位动态码 mTLS 配对、无需独立 Tailscale App 实现跨网直连与关 Wi-Fi 蜂窝实测。</p>
-    <div class="doc-meta"><span>适用范围：macOS · iOS / iPadOS · Windows · Android · HarmonyOS NEXT</span><a href="./index.md">查看 Markdown 原文</a></div>
-<p>本指南带你使用 InRegion 的 Rust 传输内核（QUIC BBR + TLS 1.3 mTLS）在五端之间建立低延迟远程控制，并通过内置 Tailscale 完成出门前的真实蜂窝跨网验收。</p>
-<h2>为什么不需要额外安装 Tailscale App？</h2>
-<p>InRegion 五端内置唯一一套 Tailscale / Headscale 互联引擎（<code>tsnet</code>），远程控制、跨端加密同步与网络代理共用同一组网状态。你无需在手机上再装独立 Tailscale 客户端，也避免与系统唯一 VPN 槽位冲突。</p>
-<h2>第一步：局域网 6 位动态码显式配对</h2>
-<ol>
-<li><strong>准备被控端</strong>：打开被控电脑或手机的 InRegion → <strong>远程控制</strong>，开启<strong>允许其他设备控制本机</strong>。</li>
-<li><strong>开启配对窗口</strong>：点击<strong>配对新设备</strong>，被控端会生成一次性 6 位动态配对码（采用 20 轮位承诺协议，防止中间人重放与离线暴力破解）。</li>
-<li><strong>主控端配对</strong>：在同一局域网的主控端打开<strong>远程控制 → 添加设备</strong>，选择 Bonjour 自动发现的设备，输入 6 位配对码完成 mTLS 双向证书授权。</li>
-<li><strong>首连测试</strong>：点击设备卡片，选择<strong>原始桌面</strong>、<strong>单应用</strong>或<strong>AI 模式（Surfaces）</strong>，在远端点击任意菜单或查看当前编程会话，确认画面与输入正常。</li>
-</ol>
-<h2>第二步：启用内置 Tailscale 互联</h2>
-<ol>
-<li>在<strong>被控端</strong>打开「设置 → Tailscale」，启用内置组网并登录你的 Tailscale 账号（或填入自建 Headscale 控制面地址），等待显示 <code>100.x</code> 内网地址与在线状态。</li>
-<li>在<strong>控制端</strong>重复相同步骤，登录同一组网账号。</li>
-<li>回到控制端<strong>远程控制</strong>页刷新，确认目标设备卡片已出现 <strong>Tailscale</strong> 标签。</li>
-</ol>
-<h2>第三步：出门前务必做一次「关 Wi-Fi 蜂窝实测」</h2>
-<div class="doc-callout"><strong>关键提醒</strong>：设备列表里保存了 Tailscale 标签，<strong>不等于</strong>刚才的连接真的走了外网（在家里时客户端会自动优先走局域网）。</div>
-<ol>
-<li>保持被控电脑在线、未休眠、已登录桌面且开启<strong>允许被控</strong>。</li>
-<li>在手机控制端<strong>关闭 Wi-Fi</strong>，仅保留蜂窝移动网络。</li>
-<li>回到 InRegion → <strong>远程控制</strong>，重新点击该电脑建立会话。</li>
-<li>在远端执行一次无害点击（如打开文件管理器或切换窗口）验证响应正常。</li>
-<li><strong>测试结束后记得重新打开手机 Wi-Fi</strong>。</li>
-</ol>
-<h2>按症状排查</h2>
-<ul>
-<li><strong>能看到画面，但鼠标点不动或键盘无反应</strong>：检查 macOS「辅助功能」权限或 Android 无线 ADB 授权状态。</li>
-<li><strong>提示防反控拦截</strong>：当 A 正在控制 B 时，B 无法反向控制 A（可继续控制其他已授权设备 C/D）。断开当前会话即可解除。</li>
-<li><strong>在咖啡馆 / 酒店 Wi-Fi 连不上家里电脑</strong>：公共 Wi-Fi 网段常与家庭内网冲突（如 <code>192.168.1.x</code>），关闭 Wi-Fi 改走蜂窝测试内置 Tailscale。</li>
-<li><strong>电脑重启后连不上</strong>：重启后系统尚未进入用户图形会话，需在电脑本机登录一次桌面。</li>
-</ul>
+    <div class="doc-crumbs"><a href="../../">首页</a><span>/</span><a href="../">使用指南</a><span>/</span><span>指南 02</span></div>
+    <h1>在家和出门远程控制设备</h1>
+    <div class="doc-meta">
+      <a href="./index.md">查看纯文本版 (.md)</a>
+      <span>·</span>
+      <a href="../../#download">前往下载中心</a>
+    </div>
+    <p>不管你是出门在外想操作家里的电脑，还是写代码时想在电脑上开个小窗直接看手机、点验证码，按下面三步就能稳稳连上。</p>
+    <h2>代理与 Tailscale 同时使用，互不冲突</h2>
+    <p>InRegion 同时内置了自研代理核心和 Tailscale 核心。在家同一 Wi-Fi 下会自动搜出你的设备；出门在外打开 Tailscale 登录你自己的账号（或自建控制端）就能直连回家里的电脑和手机。不用再装第二个软件，日常上网代理与内网直连各自负责，互不冲突。</p>
+    <h2>第一步：在家用 6 位配对码连上两台设备</h2>
+    <ol><li><strong>在被控设备上开启开关</strong>：打开「远程控制」，打开「允许其他设备控制本机」。第一次开启时，按页面提示勾选你要开放的权限（只看屏幕、可远程操作、传声音等，用什么勾什么）。</li><li><strong>打开配对窗口</strong>：点一下「配对新设备」，屏幕上会出现一组一次性的 6 位配对码。</li><li><strong>在主控设备上添加</strong>：在同一 Wi-Fi 下打开「远程控制 → 添加设备」，点中自动搜出来的设备，输入刚才那组 6 位配对码确认。</li><li><strong>选择最顺手的模式</strong>：<br /><span style="color:var(--muted);"><strong>手机控 Mac / Windows</strong>：推荐「单应用模式」，只把当前在用的窗口铺满手机屏，不用反复缩放找按钮；<strong>单应用模式与 AI 模式下还支持直接选择本机文件或图片作为附件</strong>；也支持完整桌面、多显示器切换、远程终端、文件断点续传。</span><br /><span style="color:var(--muted);"><strong>主控大屏同时控手机和平板</strong>：支持在同一主控屏幕中打开 <strong>iPhone / iPad（需系统 27+）、安卓与鸿蒙</strong> 真机比例小窗，自动跟随横竖屏；开启<strong>安卓远程桌面模式</strong>后可直接展开独立多窗口电脑桌面，键鼠直控，手机原屏息屏或使用其他应用互不打扰（视机型系统能力开启）。</span><br /><span style="color:var(--muted);"><strong>外设联动</strong>：视频会议或语音听写时，可直接把手机当作电脑的远程摄像头和远程麦克风；配合免费原生语音输入，说话就能派活并自动过滤口头禅。</span></li></ol>
+    <h2>第二步：开启内置 Tailscale</h2>
+    <ol><li>在被控设备的「设置 → 异地直连」里打开开关，登录你自己的账号（或填入自建控制端地址），等待状态变为在线。</li><li>在主控设备上重复同样的步骤，确保登录的是同一个账号。</li><li>回到「远程控制」列表刷新一下，确认设备卡片上已经出现异地直连标记。</li></ol>
+    <h2>第三步：出门前，务必关 Wi-Fi 实测一遍</h2>
+    <div class="doc-callout"><strong>小提醒</strong>：在家里列表显示有异地直连标记，<strong>不代表</strong>刚才的连接真的走了外网，因为你在家时它会自动优先走更快的局域网。</div>
+    <ol><li>让家里的电脑保持开机、不休眠、停留在已登录的桌面，InRegion 开着「允许被控」。</li><li>把手机的 <strong>Wi-Fi 关掉</strong>，只用手机流量。</li><li>回到 InRegion 的「远程控制」，重新点开那台电脑。</li><li>在远端做个无害操作（比如点开文件窗口或切个标签页），确认画面清楚、点击有反应。</li><li><strong>测试完记得把手机 Wi-Fi 重新打开。</strong></li></ol>
+    <h2>遇到问题怎么查</h2>
+    <ul><li><strong>能看到画面，但鼠标点不动或打不了字</strong>：去被控设备的权限引导里看一下「辅助功能 / 远程操作」开关是不是还没打开。</li><li><strong>提示不能反向控制</strong>：你正在控制对方时，对方不能反过来控制你的屏幕；先断开当前连接就可以切换方向。</li><li><strong>在咖啡馆或酒店 Wi-Fi 连不上家里电脑</strong>：不少公共 Wi-Fi 网段和家里冲突，或禁止设备互通。关掉 Wi-Fi 改用手机流量连一遍就能恢复。</li><li><strong>电脑刚重启还没输密码进桌面</strong>：重启后还没进桌面时应用不会自己启动，需要先在电脑本机登录一次桌面。</li><li><strong>电脑睡着了怎么办</strong>：在同一网络里可以直接点「远程唤醒」叫醒它；准备出远门前建议让主机保持不休眠。</li></ul>
     <div class="doc-next">
-      <a class="btn btn-primary" href="../../#download">前往五端下载中心</a>
-      <a class="btn btn-ghost" href="../claude-region-protection/">下一篇：Claude 防风控实操：固定出口、定位对齐与清理 →</a>
+      <a class="btn btn-ghost" href="../">← 返回全部指南</a>
+      <a class="btn btn-primary" href="../claude-region-protection/">下一篇：稳用 Claude：应用分流、虚拟定位与清理 →</a>
     </div>
   </main>
   <footer class="footer">
     <div class="wrap footer-grid">
-      <span>InRegion · 五端全原生一体化客户端</span>
+      <span>InRegion · 掌控你的每一台设备</span>
       <div class="footer-links">
         <a href="../../">首页</a>
         <a href="../../guides/">全部指南</a>
