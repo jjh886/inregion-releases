@@ -1,13 +1,13 @@
 {
-  "build" : 1020,
+  "build" : 1033,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "3b6dd35c8a4d1ba137b05161870b4a6f806991f09a25397fa22caba243b2fb4a",
-    "size" : 43508984,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.922-b1020\/InRegion-iOS-1.4.922-b1020.ipa"
+    "sha256" : "8139257f18b170442dd1844ab1823c8a24082c6be1a5dd1d474b7fb4bc52e89d",
+    "size" : 43550023,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.935-b1033\/InRegion-iOS-1.4.935-b1033.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- feat(ui): 统一五端授权引导，直接请求简单权限并复查系统设置\n- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability\n- Enhance FFI converters and update type definitions for mobile host session methods\n- refactor: 统一远控会话协议与网络、定位和同步逻辑，更新五端接入",
-  "pub_date" : "2026-12-22T22:05:40Z",
-  "version" : "1.4.922"
+  "notes" : "- refactor(core): 统一代理运行时与 Apple 远控、定位状态接线\n- fix(clients): 打通远控 AI、终端和文件传输，修复窗口资源泄漏\n- feat(ui): 统一五端授权引导，直接请求简单权限并复查系统设置\n- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability",
+  "pub_date" : "2026-12-23T00:30:56Z",
+  "version" : "1.4.935"
 }
