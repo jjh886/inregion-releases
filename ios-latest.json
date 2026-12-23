@@ -1,13 +1,13 @@
 {
-  "build" : 1075,
+  "build" : 1080,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "0196fb8deaa4a4dd9ab0994445a77db95f9e4af82e470046cda3932859790da5",
-    "size" : 43303882,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.977-b1075\/InRegion-iOS-1.4.977-b1075.ipa"
+    "sha256" : "568ac612498d993b63684082bc67dc6876dba8b6449007f78ac6de9e6ccde784",
+    "size" : 43292926,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.982-b1080\/InRegion-iOS-1.4.982-b1080.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图\n- feat(ui): 用 JSON 生成 Apple 原生页面并统一组件与体验包适配\n- fix(site): 修复五个指南页跳转到远程控制介绍的链接\n- Refactor skills documentation for clarity and conciseness across inregion-claude-check, inregion-remote-setup, and inregion-tailscale-vpn. Updated descriptions, privacy guidelines, and step-by-step instructions to enhance user understanding and experience.\n- test(ui): 校验跨端交互契约与 Android 自适应弹窗\n- refactor(core): 统一代理运行时与 Apple 远控、定位状态接线",
-  "pub_date" : "2026-12-23T14:02:41Z",
-  "version" : "1.4.977"
+  "notes" : "- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图\n- feat(ui): 用 JSON 生成 Apple 原生页面并统一组件与体验包适配\n- fix(site): 修复五个指南页跳转到远程控制介绍的链接\n- Refactor skills documentation for clarity and conciseness across inregion-claude-check, inregion-remote-setup, and inregion-tailscale-vpn. Updated descriptions, privacy guidelines, and step-by-step instructions to enhance user understanding and experience.\n- test(ui): 校验跨端交互契约与 Android 自适应弹窗",
+  "pub_date" : "2026-12-23T15:01:02Z",
+  "version" : "1.4.982"
 }
