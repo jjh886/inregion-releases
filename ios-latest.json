@@ -1,13 +1,13 @@
 {
-  "build" : 1033,
+  "build" : 1034,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "8139257f18b170442dd1844ab1823c8a24082c6be1a5dd1d474b7fb4bc52e89d",
-    "size" : 43550023,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.935-b1033\/InRegion-iOS-1.4.935-b1033.ipa"
+    "sha256" : "6bb24c7fbe171970e0747ed2a852347c85fa8eb66e7c15b9705908a026f332eb",
+    "size" : 43490734,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.936-b1034\/InRegion-iOS-1.4.936-b1034.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- refactor(core): 统一代理运行时与 Apple 远控、定位状态接线\n- fix(clients): 打通远控 AI、终端和文件传输，修复窗口资源泄漏\n- feat(ui): 统一五端授权引导，直接请求简单权限并复查系统设置\n- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings\n- Run HarmonyOS native tests on a dedicated emulator and enforce the full test count\n- Fix cross-platform CI checks, Windows build startup and HarmonyOS compiler warnings\n- Enhance event handling and validation in view generation tools\n- Refactor code structure for improved readability and maintainability",
-  "pub_date" : "2026-12-23T00:30:56Z",
-  "version" : "1.4.935"
+  "notes" : "- feat(ui): 用 JSON 生成 Apple 原生页面并统一组件与体验包适配\n- fix(site): 修复五个指南页跳转到远程控制介绍的链接\n- Refactor skills documentation for clarity and conciseness across inregion-claude-check, inregion-remote-setup, and inregion-tailscale-vpn. Updated descriptions, privacy guidelines, and step-by-step instructions to enhance user understanding and experience.\n- test(ui): 校验跨端交互契约与 Android 自适应弹窗\n- refactor(core): 统一代理运行时与 Apple 远控、定位状态接线\n- fix(clients): 打通远控 AI、终端和文件传输，修复窗口资源泄漏\n- feat(ui): 统一五端授权引导，直接请求简单权限并复查系统设置\n- fix(remote): 修复跨网设备发现、身份冲突和配对重连，释放残留会话与界面引用\n- Verify Windows artifacts with GitHub CLI on the Mac runner\n- Run staged checks locally, honor self-hosted runner tools and fix session discovery\n- Refactor and enhance various components across the application\n- Use native file URLs in subscription tests and resolve Windows build warnings",
+  "pub_date" : "2026-12-23T01:41:58Z",
+  "version" : "1.4.936"
 }
