@@ -649,17 +649,53 @@ code {
   display: grid; place-items: center; color: #f5f5f7;
   transition: width 0.5s var(--ease), height 0.5s var(--ease), border-radius 0.5s var(--ease);
 }
-.adapt-device[data-mode="phone"] { width: 8.8rem; height: 16.5rem; border-radius: 1.65rem; }
-.adapt-device[data-mode="fold"] { width: 15rem; height: 13.5rem; border-radius: 1.15rem; }
-.adapt-device[data-mode="pad"] { width: 19.5rem; height: 12.8rem; border-radius: 1rem; }
-.adapt-fill {
-  position: absolute; inset: 0.45rem; border-radius: inherit;
-  border: 1px dashed rgb(48 209 88 / 65%); background: rgb(48 209 88 / 10%);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.3rem;
-  padding: 0.6rem; text-align: center;
+.adapt-device[data-mode="phone"] { width: 9.6rem; height: 16.5rem; border-radius: 1.65rem; }
+.adapt-device[data-mode="fold"] { width: 15.8rem; height: 13.8rem; border-radius: 1.15rem; }
+.adapt-device[data-mode="pad"] { width: 20.5rem; height: 13.2rem; border-radius: 1rem; }
+.adapt-app {
+  position: absolute; inset: 0.42rem; border-radius: calc(inherit - 0.35rem); overflow: hidden;
+  display: flex; flex-direction: column;
+  background: #0f1420; border: 1px solid rgb(48 209 88 / 45%);
 }
-.adapt-fill b { font-size: 0.88rem; color: #ffffff; }
-.adapt-fill span { font-size: 0.74rem; color: #9de8b0; }
+.adapt-app-bar {
+  display: flex; align-items: center; gap: 0.24rem; padding: 0.42rem 0.56rem;
+  background: rgb(255 255 255 / 6%); border-bottom: 1px solid rgb(255 255 255 / 9%);
+  font-size: 0.62rem; color: #f5f5f7;
+}
+.adapt-app-bar b { margin-left: 0.2rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.adapt-app-bar span { margin-left: auto; font-size: 0.56rem; color: #7ee79b; white-space: nowrap; }
+.adapt-app-grid {
+  flex: 1; display: grid; gap: 0.42rem; padding: 0.5rem;
+  grid-template-columns: 1fr;
+}
+.adapt-device[data-mode="fold"] .adapt-app-grid { grid-template-columns: 3.4rem 1fr; }
+.adapt-device[data-mode="pad"] .adapt-app-grid { grid-template-columns: 3.4rem 1fr 4.4rem; }
+.adapt-side, .adapt-extra { display: none; }
+.adapt-device[data-mode="fold"] .adapt-side,
+.adapt-device[data-mode="pad"] .adapt-side {
+  display: flex; flex-direction: column; gap: 0.28rem;
+  padding: 0.36rem; border-radius: 0.45rem; background: rgb(255 255 255 / 5%);
+  font-size: 0.58rem; color: #a8b4c8;
+}
+.adapt-side span:first-child { color: #64b5ff; font-weight: 600; }
+.adapt-device[data-mode="pad"] .adapt-extra {
+  display: flex; flex-direction: column; justify-content: center; gap: 0.2rem; text-align: center;
+  padding: 0.4rem; border-radius: 0.45rem;
+  background: rgb(41 151 255 / 12%); border: 1px solid rgb(41 151 255 / 32%);
+}
+.adapt-extra b { font-size: 0.6rem; color: #ffffff; }
+.adapt-extra small { font-size: 0.54rem; color: #9fc8ff; }
+.adapt-main { display: flex; flex-direction: column; gap: 0.42rem; }
+.adapt-card-hi {
+  flex: 1; padding: 0.55rem; border-radius: 0.52rem;
+  background: rgb(48 209 88 / 12%); border: 1px solid rgb(48 209 88 / 38%);
+  display: flex; flex-direction: column; justify-content: center; gap: 0.22rem; text-align: center;
+}
+.adapt-card-hi b { font-size: 0.68rem; color: #ffffff; line-height: 1.35; }
+.adapt-card-hi small { font-size: 0.58rem; color: #9de8b0; line-height: 1.4; }
+.adapt-bars { display: grid; gap: 0.28rem; }
+.adapt-bars i { display: block; height: 0.38rem; border-radius: 999px; background: rgb(255 255 255 / 14%); }
+.adapt-bars i.s { width: 65%; }
 @media (max-width: 60rem) { .compare-grid { grid-template-columns: 1fr; } .adapt-device[data-mode="pad"] { width: 100%; max-width: 18rem; } }
 
 /* ================= 4b. 直接选本机文件或图片当附件（独立大章） ================= */
@@ -857,9 +893,16 @@ code {
 .md-win.desktop .md-win-body { min-height: 15.5rem; }
 .md-win-body img {
   max-height: 14.4rem; width: auto; max-width: 100%; border-radius: 0.5rem;
-  transition: transform 0.55s var(--ease);
+  transition: opacity 0.35s var(--ease), transform 0.45s var(--ease);
 }
-.multi-desk.rotated .md-win.mobile .md-win-body img { transform: rotate(-90deg) scale(0.76); }
+/* 真·横竖屏窗口比例变形：不再歪斜旋转图片，而是将工作台重排为宽幅横屏卡片 */
+.multi-desk.rotated .md-canvas {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.multi-desk.rotated .md-win.desktop { grid-column: span 2; }
+.multi-desk.rotated .md-win-body { min-height: 11.5rem; }
+.multi-desk.rotated .md-win-body img { max-height: 12.5rem; }
 .md-win-foot {
   display: flex; align-items: center; justify-content: space-between; gap: 0.4rem;
   padding: 0.42rem 0.65rem; font-size: 0.69rem; color: #9ea6b8;
@@ -1011,32 +1054,70 @@ code {
 .periph-meta { font-size: 0.74rem; color: #9ea6b8; }
 .periph-meta.ok { color: var(--green); font-weight: 600; }
 .cam-viewfinder {
-  position: relative; flex: 1; min-height: 9.5rem; border-radius: var(--r-md); overflow: hidden;
+  position: relative; flex: 1; min-height: 10.6rem; border-radius: var(--r-md); overflow: hidden;
   border: 1px solid rgb(255 255 255 / 14%);
   background:
-    radial-gradient(60% 60% at 50% 42%, rgb(41 151 255 / 26%), transparent 65%),
-    radial-gradient(45% 45% at 75% 75%, rgb(48 209 88 / 16%), transparent 65%),
-    linear-gradient(145deg, #1b2434, #0d111a 75%);
+    radial-gradient(50% 60% at 52% 40%, rgb(68 158 255 / 34%), transparent 68%),
+    radial-gradient(45% 45% at 78% 78%, rgb(48 209 88 / 20%), transparent 65%),
+    linear-gradient(150deg, #1d293e, #0c1018 78%);
   display: grid; place-items: center;
 }
+.vf-hud-top {
+  position: absolute; top: 0.45rem; left: 0.55rem; right: 0.55rem; z-index: 3;
+  display: flex; justify-content: space-between; font: 600 0.62rem var(--mono); color: rgb(255 255 255 / 78%);
+}
+.vf-bokeh {
+  position: absolute; border-radius: 50%; filter: blur(18px); pointer-events: none;
+}
+.vf-bokeh.a { width: 5.5rem; height: 5.5rem; left: 10%; top: 18%; background: rgb(41 151 255 / 26%); }
+.vf-bokeh.b { width: 4.5rem; height: 4.5rem; right: 12%; bottom: 16%; background: rgb(255 180 64 / 18%); }
+.vf-subject {
+  position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 0.25rem;
+  opacity: 0.55; margin-top: 0.85rem;
+}
+.vf-subject i { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: linear-gradient(180deg, #d8e4f8, #7b93b8); }
+.vf-subject b { width: 4.8rem; height: 2.3rem; border-radius: 2.4rem 2.4rem 0.6rem 0.6rem; background: linear-gradient(180deg, #8aa0c2, #2b384e); }
 .vf-grid {
-  position: absolute; inset: 0; pointer-events: none;
+  position: absolute; inset: 0; pointer-events: none; z-index: 2;
   background-image:
     linear-gradient(to right, rgb(255 255 255 / 8%) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(255 255 255 / 8%) 1px, transparent 1px);
   background-size: 33.33% 33.33%;
 }
 .vf-focus {
-  width: 4.5rem; height: 4.5rem; border-radius: 0.9rem;
-  border: 2px solid rgb(255 214 10 / 78%);
-  box-shadow: 0 0 24px rgb(255 214 10 / 25%);
+  position: absolute; z-index: 3; width: 4.4rem; height: 4.4rem; border-radius: 0.85rem;
+  border: 2px solid rgb(255 214 10 / 82%);
+  box-shadow: 0 0 24px rgb(255 214 10 / 28%);
 }
 .vf-label {
-  position: absolute; bottom: 0.6rem; left: 50%; transform: translateX(-50%); white-space: nowrap;
-  padding: 0.22rem 0.62rem; border-radius: 999px;
-  background: rgb(0 0 0 / 56%); color: #e2e6ef; font-size: 0.68rem;
-  border: 1px solid rgb(255 255 255 / 12%);
+  position: absolute; bottom: 0.55rem; left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 3;
+  padding: 0.2rem 0.62rem; border-radius: 999px;
+  background: rgb(0 0 0 / 60%); color: #e2e6ef; font-size: 0.66rem;
+  border: 1px solid rgb(255 255 255 / 14%);
 }
+.mac-meeting-preview {
+  overflow: hidden; border-radius: var(--r-md); border: 1px solid var(--line-strong);
+  background: linear-gradient(155deg, #162235, #0c111b 75%);
+}
+.mmp-feed {
+  position: relative; height: 6.4rem; display: flex; flex-direction: column;
+  align-items: center; justify-content: flex-end; overflow: hidden;
+}
+.mmp-badge {
+  position: absolute; top: 0.45rem; left: 0.55rem; display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.16rem 0.52rem; border-radius: 999px;
+  background: rgb(0 0 0 / 56%); color: #e8ecf5; font-size: 0.64rem; font-weight: 560;
+}
+.mmp-badge .dot { width: 0.36rem; height: 0.36rem; }
+.mmp-avatar { display: flex; flex-direction: column; align-items: center; gap: 0.18rem; opacity: 0.7; }
+.mmp-avatar i { width: 1.85rem; height: 1.85rem; border-radius: 50%; background: linear-gradient(180deg, #e4ecf8, #8aa2c6); }
+.mmp-avatar b { width: 4.2rem; height: 2rem; border-radius: 2rem 2rem 0 0; background: linear-gradient(180deg, #7f96ba, #2c3a50); }
+.mmp-meter {
+  position: absolute; right: 0.55rem; bottom: 0.45rem; display: flex; align-items: center; gap: 0.35rem;
+  padding: 0.16rem 0.5rem; border-radius: 999px; background: rgb(0 0 0 / 55%);
+  font-size: 0.6rem; color: #9de8b0;
+}
+.mmp-meter i { display: block; width: 2rem; height: 4px; border-radius: 999px; background: linear-gradient(90deg, #30d158 72%, rgb(255 255 255 / 22%) 72%); }
 .mic-strip {
   display: flex; align-items: center; justify-content: center; gap: 0.65rem;
   padding: 0.58rem 0.85rem; border-radius: 999px;
@@ -1286,6 +1367,31 @@ code {
   animation: pipBob 3.6s ease-in-out infinite;
 }
 @keyframes pipBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.rb-mini-screens {
+  margin-top: auto; display: flex; align-items: flex-end; gap: 0.5rem;
+  padding: 0.72rem; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--bg-card);
+}
+.rb-mini-screens button {
+  flex: 1; height: 2.6rem; border-radius: 0.42rem; border: 1px solid var(--line-strong);
+  background: var(--bg-elev); color: var(--muted); font-size: 0.72rem; font-weight: 560; cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+.rb-mini-screens button.tall { flex: 0.72; height: 3.1rem; }
+.rb-mini-screens button.active {
+  border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 640;
+}
+.rb-sync-bar {
+  margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem;
+  padding: 0.78rem 0.9rem; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--bg-card);
+  font-size: 0.76rem; color: var(--dim);
+}
+.rb-pill {
+  padding: 0.22rem 0.58rem; border-radius: 999px;
+  background: var(--bg-elev); border: 1px solid var(--line-strong); color: var(--ink-soft); font-weight: 560;
+}
+.rb-pill.ok { background: var(--green-soft); border-color: rgb(48 209 88 / 38%); color: var(--green); }
+.rb-pill.lock { background: var(--accent-soft); border-color: rgb(41 151 255 / 38%); color: var(--accent); }
+.rb-demo.awake { border-color: rgb(48 209 88 / 45%); background: var(--green-soft); color: var(--green); }
 @media (max-width: 58rem) { .remote-bento { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 36rem) { .remote-bento { grid-template-columns: 1fr; } }
 
@@ -1358,6 +1464,20 @@ code {
   background: #050507; color: #f5f5f7; border: 1px solid rgb(255 255 255 / 16%);
   font-size: 0.78rem; font-weight: 560;
 }
+.loc-map-frame { position: relative; }
+.loc-map-frame img { transition: opacity 0.35s var(--ease); }
+.loc-map-frame.switching img { opacity: 0.45; }
+.loc-live-tag {
+  position: absolute; left: 0.85rem; bottom: 0.85rem; z-index: 2;
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.34rem 0.78rem; border-radius: 999px;
+  background: rgb(8 10 15 / 82%); border: 1px solid rgb(255 255 255 / 18%);
+  backdrop-filter: blur(12px); color: #f5f5f7; font: 560 0.74rem var(--mono);
+}
+.loc-live-tag .dot { width: 0.4rem; height: 0.4rem; }
+@media (max-width: 38rem) {
+  .loc-live-tag { left: 0.55rem; bottom: 0.55rem; padding: 0.24rem 0.6rem; font-size: 0.64rem; }
+}
 .island-pill .dot { width: 0.42rem; height: 0.42rem; }
 @media (max-width: 56rem) { .loc-stage { grid-template-columns: 1fr; } }
 
@@ -1403,22 +1523,35 @@ code {
   background: rgb(255 69 58 / 18%); color: #ff8e88;
   border-bottom-color: rgb(255 69 58 / 38%);
 }
-.sp-page { position: relative; padding: 1.05rem; min-height: 12.2rem; display: grid; gap: 0.7rem; align-content: start; }
-.sp-article { display: grid; gap: 0.58rem; }
-.sp-title { font-size: 0.98rem; font-weight: 650; color: #f5f5f7; }
-.sp-line { height: 0.58rem; border-radius: 999px; background: rgb(255 255 255 / 12%); }
-.sp-line.short { width: 62%; }
-.sp-line.mid { width: 78%; }
+.sp-page { position: relative; padding: 1rem; min-height: 12.6rem; display: grid; gap: 0.65rem; align-content: start; }
+.sp-news-card {
+  display: flex; align-items: flex-start; gap: 0.72rem;
+  padding: 0.78rem 0.86rem; border-radius: 0.72rem;
+  background: rgb(255 255 255 / 5%); border: 1px solid rgb(255 255 255 / 10%);
+}
+.sp-news-card.compact { padding: 0.62rem 0.86rem; background: rgb(48 209 88 / 9%); border-color: rgb(48 209 88 / 26%); }
+.sp-news-thumb {
+  width: 2.5rem; height: 2.5rem; border-radius: 0.58rem; flex: none;
+  display: grid; place-items: center; font-size: 1.15rem;
+  background: linear-gradient(145deg, rgb(41 151 255 / 26%), rgb(41 151 255 / 10%));
+}
+.sp-news-thumb.g { width: 2.1rem; height: 2.1rem; font-size: 1rem; background: rgb(48 209 88 / 22%); }
+.sp-news-copy { display: grid; gap: 0.2rem; min-width: 0; }
+.sp-title { font-size: 0.9rem; font-weight: 640; color: #f5f5f7; line-height: 1.35; }
+.sp-sub-title { font-size: 0.82rem; font-weight: 620; color: #9de8b0; }
+.sp-news-copy p { font-size: 0.75rem; color: #b2bac9; line-height: 1.48; }
+.sp-news-meta { display: flex; gap: 0.5rem; margin-top: 0.14rem; font-size: 0.66rem; color: #7e889b; }
 .sp-ad-splash, .sp-ad-popup { display: none; }
+.shield-demo.ad-exposed .sp-news-card.compact { display: none; }
 .shield-demo.ad-exposed .sp-ad-splash {
   display: grid; place-items: center; padding: 0.78rem 0.9rem; border-radius: 0.65rem;
   background: linear-gradient(120deg, rgb(255 159 10 / 28%), rgb(255 69 58 / 28%));
-  border: 1px dashed rgb(255 159 10 / 68%); color: #ffd6a1; font-size: 0.8rem; font-weight: 640;
+  border: 1px dashed rgb(255 159 10 / 68%); color: #ffd6a1; font-size: 0.78rem; font-weight: 640;
 }
 .shield-demo.ad-exposed .sp-ad-popup {
   display: grid; gap: 0.16rem; padding: 0.72rem 0.88rem; border-radius: 0.65rem;
   background: rgb(255 69 58 / 20%); border: 1px solid rgb(255 69 58 / 55%);
-  color: #ffc5c2; font-size: 0.76rem;
+  color: #ffc5c2; font-size: 0.75rem;
 }
 .shield-demo.ad-exposed .sp-ad-popup b { color: #ffffff; font-size: 0.8rem; }
 .shield-stats {
@@ -1430,15 +1563,22 @@ code {
 }
 .shield-stats b { display: block; font-size: 0.95rem; color: var(--ink); }
 .shield-stats span { display: block; margin-top: 0.15rem; font-size: 0.74rem; color: var(--muted); }
-/* Claude 防封号四维绿灯守护条 */
+/* 语音口头禅淡出提纯动画 */
+.voice-box .filler {
+  display: inline-block; transition: opacity 0.45s var(--ease), transform 0.45s var(--ease), background 0.35s;
+}
+.voice-box .filler.purged { opacity: 0.42; transform: scale(0.95); }
+.voice-box.clean .v-text { transition: opacity 0.45s var(--ease), transform 0.45s var(--ease); }
+.voice-box.clean.animating .v-text { opacity: 0; transform: translateY(4px); }
+/* Claude 四维体检覆盖项（中性青蓝，避免与实拍 76 分产生视觉冲突） */
 .cleanup-visual { display: grid; gap: 0.8rem; }
 .guard-strip {
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem;
 }
 .guard-strip span {
   padding: 0.46rem 0.5rem; border-radius: var(--r-sm); text-align: center;
-  border: 1px solid rgb(48 209 88 / 38%); background: var(--green-soft);
-  font-size: 0.75rem; font-weight: 600; color: var(--green); white-space: nowrap;
+  border: 1px solid rgb(41 151 255 / 34%); background: var(--accent-soft);
+  font-size: 0.75rem; font-weight: 600; color: var(--accent); white-space: nowrap;
 }
 .clean-compare { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.4rem; }
 .clean-col { padding: 1.15rem 1.25rem; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--bg-elev); }
@@ -1854,7 +1994,7 @@ code {
 
       <div class="theater reveal">
         <div class="theater-screen" id="theater-screen">
-          <video id="theater-video" muted playsinline preload="none" poster="./assets/demos/hero-tour.webp" width="1440" height="922" aria-label="InRegion 功能演示视频"></video>
+          <video id="theater-video" muted playsinline preload="none" poster="./assets/demos/demo-single.webp" width="1440" height="922" aria-label="InRegion 功能演示视频"></video>
           <div class="stage-bar">
             <button class="stage-btn" id="theater-toggle" type="button" aria-label="暂停演示"><span>暂停</span></button>
             <button class="stage-btn" type="button" data-expand-video="theater-video" aria-label="全屏查看当前演示">
@@ -1869,28 +2009,28 @@ code {
 
         <div class="theater-tabs" role="tablist" aria-label="演示场景切换">
           <button class="demo-tab" type="button" role="tab" aria-selected="true"
-            data-src="./assets/demos/hero-tour.mp4" data-poster="./assets/demos/hero-tour.webp">
-            <span class="idx">01 / 全局总览</span>
-            <b>一个首页管全部</b>
-            <span>在线设备、链式代理、定位与广告拦截一屏掌控</span>
+            data-src="./assets/demos/demo-single.mp4" data-poster="./assets/demos/demo-single.webp">
+            <span class="idx">01 / 单应用远控</span>
+            <b>会话模式秒切换</b>
+            <span>单应用、原始桌面与 AI 模式同一窗口随切</span>
           </button>
           <button class="demo-tab" type="button" role="tab" aria-selected="false"
             data-src="./assets/demos/demo-remote.mp4" data-poster="./assets/demos/demo-remote.webp">
-            <span class="idx">02 / 远程控制</span>
-            <b>跨设备秒连</b>
-            <span>电脑、平板、手机统一列表，点一下直达</span>
+            <span class="idx">02 / 跨设备直连</span>
+            <b>点一下直达会话</b>
+            <span>电脑、平板、手机统一列表，点击即开远控</span>
           </button>
           <button class="demo-tab" type="button" role="tab" aria-selected="false"
             data-src="./assets/demos/demo-network.mp4" data-poster="./assets/demos/demo-network.webp">
-            <span class="idx">03 / 分流与清理</span>
-            <b>智能分流与环境体检</b>
-            <span>按应用锁线路、管理订阅与安全清理缓存</span>
+            <span class="idx">03 / 分流与链式代理</span>
+            <b>锁死出口防串网</b>
+            <span>代理链中转、应用分流规则与安全清理连贯衔接</span>
           </button>
           <button class="demo-tab" type="button" role="tab" aria-selected="false"
             data-src="./assets/demos/demo-location.mp4" data-poster="./assets/demos/demo-location.webp">
             <span class="idx">04 / 虚拟定位</span>
-            <b>地图指哪就定哪</b>
-            <span>对齐出口城市，常用坐标一键收藏或还原</span>
+            <b>跨城切换实时飞跃</b>
+            <span>东京、新加坡、旧金山一键对齐并随时还原</span>
           </button>
         </div>
       </div>
@@ -1914,7 +2054,7 @@ code {
               <button type="button" data-cmp-jump="84">看传统桌面</button>
             </div>
           </div>
-          <div class="compare-stage" id="cmp-stage" style="--split: 50%;">
+          <div class="compare-stage" id="cmp-stage" style="--split: 34%;">
             <div class="cmp-pane cmp-before" aria-hidden="true">
               <div class="cmp-phone before">
                 <div class="cmp-phone-notch"></div>
@@ -1959,7 +2099,7 @@ code {
             <span class="cmp-label left">传统整屏远控</span>
             <span class="cmp-label right">InRegion 单应用模式</span>
             <div class="cmp-handle" aria-hidden="true"></div>
-            <input class="cmp-range" id="cmp-range" type="range" min="8" max="92" value="50" aria-label="拖动对比传统远控与单应用模式" />
+            <input class="cmp-range" id="cmp-range" type="range" min="8" max="92" value="34" aria-label="拖动对比传统远控与单应用模式" />
           </div>
         </div>
 
@@ -1974,9 +2114,28 @@ code {
           </div>
           <div class="adapt-stage">
             <div class="adapt-device" id="adapt-device" data-mode="phone">
-              <div class="adapt-fill">
-                <b id="adapt-title">iPhone 竖屏</b>
-                <span id="adapt-desc">自动贴合窄长比例，铺满单窗口</span>
+              <div class="adapt-app">
+                <div class="adapt-app-bar">
+                  <i class="dot-mac r"></i><i class="dot-mac y"></i><i class="dot-mac g"></i>
+                  <b id="adapt-title">iPhone 竖屏</b>
+                  <span>0 黑边</span>
+                </div>
+                <div class="adapt-app-grid">
+                  <div class="adapt-side">
+                    <span>会话</span><span>文件</span><span>分流</span>
+                  </div>
+                  <div class="adapt-main">
+                    <div class="adapt-card-hi">
+                      <b>当前工作窗口自动铺满</b>
+                      <small id="adapt-desc">自动贴合窄长比例，铺满单窗口</small>
+                    </div>
+                    <div class="adapt-bars"><i></i><i class="s"></i></div>
+                  </div>
+                  <div class="adapt-extra">
+                    <b>侧边参考栏</b>
+                    <small>大屏自动展开</small>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -2145,10 +2304,10 @@ code {
               <span>14ms</span>
             </div>
             <div class="md-win-body">
-              <img src="./assets/screens/android-home.webp" alt="主控屏幕内的 Android 真机比例小窗" width="720" height="1600" loading="lazy" />
+              <img src="./assets/screens/android-home.webp" data-portrait-src="./assets/screens/android-home.webp" data-landscape-src="./assets/screens/android-tablet.webp" alt="主控屏幕内的 Android 真机比例小窗" width="720" height="1600" loading="lazy" />
             </div>
             <div class="md-win-foot">
-              <span>支持远程桌面</span>
+              <span class="md-win-mode-label">支持远程桌面</span>
               <em class="green">直控</em>
             </div>
           </button>
@@ -2259,6 +2418,10 @@ code {
             <span class="periph-meta">手机采集端</span>
           </div>
           <div class="cam-viewfinder" aria-hidden="true">
+            <div class="vf-hud-top"><span>1×</span><span>HDR</span><span>AF-C</span></div>
+            <div class="vf-bokeh a"></div>
+            <div class="vf-bokeh b"></div>
+            <div class="vf-subject"><i></i><b></b></div>
             <div class="vf-grid"></div>
             <div class="vf-focus"></div>
             <div class="vf-label">后置 / 前置高清镜头自由切</div>
@@ -2288,6 +2451,13 @@ code {
               <b>Mac · 视频会议 / 录制端</b>
             </div>
             <span class="periph-meta ok">已连接</span>
+          </div>
+          <div class="mac-meeting-preview" aria-hidden="true">
+            <div class="mmp-feed">
+              <span class="mmp-badge"><i class="dot"></i>来源：我的 iPhone 镜头</span>
+              <div class="mmp-avatar"><i></i><b></b></div>
+              <div class="mmp-meter"><span>降噪电平</span><i></i></div>
+            </div>
           </div>
           <div class="mac-device-list">
             <div class="mac-device-row">
@@ -2488,21 +2658,38 @@ code {
         <article class="rb-card">
           <h3>锁屏解锁与远程唤醒</h3>
           <p>电脑休眠了？在同一网络一键唤醒开机，配合安全验证直接解锁进入工作桌面。</p>
+          <div class="rb-demo" id="wol-box">
+            <span id="wol-text">主机休眠中 · 等待唤醒</span>
+            <button class="btn btn-ghost" type="button" id="wol-toggle" style="min-height:2rem;padding:0 0.85rem;font-size:0.78rem;">试一下唤醒</button>
+          </div>
         </article>
 
         <article class="rb-card">
           <h3>多显示器一键切换</h3>
           <p>家里双屏、公司三屏，手机上轻点就能在各块屏幕间顺滑切换，或单独放大一个应用窗口。</p>
+          <div class="rb-mini-screens" role="group" aria-label="模拟切换显示器">
+            <button type="button" class="active" data-mon="1">主屏 1</button>
+            <button type="button" data-mon="2">副屏 2</button>
+            <button type="button" class="tall" data-mon="3">竖屏 3</button>
+          </div>
         </article>
 
         <article class="rb-card">
           <h3>剪贴板秒传 &amp; 电脑通知转发</h3>
           <p>这边复制一段代码或图片，那边直接粘贴；电脑的重要通知也能第一时间送到你手机上。</p>
+          <div class="rb-sync-bar" aria-hidden="true">
+            <span class="rb-pill">已复制 · 1 行文本</span>
+            <i>→</i>
+            <span class="rb-pill ok">远端已可粘贴</span>
+          </div>
         </article>
 
         <article class="rb-card">
           <h3>外接键鼠 &amp; 单向控制防反控</h3>
           <p>平板接上键盘鼠标秒变笔记本；你正在控制对方时，对方不能反过来控制你的屏幕，更安心。</p>
+          <div class="rb-sync-bar" aria-hidden="true">
+            <span class="rb-pill lock">🔒 单向主控 · 已阻止反控</span>
+          </div>
         </article>
       </div>
     </section>
@@ -2561,13 +2748,14 @@ code {
       </div>
 
       <div class="loc-stage reveal">
-        <figure class="shot-card">
-          <img src="./assets/screens/mac-location-dark.webp" alt="InRegion Mac 深色高清虚拟定位地图" width="1440" height="902" loading="lazy" />
+        <figure class="shot-card loc-map-frame">
+          <img id="loc-map-img" src="./assets/screens/loc-tokyo.webp" alt="InRegion Mac 深色高清虚拟定位地图 — 东京站" width="1440" height="902" loading="lazy" />
+          <div class="loc-live-tag" aria-hidden="true"><i class="dot"></i><span id="loc-map-badge">东京站 · 35.6762, 139.6503</span></div>
         </figure>
 
         <div class="loc-panel">
           <div class="island-pill"><i class="dot" aria-hidden="true"></i><span id="loc-island-text">正在模拟 · 东京站</span></div>
-          <p style="font-size:0.88rem;color:var(--muted);">点选常用城市，预览坐标、时区与出口城市对齐状态：</p>
+          <p style="font-size:0.88rem;color:var(--muted);">点选常用城市，真实地图、坐标、时区与灵动岛同步切换：</p>
           <div class="city-pills" role="group" aria-label="切换模拟城市">
             <button class="city-pill" type="button" aria-pressed="true" data-city="tokyo">东京</button>
             <button class="city-pill" type="button" aria-pressed="false" data-city="sg">新加坡</button>
@@ -2608,22 +2796,30 @@ code {
           <div class="shield-preview">
             <div class="sp-banner ok" id="shield-banner">✓ 已拦截开屏广告 · 网页弹窗 · 后台追踪器</div>
             <div class="sp-page">
-              <div class="sp-ad-splash" aria-hidden="true">5s 开屏推广广告 · 点击跳转下载</div>
-              <div class="sp-article">
-                <div class="sp-title">清爽干净的阅读与浏览界面</div>
-                <div class="sp-line"></div>
-                <div class="sp-line short"></div>
-                <div class="sp-line"></div>
-                <div class="sp-line mid"></div>
-              </div>
+              <div class="sp-ad-splash" aria-hidden="true">5s 开屏推广广告 · 点击跳转下载 · 跳过(5)</div>
+              <article class="sp-news-card">
+                <div class="sp-news-thumb" aria-hidden="true">📰</div>
+                <div class="sp-news-copy">
+                  <div class="sp-title">清晨科技速递：移动端生产力新体验</div>
+                  <p>没有闪烁横幅与自动跳页，正文排版清爽利落，打开网页瞬间就进入阅读状态。</p>
+                  <div class="sp-news-meta"><span>纯净阅读</span><span>3 分钟读完</span></div>
+                </div>
+              </article>
+              <article class="sp-news-card compact">
+                <div class="sp-news-thumb g" aria-hidden="true">🛡</div>
+                <div class="sp-news-copy">
+                  <div class="sp-sub-title">已拦截 14 个隐藏追踪请求</div>
+                  <p>网站无法再悄悄拼凑你的跨站浏览画像。</p>
+                </div>
+              </article>
               <div class="sp-ad-popup" aria-hidden="true">
-                <b>悬浮推广弹窗</b>
-                <span>检测到 3 个跨站追踪脚本正在读取信息</span>
+                <b>悬浮推广弹窗 · 立即下载 XX 助手</b>
+                <span>检测到 3 个跨站追踪脚本正在读取设备信息</span>
               </div>
             </div>
           </div>
           <div class="shield-stats">
-            <div><b>1,284 次</b><span>今日拦截</span></div>
+            <div><b id="shield-stat-count">1,284 次</b><span id="shield-stat-label">今日拦截</span></div>
             <div><b>增强防泄漏</b><span>已开启</span></div>
             <div><b>应用锁</b><span>面容 / 指纹</span></div>
           </div>
@@ -2650,11 +2846,11 @@ code {
           </div>
         </div>
         <div class="cleanup-visual">
-          <div class="guard-strip" aria-label="防封号四维守护状态">
-            <span>✓ 静态出口锁定</span>
-            <span>✓ 位置城市对齐</span>
-            <span>✓ 系统时区一致</span>
-            <span>✓ 残留痕迹已清</span>
+          <div class="guard-strip" aria-label="四维体检覆盖项">
+            <span>出口稳定性核验</span>
+            <span>位置城市核对</span>
+            <span>系统时区比对</span>
+            <span>残留痕迹可逆清理</span>
           </div>
           <figure class="shot-card">
             <img src="./assets/screens/mac-cleanup-dark.webp" alt="InRegion Mac 深色 Claude 清理与体检界面" width="1440" height="902" loading="lazy" />
@@ -2713,11 +2909,11 @@ code {
 
           <div class="engine-shots">
             <figure>
-              <img src="./assets/screens/mac-tailscale-dark.webp" alt="InRegion Mac 内置 Tailscale 设备列表" width="1200" height="1232" />
+              <img src="./assets/screens/mac-tailscale-dark.webp" alt="InRegion Mac 内置 Tailscale 设备列表" width="1200" height="714" />
               <figcaption>内置 Tailscale 核心 · 设备直连列表</figcaption>
             </figure>
             <figure>
-              <img src="./assets/screens/ios-chain-dark.webp" alt="InRegion 自研代理核心多级链式代理（香港中转到日本出口 64ms）" width="603" height="1311" />
+              <img src="./assets/screens/mac-chain-dark.webp" alt="InRegion Mac 自研代理核心多级链式代理（香港中转到日本出口 64ms）" width="1440" height="504" />
               <figcaption>自研代理核心 · 链式代理（香港中转 → 日本出口）</figcaption>
             </figure>
           </div>
