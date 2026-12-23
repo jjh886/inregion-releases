@@ -1,12 +1,12 @@
 {
-  "build" : 1080,
+  "build" : 1081,
   "exe" : {
-    "ed25519_sig" : "KFAjx1uLytqYS9jo8SUfa66f417zXRNKYNdulfeWkgqi49QcmOhnndueC\/r18CUfdgYWklu7vMq\/hvaAJim+Aw==",
-    "sha256" : "ee606fc86ed2099f0e062ff99ae29acb4b6fcdbfa7a10a0fae9f1b85eda720cb",
-    "size" : 62524051,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.982-b1080\/InRegion-Windows-x64-1.4.982-b1080.exe"
+    "ed25519_sig" : "bHDDhsNQClYMYnXu9zUmLiKTtqN\/W9+Gjrfm1kQP9ALjQaSPIaA41KUF3ryGT\/cEwR1+sTS5etUS6zu7IxSSCQ==",
+    "sha256" : "664705272d11f481a3773ad9830f37102e602c59b4a4cb4cc359c291904ab507",
+    "size" : 62555967,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.983-b1081\/InRegion-Windows-x64-1.4.983-b1081.exe"
   },
-  "notes" : "InRegion Windows 1.4.982 (1080)",
-  "pub_date" : "2026-12-23T15:31:58Z",
-  "version" : "1.4.982"
+  "notes" : "InRegion Windows 1.4.983 (1081)",
+  "pub_date" : "2026-12-23T16:02:05Z",
+  "version" : "1.4.983"
 }
