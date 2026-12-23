@@ -1,40 +1,37 @@
-# InRegion — 五端全原生远控、AI 会话控制台与防风控网络工具箱
+# InRegion — 掌控你的每一台设备，电脑、手机与 AI 一手搞定
 
-*Always where the policy says you should be.* · 永远身处政策允许之地。
+[官网主页](https://inregion.workova.top/) · [五端下载](https://inregion.workova.top/#download) · [上手指南](https://inregion.workova.top/guides/getting-started/) · [排障清单](https://inregion.workova.top/#skills)
 
-[官网主页](https://inregion.workova.top/) · [下载中心](https://inregion.workova.top/#download) · [上手指南](https://inregion.workova.top/guides/getting-started/) · [AI Skills](https://inregion.workova.top/#skills)
+## 覆盖全部五个平台
 
-## 一句话概述
+- **Mac**：Apple 芯片，macOS 26 及以上
+- **Windows**：Windows 10 / 11（64 位）
+- **iPhone / iPad**：26 及以上（作为被控端需 27 及以上）
+- **Android**：8.0 及以上（手机、折叠屏与平板）
+- **鸿蒙**：HarmonyOS 5.0 及以上（手机与平板）
 
-InRegion 是一款覆盖 **macOS、iOS / iPadOS、Windows、Android 与 HarmonyOS NEXT** 的五端全原生一体化客户端，底层共用同一套 **Rust 核心引擎与统一控制面**，把日常使用 AI 与跨设备协作绕不开的能力收进同一个应用：
+## 核心亮点
 
-- **全端远程控制**：QUIC BBR + TLS 1.3 mTLS + TCP 回退 + NAT 打洞 + WOL；20 轮位承诺 6 位动态配对码与精准防反控；桌面 HiDPI 虚拟屏、隐私黑屏自动回锁、断点续传文件管理、PTY/ConPTY 远程终端、防回环剪贴板、虚拟摄像头与虚拟麦克风。
-- **AI 会话控制台（Surfaces）**：跨五端实时操控本机与 Windows WSL 中的 **Codex**、**Claude Code**、**Antigravity** 及标准 **ACP** 编程会话，同步推理过程、代码补丁、终端输出与额度，支持追问、模型/强度切换、会话交接（Handoff）、端侧语音输入与审批。
-- **智能网络代理与分流**：自研 Rust 代理内核 `InRegionProxyEngine`，支持 SS2022、VMess、VLESS（Reality / Vision）、Trojan、Hysteria2、TUIC、SOCKS5 / HTTP 与内置 Tailscale / Headscale；受保护 AI 规则支持防泄漏固定出口（节点缺失时阻断绝不降级直连）；iOS 扩展走独立 `TunnelFFI` 严守 `< 35 MiB` 内存红线。
-- **系统级定位模拟**：地图中央固定大头针、十进制经纬度双向同步、中心点缩放、收藏与历史、离线城市检索；五端原生定位保持。
-- **Claude 防风控体检与清理**：一键体检出口地区稳定性、定位与时区一致性及 CLI 环境；Mac 端分类扫描并安全移至废纸篓清理缓存、日志、Cookie 与设备标识，不碰项目文件与 MCP 配置。
-- **零后端端到端加密同步**：无账号、无开发者后端；纯 Apple 走你自己的 iCloud，跨五端走你自己的 OneDrive / Google Drive（鸿蒙隐藏 Google Drive）或 P2P 直传，离机前统一经 `zstd + AES-256-GCM` 加密。
+- **手机端单应用模式（移动端最友好）**：用手机控 Mac 或 Windows 时，只把当前窗口铺满手机屏，告别反复缩放找按钮；自动贴合手机、折叠屏与平板比例，横竖旋转自然跟随。
+- **直接选本机文件或图片当附件**：在单应用模式与随身 AI 模式下，直接打开当前手机或电脑的相册与文件选取照片、截图或文档挂进远端窗口，无需先传到电脑再翻目录。
+- **一块主控大屏同时操控电脑、iPhone、iPad、安卓与鸿蒙**：电脑、iPhone / iPad（需系统 27+）、Android 与鸿蒙都能以独立窗口并排出现在主控屏幕上，横竖屏自动跟随。
+- **安卓远程桌面模式**：连上安卓手机直接展开独立多窗口电脑桌面，浏览器、文档与聊天窗口同屏并排，键鼠直控，手机本机照常息屏省电或刷别的应用，互不打扰（视机型系统能力开启）。
+- **远程摄像头 & 远程麦克风**：手机高清镜头与降噪收音秒变电脑随身外设，视频会议或听写立刻可用，用完自动恢复。
+- **免费原生语音输入**：直接调用系统原生语音识别，完全免费、录音零上传，自动过滤“嗯、啊、那个”等口头禅。
+- **远程终端 & 大文件断点续传**：手机上也能查日志跑命令；双栏大文件直传断网后直接接着传。
+- **随身 AI 模式**：出门在外像聊天一样继续指挥电脑（含 Windows 子系统）里的 **Codex、Claude Code、Antigravity**，实时看改动对比、语音派活贴截图、排队插话与关键操作手机审批。
+- **顺手远控细节**：隐私黑屏（断开自动回锁）、画中画悬浮小窗、锁屏解锁与远程唤醒、多显示器切换、剪贴板与通知转发、外接键鼠与单向控制防反控。
+- **应用分流（不怕 Claude 悄悄连到别的网络）**：微信、淘宝、B 站、银行 App 直连飞快；Claude、ChatGPT 锁定在指定海外专线里，波动断开时原地拦停等待，绝不会悄悄访问你的本地网络或其他线路。
+- **虚拟定位、广告过滤、隐私守护与 Claude 防风控清理**：地图指哪定哪对齐出口城市、关窗菜单栏/灵动岛常驻；默认拦广告与三档防泄漏；Mac 端支持一键体检、日常清缓存保登录态不伤项目，以及换号重置清旧指纹防关联（移至废纸篓可撤回，不伤谷歌与 GitHub）。
 
-## 技术规格
+## 自研统一网络内核
 
-- **支持系统**：macOS 26+（Apple Silicon）、iOS / iPadOS 26+、Windows 10 2004 / 11（x64）、Android 8.0+（ARM64）、HarmonyOS NEXT 5.0+（ARM64）。
-- **三层单源架构**：L1 唯一 Rust 工作区（`AppCore` / `ProxyEngine` / `RemoteEngine` / `FilterCore` / `SyncCore` / `Surfaces` / `Catalog` / `NetCommon`）· L2 UniFFI 0.29 + 零拷贝 C ABI + 无状态系统驱动 · L3 五端纯原生界面（SwiftUI / WinUI 3 / Jetpack Compose / ArkUI）。
-- **默认远控端口**：TCP & UDP `59420`，局域网 Bonjour 服务类型 `_inregion-remote._tcp`，ALPN `inregion-remote/1`。
-- **高敏数据边界**：私钥、登录密码、远控信任名单、Tailscale AuthKey、AppLock、生物识别、当前 GPS、AI 会话记录与本机清理记录严格留在本地，永不参与同步。
+- **内核级单通道双向接管**：打破操作系统只能运行一条网络隧道的限制，在同一条系统通道内完成精准流量调度与双向接管。
+- **全栈自研代理核心**：极低内存、超长续航、毫秒响应，精细到应用与域名的分流、多级链式代理、自建节点接入与断线自动熔断。
+- **原生内置 Tailscale 核心**：无需另装软件，支持自建控制端，日常加速与私人内网真正同时满速运行。
 
-## 常见问题
+## 隐私铁律
 
-### 出门在外远程控制电脑，还需要另外安装 Tailscale App 吗？
-不需要。InRegion 五端已内置唯一一套 Tailscale / Headscale 互联引擎（`tsnet`），远程控制、跨端同步与代理分流共用同一组网状态，无需额外安装独立客户端。
-
-### Windows、Android 和 HarmonyOS 与 Apple 端的功能有区别吗？
-核心业务全部由同一套 Rust 核心引擎驱动，桌面端（Windows 对齐 macOS）与移动端（Android / HarmonyOS 对齐 iOS）保持交互一致。仅平台专属生态按系统适配（例如非 Apple 端不展示 iCloud，鸿蒙隐藏 Google Drive）。
-
-### 开启「系统级定位模拟」后，出口 IP 也会改变吗？
-不会。定位模拟改变系统 GPS 信号，出口 IP 由网络代理决定。防风控应先在「网络 → 分流」绑定稳定固定节点，再在「定位」页将坐标对齐到相同城市，最后跑一次「Claude 环境体检」核对。
-
-### 远程桌面画面、密码或订阅配置会经过开发者服务器吗？
-不会。InRegion 没有账号系统也没有开发者后端。远控流量经 TLS 1.3 mTLS 在设备间直连（或经你自己的 Tailscale）；跨端同步在离机前统一用 `zstd + AES-256-GCM` 加密，存放在你自己名下的云盘或走局域网 P2P 直传。
-
-### 为什么 iPhone / iPad 无线安装后打不开或提示受限？
-请使用 Safari 打开下载页点击「一键无线安装 / 更新」；安装前开启「设置 → 隐私与安全性 → 开发者模式」，首次打开若提示受限，前往「设置 → 通用 → VPN 与设备管理」信任证书。
+- **不用账号，零上报，没有中间服务器**。
+- **本机加密后同步**：订阅、自建节点、链式代理、分流规则、收藏地点与广告名单（Apple 用 iCloud；跨平台用 OneDrive、Google Drive 或面对面扫码直传，鸿蒙不展示 Google Drive）。
+- **永不离开本机**：登录密码、应用锁、面容/指纹、已允许控制本机的信任设备名单、当前实时位置、AI 对话历史与本机清理记录。
