@@ -1,12 +1,12 @@
 {
-  "build" : 1085,
-  "notes" : "- test(core): 隔离不可写工作区用例并复用真实远控会话验证焦点\n- 修复单应用视口适配、窗口预览、终端回显及 Windows 盘符导航\n- feat(remote): 移动端一键切换鼠标\/触摸屏并仅在聚焦时显示键盘语音快捷图标\n- 将单应用选择移至主控端启动台，复用受信会话的应用、窗口与文件访问\n- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes\n- build: 一键重建五端原生客户端，校验鸿蒙版本并移除可生成二进制\n- fix(preview): 修复 Mac 弹窗和玻璃视图采集，校验五端 704 张组件图",
+  "build" : 1096,
+  "notes" : "- fix: 完成五端双契约绑定同步、UI文案对齐、焦点竞态及编译警告修复 (1.4.998)\n- Refactor view generation scripts to enhance functionality and maintainability\n- test(core): 隔离不可写工作区用例并复用真实远控会话验证焦点\n- 修复单应用视口适配、窗口预览、终端回显及 Windows 盘符导航\n- feat(remote): 移动端一键切换鼠标\/触摸屏并仅在聚焦时显示键盘语音快捷图标\n- 将单应用选择移至主控端启动台，复用受信会话的应用、窗口与文件访问\n- 修复受信设备的无人值守连接、Windows 单应用与 AI 文件通道及五端代理开关\n- chore: 更新版本号至1.4.977，调整IrInsetDivider以支持垂直方向\n- Refactor MacNetworkSettingsTab and MacRemoteMobileOverlayViews for improved UI responsiveness and error handling\n- style: enhance UI components and improve responsiveness\n- Refactor RuleEditorDialog and SubscriptionImportDialog for improved UI interactions\n- chore: clean up code structure and remove redundant changes",
   "pkg" : {
-    "ed25519_sig" : "paHYLu0h3Qen2cWARiBQx+5pPUKLDQ5nNJj6A406zTC58D7Kfp7UbhEhBJOHFyL+5nau5chgN7Fdwmpc0iu7Dw==",
-    "sha256" : "a2efe498c4607e6a44e216ea5ebac08248f32921b51a2a4833d9868001186dda",
-    "size" : 58673748,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.987-b1085\/InRegion-1.4.987-b1085.pkg"
+    "ed25519_sig" : "CJhPHQ7MVzRHM4VrS7bv6A9fB2DKA8z235YhNE0IKeU5cV55WAOqsY53mCiea++xa8ccQOIt6xPTNSx5a3NEDA==",
+    "sha256" : "81074e4a85ecc8cf8c30f46345fcdf4e84a0aac7ff222ef8088f4b69062f618d",
+    "size" : 58829846,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.998-b1096\/InRegion-1.4.998-b1096.pkg"
   },
-  "pub_date" : "2026-12-23T17:27:22Z",
-  "version" : "1.4.987"
+  "pub_date" : "2026-12-23T20:36:12Z",
+  "version" : "1.4.998"
 }
