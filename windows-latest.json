@@ -1,12 +1,12 @@
 {
-  "build" : 1112,
+  "build" : 1116,
   "exe" : {
-    "ed25519_sig" : "ckeEPiIVoa37uRlneXicRjiuXKQ1yFjm9eElJVVsTbI9HiXCd75imIKvFNHUE3VkflH1VwB0tSdB\/yeXsXFaDw==",
-    "sha256" : "1c2ee7b30b75bc5eb4976cbf17fbd163e61bc692935ef1b87673d89b66329d8b",
-    "size" : 62654158,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.1014-b1112\/InRegion-Windows-x64-1.4.1014-b1112.exe"
+    "ed25519_sig" : "kd65oe9FjQf\/lpvsm80+y7141Eirsxu59Oebk\/aZtVIOKiNtUb\/QmfLPTyWAM4U3iAPwvUgU+SsP2XqJD1grCw==",
+    "sha256" : "f1165de1ffd437199b98068609d8e8918a6676e88f6434b385f38c2b00ce62b6",
+    "size" : 62625981,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.1018-b1116\/InRegion-Windows-x64-1.4.1018-b1116.exe"
   },
-  "notes" : "InRegion Windows 1.4.1014 (1112)",
-  "pub_date" : "2026-12-24T12:41:57Z",
-  "version" : "1.4.1014"
+  "notes" : "InRegion Windows 1.4.1018 (1116)",
+  "pub_date" : "2026-12-24T13:57:03Z",
+  "version" : "1.4.1018"
 }
