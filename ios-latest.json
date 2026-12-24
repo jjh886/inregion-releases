@@ -1,13 +1,13 @@
 {
-  "build" : 1110,
+  "build" : 1112,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "32bf26c805f8296131cff2380c1a2800beb6064eca63532e861fc9d6a87f1ef7",
-    "size" : 43431098,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1012-b1110\/InRegion-iOS-1.4.1012-b1110.ipa"
+    "sha256" : "b3a06598cfe90af9aed84121260b3e8191b2bfdfbd7ffb5491018525cf4663ef",
+    "size" : 43434903,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1014-b1112\/InRegion-iOS-1.4.1014-b1112.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- fix(windows): 修复 HostManagementDialog 引用不存在的 ButtonKind.Ghost 导致 Release 编译失败 (1.4.1012)\n- chore: 清理跨端冗余与低价值自动化测试、提速管线，修复设备外壳图片与跨端遗留问题 (1.4.1011)\n- fix: 修复 Windows 移动壳编译与锁回调、统一平板外壳坐标与设备匹配、完善鸿蒙解码清理并收拢本地工程脚手架 (1.4.1009)\n- fix: 统一 iOS\/Android\/HarmonyOS 顶栏设置按钮位置与尺寸，修复远控关键帧、设备外壳及焦点竞态 (1.4.1007)\n- fix: 修复五端卡片套卡片与弹窗嵌套、统一更新按钮与增强推荐档位、修复 iOS 在线模块代理路径及 Windows 移动远控壳优化 (1.4.1003)\n- fix: 修复双标题开关\/按钮高度\/弹窗裁切\/清理排版、彻底移除常用应用预设规则及跨端缺陷与警告 (1.4.1001)\n- fix: 完成五端双契约绑定同步、UI文案对齐、焦点竞态及编译警告修复 (1.4.998)\n- Refactor view generation scripts to enhance functionality and maintainability\n- test(core): 隔离不可写工作区用例并复用真实远控会话验证焦点\n- 修复单应用视口适配、窗口预览、终端回显及 Windows 盘符导航\n- feat(remote): 移动端一键切换鼠标\/触摸屏并仅在聚焦时显示键盘语音快捷图标\n- 将单应用选择移至主控端启动台，复用受信会话的应用、窗口与文件访问",
-  "pub_date" : "2026-12-24T10:12:40Z",
-  "version" : "1.4.1012"
+  "notes" : "- fix: 更新配对码验证提示文本，避免使用“零知识验证”表述\n- Add tests for resolving flagship device models and ensure unique profile IDs\n- fix(windows): 修复 HostManagementDialog 引用不存在的 ButtonKind.Ghost 导致 Release 编译失败 (1.4.1012)\n- chore: 清理跨端冗余与低价值自动化测试、提速管线，修复设备外壳图片与跨端遗留问题 (1.4.1011)\n- fix: 修复 Windows 移动壳编译与锁回调、统一平板外壳坐标与设备匹配、完善鸿蒙解码清理并收拢本地工程脚手架 (1.4.1009)\n- fix: 统一 iOS\/Android\/HarmonyOS 顶栏设置按钮位置与尺寸，修复远控关键帧、设备外壳及焦点竞态 (1.4.1007)\n- fix: 修复五端卡片套卡片与弹窗嵌套、统一更新按钮与增强推荐档位、修复 iOS 在线模块代理路径及 Windows 移动远控壳优化 (1.4.1003)\n- fix: 修复双标题开关\/按钮高度\/弹窗裁切\/清理排版、彻底移除常用应用预设规则及跨端缺陷与警告 (1.4.1001)\n- fix: 完成五端双契约绑定同步、UI文案对齐、焦点竞态及编译警告修复 (1.4.998)\n- Refactor view generation scripts to enhance functionality and maintainability\n- test(core): 隔离不可写工作区用例并复用真实远控会话验证焦点\n- 修复单应用视口适配、窗口预览、终端回显及 Windows 盘符导航",
+  "pub_date" : "2026-12-24T12:38:55Z",
+  "version" : "1.4.1014"
 }
