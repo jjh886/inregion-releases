@@ -1,12 +1,12 @@
 {
-  "build" : 1122,
-  "notes" : "- fix(cross-platform): 全面对齐三端界面交互并修复多端功能缺陷 (1.4.1024)\n- feat: Enhance IrSettingRow and related components\n- Refactor RemoteVoiceInputEngine to prevent unnecessary state updates; update version numbers in xcconfig; enhance Android development plan documentation; clarify cross-platform architecture details; clean up platform debt in development plans; improve memory management in iOS driver; ensure proper advertisement refresh in network coordinator; add memory cache clearing in iOS application icons; enhance Rust host transport handling; improve relay server logging for loopback connections; refine keyboard event handling to allow force quit; optimize video view layout updates in macOS.\n- fix: 更新配对码验证提示文本，避免使用“零知识验证”表述\n- Add tests for resolving flagship device models and ensure unique profile IDs\n- fix(windows): 修复 HostManagementDialog 引用不存在的 ButtonKind.Ghost 导致 Release 编译失败 (1.4.1012)\n- chore: 清理跨端冗余与低价值自动化测试、提速管线，修复设备外壳图片与跨端遗留问题 (1.4.1011)\n- fix: 修复 Windows 移动壳编译与锁回调、统一平板外壳坐标与设备匹配、完善鸿蒙解码清理并收拢本地工程脚手架 (1.4.1009)\n- fix: 统一 iOS\/Android\/HarmonyOS 顶栏设置按钮位置与尺寸，修复远控关键帧、设备外壳及焦点竞态 (1.4.1007)\n- fix: 修复五端卡片套卡片与弹窗嵌套、统一更新按钮与增强推荐档位、修复 iOS 在线模块代理路径及 Windows 移动远控壳优化 (1.4.1003)\n- fix: 修复双标题开关\/按钮高度\/弹窗裁切\/清理排版、彻底移除常用应用预设规则及跨端缺陷与警告 (1.4.1001)\n- fix: 完成五端双契约绑定同步、UI文案对齐、焦点竞态及编译警告修复 (1.4.998)",
+  "build" : 1129,
+  "notes" : "- feat(cross-platform): 统一 Rust 路由器环境契约并对齐五端界面与应用锁边界 (1.4.1031)\n- fix(cross-platform): 全面对齐三端界面交互并修复多端功能缺陷 (1.4.1024)\n- feat: Enhance IrSettingRow and related components\n- Refactor RemoteVoiceInputEngine to prevent unnecessary state updates; update version numbers in xcconfig; enhance Android development plan documentation; clarify cross-platform architecture details; clean up platform debt in development plans; improve memory management in iOS driver; ensure proper advertisement refresh in network coordinator; add memory cache clearing in iOS application icons; enhance Rust host transport handling; improve relay server logging for loopback connections; refine keyboard event handling to allow force quit; optimize video view layout updates in macOS.\n- fix: 更新配对码验证提示文本，避免使用“零知识验证”表述\n- Add tests for resolving flagship device models and ensure unique profile IDs\n- fix(windows): 修复 HostManagementDialog 引用不存在的 ButtonKind.Ghost 导致 Release 编译失败 (1.4.1012)\n- chore: 清理跨端冗余与低价值自动化测试、提速管线，修复设备外壳图片与跨端遗留问题 (1.4.1011)\n- fix: 修复 Windows 移动壳编译与锁回调、统一平板外壳坐标与设备匹配、完善鸿蒙解码清理并收拢本地工程脚手架 (1.4.1009)\n- fix: 统一 iOS\/Android\/HarmonyOS 顶栏设置按钮位置与尺寸，修复远控关键帧、设备外壳及焦点竞态 (1.4.1007)\n- fix: 修复五端卡片套卡片与弹窗嵌套、统一更新按钮与增强推荐档位、修复 iOS 在线模块代理路径及 Windows 移动远控壳优化 (1.4.1003)\n- fix: 修复双标题开关\/按钮高度\/弹窗裁切\/清理排版、彻底移除常用应用预设规则及跨端缺陷与警告 (1.4.1001)",
   "pkg" : {
-    "ed25519_sig" : "6z5z3fVLfS4AXeMzOgtlDRyA1It51a9iY+cV1CR0fAh4jqf7NxbR0W3zWMwQOa0oP9uKFbuOQjBmSb3bDzAqCg==",
-    "sha256" : "feb7dec7b07ac7678a96329764006d8f57ab30b46e962ce143f7154dd116c129",
-    "size" : 59009269,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1024-b1122\/InRegion-1.4.1024-b1122.pkg"
+    "ed25519_sig" : "H88Bu9b0Me1ZFuDtEjlts9ML+PAha3edwDxbxNq8bf1OrpNPQ54sYYKDz5cVMywXtJ+3HTsZyuqVuoFbQ6a6Cw==",
+    "sha256" : "b89a89bcd20a8e3162794ab36cfedef5186c6cebfe74b0973dfc5abc70c9178c",
+    "size" : 59012571,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1031-b1129\/InRegion-1.4.1031-b1129.pkg"
   },
-  "pub_date" : "2026-12-24T15:11:46Z",
-  "version" : "1.4.1024"
+  "pub_date" : "2026-12-24T16:37:12Z",
+  "version" : "1.4.1031"
 }
