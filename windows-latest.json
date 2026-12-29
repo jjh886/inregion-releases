@@ -1,12 +1,12 @@
 {
-  "build" : 1251,
+  "build" : 1252,
   "exe" : {
-    "ed25519_sig" : "3Y4dOr7U5F7wrjAHXxVeIW96Z9qd4bgAMqGZYl5YGIWS4klLsGf5cVLzym2UJOW4DoFLd1WJA5MokAyEJX91Dw==",
-    "sha256" : "e9fdb7ba25cc78bc29b412523d6f87ad592894ab6213ade37b3ab9b1dc38dfc5",
-    "size" : 62317533,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.1153-b1251\/InRegion-Windows-x64-1.4.1153-b1251.exe"
+    "ed25519_sig" : "V67QyTPe8pRRdUiJd2d2QifCGlOSijfzlxu9L3jWd++xc1nv9grxTxWMozoigqk6a3Wroj4lyzKmErhmX0QVBg==",
+    "sha256" : "14a325a3056b095c8d4e8ae79cccccdad912095e7430a6bbbf2b932706edb8cb",
+    "size" : 62322982,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/windows-v1.4.1154-b1252\/InRegion-Windows-x64-1.4.1154-b1252.exe"
   },
-  "notes" : "InRegion Windows 1.4.1153 (1251)",
-  "pub_date" : "2026-12-28T09:27:42Z",
-  "version" : "1.4.1153"
+  "notes" : "InRegion Windows 1.4.1154 (1252)",
+  "pub_date" : "2026-12-29T06:50:00Z",
+  "version" : "1.4.1154"
 }
