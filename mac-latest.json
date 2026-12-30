@@ -1,12 +1,12 @@
 {
-  "build" : 1304,
-  "notes" : "- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试\n- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定\n- Refactor MacSettingsHostView and MacWorkspaceSheet for improved UI and functionality\n- Merge pull request #3 from jjh886\/dev\n- feat: 更新配对雷达视觉效果，优化用户界面和交互体验\n- Merge pull request #2 from jjh886\/dev\n- feat: Enhance LocationPage with map search functionality\n- feat: Implement MacClaudeCleanup for targeted data removal and identity field stripping\n- 系统架构完全程重构\n- feat(cross-platform): 统一 Rust 路由器环境契约并对齐五端界面与应用锁边界 (1.4.1031)",
+  "build" : 1305,
+  "notes" : "- 合并 ada21183：临时构建包保留一天，正式版本永久保留\n- ci: 构建临时包只保留一天，永久保留各平台正式版本\n- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试\n- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定\n- Refactor MacSettingsHostView and MacWorkspaceSheet for improved UI and functionality\n- Merge pull request #3 from jjh886\/dev\n- feat: 更新配对雷达视觉效果，优化用户界面和交互体验\n- Merge pull request #2 from jjh886\/dev\n- feat: Enhance LocationPage with map search functionality\n- feat: Implement MacClaudeCleanup for targeted data removal and identity field stripping",
   "pkg" : {
-    "ed25519_sig" : "J7cJr8lgkW30bPnemB3zUWoVAJ9O5YIF6Ly45FlGGsbMC7H0E+esrBq6jQs+RKgIYtSYvEuQSPFW+WX2eeK0Dw==",
-    "sha256" : "1deec1768fe42a30cf1010077fadf81e950419ecad6bf7163219115edbb2042b",
-    "size" : 47356839,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1206-b1304\/InRegion-1.4.1206-b1304.pkg"
+    "ed25519_sig" : "YK6h\/2Dppc0a6VFgzjiajjHC14\/9wSyql3MhGzyPsK1nRQF+eSgoAUUa2mLjPy\/LpTDdSxDtnEsNn6px0J+\/CQ==",
+    "sha256" : "e1872ac602fee92c541425916a956adf63bcaf25f8b1429c259ccf9d144340ae",
+    "size" : 47356868,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1207-b1305\/InRegion-1.4.1207-b1305.pkg"
   },
-  "pub_date" : "2026-12-30T03:45:58Z",
-  "version" : "1.4.1206"
+  "pub_date" : "2026-12-30T07:04:15Z",
+  "version" : "1.4.1207"
 }
