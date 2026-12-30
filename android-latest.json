@@ -1,11 +1,11 @@
 {
   "apk" : {
-    "sha256" : "044f6859b8347be9d231214f044729ecaf55a49501814f4ed52d01e34bc3eaaa",
+    "sha256" : "d573454558a5b4ecca5732b3e21aa6860e47b98d2746e78ea2f68f9797bab84e",
     "size" : 46794701,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/android-v1.4.1206-b1304\/InRegion-Android-arm64-1.4.1206-b1304.apk"
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/android-v1.4.1207-b1305\/InRegion-Android-arm64-1.4.1207-b1305.apk"
   },
-  "build" : 1304,
-  "notes" : "InRegion Android 1.4.1206 (1304)",
-  "pub_date" : "2026-12-30T04:04:20Z",
-  "version" : "1.4.1206"
+  "build" : 1305,
+  "notes" : "InRegion Android 1.4.1207 (1305)",
+  "pub_date" : "2026-12-30T07:11:43Z",
+  "version" : "1.4.1207"
 }
