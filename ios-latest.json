@@ -1,13 +1,13 @@
 {
-  "build" : 1299,
+  "build" : 1304,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "02f9662d6c38efb059f06d1d38eff7c70f072a829575b15b4093e7759072ac60",
-    "size" : 37093297,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1201-b1299\/InRegion-iOS-1.4.1201-b1299.ipa"
+    "sha256" : "48e3ed4fc890a0588f789293a5e7a13dcc4c5fe550e7092d121c4d92eb6dfaca",
+    "size" : 37164259,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1206-b1304\/InRegion-iOS-1.4.1206-b1304.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定\n- Refactor MacSettingsHostView and MacWorkspaceSheet for improved UI and functionality\n- Merge pull request #3 from jjh886\/dev\n- feat: 更新配对雷达视觉效果，优化用户界面和交互体验\n- Merge pull request #2 from jjh886\/dev\n- feat: Enhance LocationPage with map search functionality\n- feat: Implement MacClaudeCleanup for targeted data removal and identity field stripping\n- 系统架构完全程重构\n- feat(cross-platform): 统一 Rust 路由器环境契约并对齐五端界面与应用锁边界 (1.4.1031)\n- fix(cross-platform): 全面对齐三端界面交互并修复多端功能缺陷 (1.4.1024)\n- feat: Enhance IrSettingRow and related components",
-  "pub_date" : "2026-12-29T20:00:50Z",
-  "version" : "1.4.1201"
+  "notes" : "- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试\n- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定\n- Refactor MacSettingsHostView and MacWorkspaceSheet for improved UI and functionality\n- Merge pull request #3 from jjh886\/dev\n- feat: 更新配对雷达视觉效果，优化用户界面和交互体验\n- Merge pull request #2 from jjh886\/dev\n- feat: Enhance LocationPage with map search functionality\n- feat: Implement MacClaudeCleanup for targeted data removal and identity field stripping\n- 系统架构完全程重构\n- feat(cross-platform): 统一 Rust 路由器环境契约并对齐五端界面与应用锁边界 (1.4.1031)",
+  "pub_date" : "2026-12-30T03:56:42Z",
+  "version" : "1.4.1206"
 }
