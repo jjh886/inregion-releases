@@ -1,12 +1,12 @@
 {
-  "build" : 1305,
-  "notes" : "- 合并 ada21183：临时构建包保留一天，正式版本永久保留\n- ci: 构建临时包只保留一天，永久保留各平台正式版本\n- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试\n- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定\n- Refactor MacSettingsHostView and MacWorkspaceSheet for improved UI and functionality\n- Merge pull request #3 from jjh886\/dev\n- feat: 更新配对雷达视觉效果，优化用户界面和交互体验\n- Merge pull request #2 from jjh886\/dev\n- feat: Enhance LocationPage with map search functionality\n- feat: Implement MacClaudeCleanup for targeted data removal and identity field stripping",
+  "build" : 1321,
+  "notes" : "- Merge pull request #6 from jjh886\/dev\n- Refactor Network Proxy Components and Enhance Testing\n- 合并 ada21183：临时构建包保留一天，正式版本永久保留\n- ci: 构建临时包只保留一天，永久保留各平台正式版本\n- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试\n- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定\n- Refactor MacSettingsHostView and MacWorkspaceSheet for improved UI and functionality\n- Merge pull request #3 from jjh886\/dev\n- feat: 更新配对雷达视觉效果，优化用户界面和交互体验\n- Merge pull request #2 from jjh886\/dev",
   "pkg" : {
-    "ed25519_sig" : "YK6h\/2Dppc0a6VFgzjiajjHC14\/9wSyql3MhGzyPsK1nRQF+eSgoAUUa2mLjPy\/LpTDdSxDtnEsNn6px0J+\/CQ==",
-    "sha256" : "e1872ac602fee92c541425916a956adf63bcaf25f8b1429c259ccf9d144340ae",
-    "size" : 47356868,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1207-b1305\/InRegion-1.4.1207-b1305.pkg"
+    "ed25519_sig" : "WDyoXCU0p79Y7XAmdCthYx1xGeek+m3u3ZXDnRDfgH99Z8l4EZ+m1GRzbL+0pnYNHXhXZkJGzZS48eJaqPNjBQ==",
+    "sha256" : "470ecbdeb295b172b18975ed229ac42ceed30e44f19deeb4504f5f0d4aa124f8",
+    "size" : 47209823,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1223-b1321\/InRegion-1.4.1223-b1321.pkg"
   },
-  "pub_date" : "2026-12-30T07:04:15Z",
-  "version" : "1.4.1207"
+  "pub_date" : "2026-12-30T09:15:07Z",
+  "version" : "1.4.1223"
 }
