@@ -1,12 +1,12 @@
 {
-  "build" : 1453,
-  "notes" : "- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates\n- Enhance documentation for Tailscale architecture, platform host verification, and remote control features\n- Merge pull request #9 from jjh886\/dev\n- Refactor MacRemoteSession for improved mobile support and UI enhancements\n- Merge pull request #8 from jjh886\/dev\n- Refactor RemoteHostService: Replace OSLog with RemoteHostFault reporting\n- Merge pull request #7 from jjh886\/dev\n- Refactor diagnostic logging and improve network proxy handling\n- Merge pull request #6 from jjh886\/dev\n- Refactor Network Proxy Components and Enhance Testing\n- 合并 ada21183：临时构建包保留一天，正式版本永久保留",
+  "build" : 1472,
+  "notes" : "- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates\n- Enhance documentation for Tailscale architecture, platform host verification, and remote control features\n- Merge pull request #9 from jjh886\/dev\n- Refactor MacRemoteSession for improved mobile support and UI enhancements\n- Merge pull request #8 from jjh886\/dev\n- Refactor RemoteHostService: Replace OSLog with RemoteHostFault reporting\n- Merge pull request #7 from jjh886\/dev\n- Refactor diagnostic logging and improve network proxy handling\n- Merge pull request #6 from jjh886\/dev",
   "pkg" : {
-    "ed25519_sig" : "2mSxuwQ38KCuHljI+1Jbv+jU4q4i4WNJHPh6CgFG2lEAbcdzlL+ViQzyzMFTNYD2Ll3R4E7jEqNb0jjF59U0Aw==",
-    "sha256" : "aac88ae9b988d4bcaa2dce4649c317a1ff6fd63062259a77cf57c60447552d02",
-    "size" : 47931099,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1355-b1453\/InRegion-1.4.1355-b1453.pkg"
+    "ed25519_sig" : "bUHND+DukTUCRT3hNBACb1PaNjb4ZEAU3Ex75yUpM6n3R1O2li2sXmqLkaf8pSC+LaedGV3W5xvY9kgSlxaIAQ==",
+    "sha256" : "dbfddf6ec141fe307b4ecce7907e371a0744aad087f521975d4d93fc5c6839bf",
+    "size" : 47808621,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1374-b1472\/InRegion-1.4.1374-b1472.pkg"
   },
-  "pub_date" : "2026-12-31T09:01:24Z",
-  "version" : "1.4.1355"
+  "pub_date" : "2026-12-31T15:02:59Z",
+  "version" : "1.4.1374"
 }
