@@ -1,13 +1,13 @@
 {
-  "build" : 1387,
+  "build" : 1450,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "sha256" : "6599dbff343fe77ebd89bb91dfc1cc2dbed0a23d752916845647e94f679470fb",
-    "size" : 37512000,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1289-b1387\/InRegion-iOS-1.4.1289-b1387.ipa"
+    "sha256" : "ad10ae1d2c143a2d6297e8fe92cd668057c65d3db4cb8ef118856915bbc1f08e",
+    "size" : 37739143,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1352-b1450\/InRegion-iOS-1.4.1352-b1450.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Merge pull request #8 from jjh886\/dev\n- Refactor RemoteHostService: Replace OSLog with RemoteHostFault reporting\n- Merge pull request #7 from jjh886\/dev\n- Refactor diagnostic logging and improve network proxy handling\n- Merge pull request #6 from jjh886\/dev\n- Refactor Network Proxy Components and Enhance Testing\n- 合并 ada21183：临时构建包保留一天，正式版本永久保留\n- ci: 构建临时包只保留一天，永久保留各平台正式版本\n- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试\n- Merge pull request #4 from jjh886\/dev\n- feat: 更新版本号至1.4.1200，优化MacDriverBridge和SimulatedLocationApp的事件绑定",
-  "pub_date" : "2026-12-30T16:08:08Z",
-  "version" : "1.4.1289"
+  "notes" : "- Merge pull request #9 from jjh886\/dev\n- Refactor MacRemoteSession for improved mobile support and UI enhancements\n- Merge pull request #8 from jjh886\/dev\n- Refactor RemoteHostService: Replace OSLog with RemoteHostFault reporting\n- Merge pull request #7 from jjh886\/dev\n- Refactor diagnostic logging and improve network proxy handling\n- Merge pull request #6 from jjh886\/dev\n- Refactor Network Proxy Components and Enhance Testing\n- 合并 ada21183：临时构建包保留一天，正式版本永久保留\n- ci: 构建临时包只保留一天，永久保留各平台正式版本\n- Merge pull request #5 from jjh886\/dev\n- 优化五端首页、网络分流与设置交互，清理样式与一次性验收测试",
+  "pub_date" : "2026-12-31T02:49:09Z",
+  "version" : "1.4.1352"
 }
