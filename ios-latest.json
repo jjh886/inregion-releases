@@ -1,14 +1,14 @@
 {
-  "build" : 1489,
+  "build" : 1490,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "ed25519_sig" : "AuBFDGR\/3TU8X4ODC1OgyDeIdEu2whjNUborrVgyEnHqljKbJR2bmBwSGojf\/kzPCoNSswFVccG\/RQaDytwCDg==",
-    "sha256" : "d1837343b885c6ed780e0c64dd45a197d805dca69ac6868f3b66fa38d74ac327",
-    "size" : 35734111,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1391-b1489\/InRegion-iOS-1.4.1391-b1489.ipa"
+    "ed25519_sig" : "8lYlFATSyqv+qE+22xaNcps7Xx2kdlEysF4WDG53yqI6rCq0k54XjGLP2JE76Jg0uLyxm97l+Ima56nWsKzJDw==",
+    "sha256" : "14d7e1f037eeb189c4e829e69883f50e949db6422f6aef6deacf2bf742c29b9a",
+    "size" : 35734117,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1392-b1490\/InRegion-iOS-1.4.1392-b1490.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Merge pull request #15 from jjh886\/dev\n- feat: 更新配对逻辑，优化错误处理和界面反馈，增加单元测试覆盖\n- Merge pull request #14 from jjh886\/dev\n- feat: 更新版本号，优化网络服务和沙盒权限配置，增加单元测试覆盖\n- Merge pull request #13 from jjh886\/dev\n- fix(ci): 同步远控接口文档，修复跨端契约校验失败\n- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates",
-  "pub_date" : "2027-01-01T14:44:26Z",
-  "version" : "1.4.1391"
+  "notes" : "- Merge pull request #16 from jjh886\/dev\n- feat: 更新版本号，优化应用退出确认逻辑，增加单元测试覆盖\n- Merge pull request #15 from jjh886\/dev\n- feat: 更新配对逻辑，优化错误处理和界面反馈，增加单元测试覆盖\n- Merge pull request #14 from jjh886\/dev\n- feat: 更新版本号，优化网络服务和沙盒权限配置，增加单元测试覆盖\n- Merge pull request #13 from jjh886\/dev\n- fix(ci): 同步远控接口文档，修复跨端契约校验失败\n- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling",
+  "pub_date" : "2027-01-01T14:50:26Z",
+  "version" : "1.4.1392"
 }
