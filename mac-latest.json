@@ -1,12 +1,12 @@
 {
-  "build" : 1485,
-  "notes" : "- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates\n- Enhance documentation for Tailscale architecture, platform host verification, and remote control features\n- Merge pull request #9 from jjh886\/dev\n- Refactor MacRemoteSession for improved mobile support and UI enhancements\n- Merge pull request #8 from jjh886\/dev\n- Refactor RemoteHostService: Replace OSLog with RemoteHostFault reporting\n- Merge pull request #7 from jjh886\/dev",
+  "build" : 1487,
+  "notes" : "- Merge pull request #14 from jjh886\/dev\n- feat: 更新版本号，优化网络服务和沙盒权限配置，增加单元测试覆盖\n- Merge pull request #13 from jjh886\/dev\n- fix(ci): 同步远控接口文档，修复跨端契约校验失败\n- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates\n- Enhance documentation for Tailscale architecture, platform host verification, and remote control features\n- Merge pull request #9 from jjh886\/dev",
   "pkg" : {
-    "ed25519_sig" : "C78D8epn7AQ19en0zulW43cyBB1ymJehgWIbBXsuMiavIWhW2MTIxLDEZvKws5CJwle3+cthLDfWuDuxSWDuDg==",
-    "sha256" : "bfa519ed86d39ab3e09d57f4b1e1009db82b0e9df2daedfb260dc7f731e2c403",
-    "size" : 48005514,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1387-b1485\/InRegion-1.4.1387-b1485.pkg"
+    "ed25519_sig" : "RD\/n2ilp0Ga5raEIfMDIFCNtUT6PgToFEX+gLSi5nkWZfT\/ktCCZAHvVaiT1iJ7\/WyTBF97+UZxb\/mkUFicJCw==",
+    "sha256" : "924c6ff413eb1a14d4aefac9934561acb4ff14667b3c86627016fa82e7ec39e2",
+    "size" : 48012778,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1389-b1487\/InRegion-1.4.1389-b1487.pkg"
   },
-  "pub_date" : "2027-01-01T07:48:46Z",
-  "version" : "1.4.1387"
+  "pub_date" : "2027-01-01T13:20:50Z",
+  "version" : "1.4.1389"
 }
