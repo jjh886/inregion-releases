@@ -1,12 +1,12 @@
 {
-  "build" : 1489,
-  "notes" : "- Merge pull request #15 from jjh886\/dev\n- feat: 更新配对逻辑，优化错误处理和界面反馈，增加单元测试覆盖\n- Merge pull request #14 from jjh886\/dev\n- feat: 更新版本号，优化网络服务和沙盒权限配置，增加单元测试覆盖\n- Merge pull request #13 from jjh886\/dev\n- fix(ci): 同步远控接口文档，修复跨端契约校验失败\n- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates",
+  "build" : 1490,
+  "notes" : "- Merge pull request #16 from jjh886\/dev\n- feat: 更新版本号，优化应用退出确认逻辑，增加单元测试覆盖\n- Merge pull request #15 from jjh886\/dev\n- feat: 更新配对逻辑，优化错误处理和界面反馈，增加单元测试覆盖\n- Merge pull request #14 from jjh886\/dev\n- feat: 更新版本号，优化网络服务和沙盒权限配置，增加单元测试覆盖\n- Merge pull request #13 from jjh886\/dev\n- fix(ci): 同步远控接口文档，修复跨端契约校验失败\n- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling",
   "pkg" : {
-    "ed25519_sig" : "H0Zi\/dBcdUWmVnrtCEbs\/94e4Pk\/HJLgYGAFNT8gWDCQ17Z0OPcYh6yRG6bFT0TamECQVz123McAShp5BK3uDg==",
-    "sha256" : "e68bfe0e06080340eece6df816484dbb7b0d17573defecaa4a2eaf8795c366a9",
-    "size" : 48012940,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1391-b1489\/InRegion-1.4.1391-b1489.pkg"
+    "ed25519_sig" : "pRd3zAhKykxjWKwAfTSivUtYQ1VDQEynIb6LkXt53dZBtlErhXLdfKrjdtz30V7wbXagxDALhPyurXNkGbmTBQ==",
+    "sha256" : "1bb302bd7891a6a14cc06de7ae106808fd724e41ee76fdd324c0584a220f3b1b",
+    "size" : 48011971,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/v1.4.1392-b1490\/InRegion-1.4.1392-b1490.pkg"
   },
-  "pub_date" : "2027-01-01T14:56:26Z",
-  "version" : "1.4.1391"
+  "pub_date" : "2027-01-01T15:01:45Z",
+  "version" : "1.4.1392"
 }
