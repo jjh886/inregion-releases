@@ -1,14 +1,14 @@
 {
-  "build" : 1485,
+  "build" : 1487,
   "install_page_url" : "https:\/\/jjh886.github.io\/inregion-releases\/",
   "ipa" : {
-    "ed25519_sig" : "7UrS4bY1lYsOQ7+2cTlSbOk5quSjxosYuGSTAjuU+s6C5W5kX3HL3+EOgm+iDWerbJv5IcuXuBsoCtrNlwbwBw==",
-    "sha256" : "8ce6d20ac07d92f46df9ed191a7e5c8b847513e8239849d5d8fbbac2a6d7961c",
-    "size" : 35728734,
-    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1387-b1485\/InRegion-iOS-1.4.1387-b1485.ipa"
+    "ed25519_sig" : "J16YmIaKQggblC6TP2pJZ+D7qlpnObhqlrrM4AvQATFi5LJfuwdkSC7n3QSdYZMFkPMPrZB6jYhFriJ3Yj1vAA==",
+    "sha256" : "dbe72d5f96609a37f6b96860f5b6c271b94fba237cb86463d03e4a1ffe796d12",
+    "size" : 35731612,
+    "url" : "https:\/\/github.com\/jjh886\/inregion-releases\/releases\/download\/ios-v1.4.1389-b1487\/InRegion-iOS-1.4.1389-b1487.ipa"
   },
   "manifest_url" : "https:\/\/jjh886.github.io\/inregion-releases\/ios-manifest.plist",
-  "notes" : "- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates\n- Enhance documentation for Tailscale architecture, platform host verification, and remote control features\n- Merge pull request #9 from jjh886\/dev\n- Refactor MacRemoteSession for improved mobile support and UI enhancements\n- Merge pull request #8 from jjh886\/dev\n- Refactor RemoteHostService: Replace OSLog with RemoteHostFault reporting\n- Merge pull request #7 from jjh886\/dev",
-  "pub_date" : "2027-01-01T07:55:52Z",
-  "version" : "1.4.1387"
+  "notes" : "- Merge pull request #14 from jjh886\/dev\n- feat: 更新版本号，优化网络服务和沙盒权限配置，增加单元测试覆盖\n- Merge pull request #13 from jjh886\/dev\n- fix(ci): 同步远控接口文档，修复跨端契约校验失败\n- Merge pull request #12 from jjh886\/dev\n- Refactor application delegate and improve error handling\n- Merge pull request #11 from jjh886\/dev\n- Refactor UDP relay classes to improve state management and error handling\n- Merge pull request #10 from jjh886\/dev\n- feat: enhance subscription handling and UI updates\n- Enhance documentation for Tailscale architecture, platform host verification, and remote control features\n- Merge pull request #9 from jjh886\/dev",
+  "pub_date" : "2027-01-01T13:14:19Z",
+  "version" : "1.4.1389"
 }
